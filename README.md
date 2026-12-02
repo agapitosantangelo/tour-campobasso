@@ -15,7 +15,6 @@ Live page: https://agapitosantangelo.github.io/tour-campobasso/
 - `data/stops.json` — stop coordinates, address, texts, key facts, what to look for and links, in five languages; `data/route.geojson` — walking route
   (shortest path on OpenStreetMap ways); `data/credits.json` — photo authors and licences.
 
-Photos: Wikimedia Commons (CC BY-SA / CC BY / public domain) and one from Flickr (CC BY-NC-SA: non-commercial
-use only), see `data/credits.json`, except three images
+Photos: Wikimedia Commons (CC BY-SA / CC BY / public domain), see `data/credits.json`, except four images
 supplied by the tour organiser (marked `supplied` in `data/credits.json`), which are not freely licensed.
 Map data © OpenStreetMap contributors.

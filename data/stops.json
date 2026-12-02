@@ -186,12 +186,12 @@
    "ar": "يقوم المسرح في موضع مسرح مارغريتا القديم (1894). المبنى الحالي، من تصميم ليوناردو باتيرنا بالديتسي، شُيّد بين عامي 1923 و1925 وافتُتح عام 1926 بأوبرا «توسكا» لبوتشيني. من الخارج تلفت النظر المشغولات الحديدية على طراز الآرت نوفو؛ وفي الداخل تزيّن سقفَ القاعة جداريةُ أرنالدو دي ليزيو «انتصار السامنيين». بعد ترميمه أُعيد افتتاحه عام 2002."
   },
   "caption": {
-   "it": "Il campanile della Cattedrale e, a destra, il complesso del Teatro Savoia",
-   "en": "The cathedral bell tower and, on the right, the Teatro Savoia building",
-   "es": "El campanario de la Catedral y, a la derecha, el edificio del Teatro Savoia",
-   "fr": "Le clocher de la cathédrale et, à droite, l'édifice du Teatro Savoia",
-   "de": "Der Glockenturm der Kathedrale und rechts das Gebäude des Teatro Savoia",
-   "ar": "برج جرس الكاتدرائية، وإلى اليمين مبنى مسرح سافويا"
+   "it": "L'interno del Teatro Savoia: il palcoscenico, i palchi e il soffitto affrescato",
+   "en": "Inside the Teatro Savoia: the stage, the boxes and the frescoed ceiling",
+   "es": "El interior del Teatro Savoia: el escenario, los palcos y el techo con frescos",
+   "fr": "L'intérieur du Teatro Savoia : la scène, les loges et le plafond peint à fresque",
+   "de": "Das Innere des Teatro Savoia: Bühne, Logen und das Deckenfresko",
+   "ar": "داخل مسرح سافويا: خشبة المسرح والمقصورات والسقف المزيّن بالجداريات"
   },
   "address": "Piazza Gabriele Pepe",
   "facts": {
@@ -239,7 +239,8 @@
     "label": "Wikipedia (IT)",
     "url": "https://it.wikipedia.org/wiki/Teatro_Savoia"
    }
-  ]
+  ],
+  "focus": "50% 0%"
  },
  {
   "id": "mezzacanna",

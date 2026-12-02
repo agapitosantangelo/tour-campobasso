@@ -420,10 +420,12 @@ function photoHtml(s, i){
   if (!s.img) return `<div class="ph" aria-hidden="true"><b>${i+1}</b><span>${esc(t("noPhoto"))}</span></div>`;
   const c = state.credits[s.img] || {};
   const cap = s.caption ? esc(s.caption[state.lang]) + " · " : "";
-  if (c.note === "supplied") return `<figure class="fig"><img src="img/${s.img}.jpg" alt="${esc(s.name[state.lang])}" loading="lazy">
+  /* `focus` (a CSS object-position) says which part of a photo to keep when the card crops it */
+  const img = `<img src="img/${s.img}.jpg" alt="${esc(s.name[state.lang])}" loading="lazy"${s.focus ? ` style="object-position:${esc(s.focus)}"` : ""}>`;
+  if (c.note === "supplied") return `<figure class="fig">${img}
     <figcaption>${cap}${esc(t("supplied"))}</figcaption></figure>`;
   const lic = c.license_url ? `<a href="${esc(c.license_url)}" target="_blank" rel="noopener">${esc(c.license||"")}</a>` : esc(c.license||"");
-  return `<figure class="fig"><img src="img/${s.img}.jpg" alt="${esc(s.name[state.lang])}" loading="lazy">
+  return `<figure class="fig">${img}
     <figcaption>${cap}${esc(t("photosT"))}: <a href="${esc(c.source||"#")}" target="_blank" rel="noopener">${esc(c.author||"Wikimedia Commons")}</a>, ${lic}${c.note === "cropped" ? ` (${esc(t("cropped"))})` : ""}</figcaption></figure>`;
 }
 /* Shown where a language was machine-translated and not reviewed (Arabic). */

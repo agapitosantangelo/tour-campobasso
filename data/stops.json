@@ -3,7 +3,7 @@
   "id": "flora",
   "lat": 41.559788,
   "lon": 14.659879,
-  "img": null,
+  "img": "flora",
   "name": {
    "it": "Villetta Flora",
    "en": "Villetta Flora",
@@ -240,11 +240,11 @@
   },
   "address": "Via Vittorino Cannavina, 3",
   "caption": {
-   "it": "L'imbocco di via Cannavina: la Mezza canna è sul muro di pietra tra la porta a vetri e il grande arco",
-   "en": "The start of Via Cannavina: the Mezza canna is on the stone wall between the glass door and the large arch",
-   "es": "El inicio de via Cannavina: la Mezza canna está en el muro de piedra entre la puerta de cristal y el gran arco",
-   "fr": "L'entrée de la via Cannavina : la Mezza canna est sur le mur de pierre entre la porte vitrée et la grande arche",
-   "de": "Der Beginn der Via Cannavina: Die Mezza canna sitzt an der Steinmauer zwischen der Glastür und dem großen Bogen"
+   "it": "La Mezza canna sul muro di via Cannavina, con la targa che la spiega",
+   "en": "The Mezza canna on the wall of Via Cannavina, with the plaque that explains it",
+   "es": "La Mezza canna en el muro de via Cannavina, con la placa que la explica",
+   "fr": "La Mezza canna sur le mur de la via Cannavina, avec la plaque qui l'explique",
+   "de": "Die Mezza canna an der Mauer der Via Cannavina, mit der erklärenden Tafel"
   },
   "facts": {
    "it": [
@@ -495,7 +495,7 @@
   "id": "pistilli",
   "lat": 41.561929,
   "lon": 14.657782,
-  "img": null,
+  "img": "pistilli",
   "name": {
    "it": "Palazzo Pistilli",
    "en": "Palazzo Pistilli",

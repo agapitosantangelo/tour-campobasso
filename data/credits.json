@@ -77,11 +77,27 @@
   "source": "https://commons.wikimedia.org/wiki/File:Vista_su_Campobasso_dal_Castello_Monforte.jpg"
  },
  "mezzacanna": {
-  "file": "Old Town, 86100 Campobasso, Italy - panoramio - trolvag (31).jpg",
-  "author": "trolvag",
-  "license": "CC BY-SA 3.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Old_Town,_86100_Campobasso,_Italy_-_panoramio_-_trolvag_(31).jpg",
-  "note": "cropped"
+  "file": "",
+  "author": "",
+  "license": "",
+  "license_url": "",
+  "source": "",
+  "note": "supplied"
+ },
+ "flora": {
+  "file": "",
+  "author": "",
+  "license": "",
+  "license_url": "",
+  "source": "",
+  "note": "supplied"
+ },
+ "pistilli": {
+  "file": "",
+  "author": "",
+  "license": "",
+  "license_url": "",
+  "source": "",
+  "note": "supplied"
  }
 }

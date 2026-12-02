@@ -1,15 +1,15 @@
 <!DOCTYPE html>
-<html lang="it">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Campobasso a piedi · Walking tour of Campobasso</title>
-<meta name="description" content="Tour a piedi del centro storico di Campobasso in 14 tappe, con mappa, GPS, foto e testi in italiano, inglese, spagnolo, francese e tedesco.">
+<title>Campobasso on foot · Walking tour of Campobasso</title>
+<meta name="description" content="A 14-stop walking tour of Campobasso's old town with a compass and GPS guide, photos, a final quiz and texts in English, Italian, Spanish, French and German.">
 <meta name="author" content="Agapito Emanuele Santangelo">
 <meta name="theme-color" content="#fbfaf6">
 <link rel="canonical" href="https://agapitosantangelo.github.io/tour-campobasso/">
-<meta property="og:title" content="Campobasso a piedi · Walking tour">
-<meta property="og:description" content="14 tappe dalla città ottocentesca al Castello Monforte, con la tua posizione sulla mappa.">
+<meta property="og:title" content="Campobasso on foot · Walking tour">
+<meta property="og:description" content="14 stops from the 19th-century town up to Monforte Castle, with a compass that guides you and a final quiz.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://agapitosantangelo.github.io/tour-campobasso/">
 <meta property="og:image" content="https://agapitosantangelo.github.io/tour-campobasso/img/hero.jpg">
@@ -90,6 +90,21 @@ h3.sub{font-family:var(--sans);font-size:.68rem;letter-spacing:.08em;text-transf
 .tipbox{font-family:var(--sans);font-size:.84rem;line-height:1.45;color:var(--ink-soft);background:var(--bg);border-left:3px solid var(--accent-h);padding:.5rem .7rem;margin:.6rem 0}
 .tipbox b{color:var(--accent-h);margin-right:.25rem}
 .more{font-family:var(--sans);font-size:.76rem;color:var(--ink-mute);margin:.6rem 0 .2rem;line-height:1.5}
+/* final quiz */
+.chip.quiz{font-weight:500;letter-spacing:.04em}
+.chip.locked{opacity:.55}
+#card h2.qq{font-size:1.22rem;line-height:1.25}
+.opts{display:flex;flex-direction:column;gap:.5rem;margin:.7rem 0}
+.opt{font-family:var(--sans);font-size:.92rem;line-height:1.35;text-align:left;border:1px solid var(--rule);background:var(--paper);color:var(--ink);padding:.7rem .9rem;border-radius:8px;cursor:pointer}
+.opt:disabled{cursor:default;color:var(--ink-soft)}
+.opt.ok{border-color:var(--ok);background:#eef3ea;color:var(--ink);font-weight:600}
+.opt.ko{border-color:var(--accent-h);background:#f9ebe9;color:var(--ink)}
+.verdict{font-family:var(--sans);font-size:.86rem;margin:.4rem 0 .7rem}
+.verdict.right{color:var(--ok)}
+.verdict.wrong{color:var(--accent-h)}
+.ticket{border:2px dashed var(--ok);border-radius:10px;padding:.8rem 1rem;margin:.7rem 0;font-family:var(--sans);font-size:.84rem;color:var(--ink-soft);line-height:1.6;background:#f3f7f0}
+.ticket .big{font-family:var(--serif);font-size:2.3rem;font-weight:600;color:var(--ok);line-height:1.1}
+.ticket .clock{font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums}
 /* guided tour */
 .guide{display:flex;gap:14px;align-items:center}
 .compass{flex:none;width:104px;height:104px;border-radius:50%;border:2px solid var(--accent);background:var(--bg);display:flex;align-items:center;justify-content:center;position:relative}
@@ -131,7 +146,7 @@ dialog li{font-family:var(--sans);font-size:.74rem;margin:.15rem 0}
 </head>
 <body>
 <header>
- <h1><span id="t-title">Campobasso a piedi</span><small id="t-sub"></small></h1>
+ <h1><span id="t-title">Campobasso on foot</span><small id="t-sub"></small></h1>
  <div class="langs" id="langs"></div>
  <button class="iconbtn" id="infobtn" aria-label="Info">i</button>
 </header>
@@ -150,12 +165,15 @@ dialog li{font-family:var(--sans);font-size:.74rem;margin:.15rem 0}
 <dialog id="info"><div id="infobody"></div><div class="actions"><button class="btn" id="resetbtn" type="button"></button><button class="btn primary" id="closebtn" type="button"></button></div></dialog>
 
 <script>
-const LANGS = ["it","en","es","fr","de"];
+const LANGS = ["en","it","es","fr","de"];
+const DEFAULT_LANG = "en";   // international students: English unless the link or the visitor chooses otherwise
 const LANG_NAMES = {it:"Italiano",en:"English",es:"Español",fr:"Français",de:"Deutsch"};
 const UI = {
  it:{title:"Campobasso a piedi",sub:"Tour del centro storico",intro:"Inizio",
   lede:"Un giro di 14 tappe dalla città ottocentesca al Castello Monforte e ritorno. Premi «Inizia il tour»: una freccia ti guida da una tappa all'altra. Quando arrivi confermi, e si apre la scheda del luogo.",
-  startTour:"Inizia il tour",browse:"Sfoglia le tappe",guideChip:"Bussola",headTo:"Vai verso la tappa {n}",remain:"{d} · circa {m} min",imHere:"Ci sono ✓",manual:"Conferma a mano",exitGuide:"Esci dal tour",nextGo:"Prossima tappa →",thenNext:"Poi: {name}",tourDone:"Hai completato il tour. Complimenti!",nearToast:"Ci sei quasi: conferma quando arrivi",hereNow:"Ci sei",factsT:"In breve",tipT:"Da notare",moreT:"Per saperne di più",cropped:"ritaglio",compassOn:"Bussola attiva: tieni il telefono piatto davanti a te.",compassGps:"Direzione stimata dal tuo movimento: cammina qualche passo.",compassOff:"Bussola non disponibile: la freccia è orientata come la mappa, con il nord in alto.",guideNoGps:"Senza posizione la freccia non funziona: segui la linea rossa e conferma a mano.",waitFix:"Cerco la tua posizione…",
+  startTour:"Inizia il tour",browse:"Sfoglia le tappe",guideChip:"Bussola",headTo:"Vai verso la tappa {n}",remain:"{d} · circa {m} min",imHere:"Ci sono ✓",manual:"Conferma a mano",exitGuide:"Esci dal tour",nextGo:"Prossima tappa →",thenNext:"Poi: {name}",tourDone:"Hai completato il tour. Complimenti!",nearToast:"Ci sei quasi: conferma quando arrivi",hereNow:"Ci sei",factsT:"In breve",tipT:"Da notare",moreT:"Per saperne di più",cropped:"ritaglio",
+  quizChip:"Quiz",quizT:"Quiz finale",quizIntro:"Alla fine del tour c'è un quiz di {n} domande su quello che hai letto nelle schede: con almeno {p} risposte giuste vinci un premio.",quizLocked:"Il quiz si sblocca quando hai completato tutte le tappe: sei a {n} su {t}.",quizStart:"Inizia il quiz",quizQ:"Domanda {n} di {t}",quizRight:"Giusto!",quizWrong:"Sbagliato. La risposta giusta è: {a}",quizNext:"Avanti →",quizSee:"Vedi il risultato",quizWon:"Hai vinto!",quizWonText:"Mostra questa schermata agli organizzatori per ritirare il premio.",quizLost:"Non basta: servono almeno {p} risposte giuste. Puoi riprovare.",quizRetry:"Riprova",quizScore:"{s} risposte giuste su {t}",quizAttempt:"Tentativo n. {n}",quizStops:"Tappe completate: {n} su {t}",quizPassedAt:"Superato il {d}",quizNow:"Adesso: {d}",quizGo:"Vai al quiz finale →",supplied:"Immagine fornita dagli organizzatori",
+  compassOn:"Bussola attiva: tieni il telefono piatto davanti a te.",compassGps:"Direzione stimata dal tuo movimento: cammina qualche passo.",compassOff:"Bussola non disponibile: la freccia è orientata come la mappa, con il nord in alto.",guideNoGps:"Senza posizione la freccia non funziona: segui la linea rossa e conferma a mano.",waitFix:"Cerco la tua posizione…",
   
   facts:["14 tappe","1,7 km","circa 2 ore con le soste","salite e scalinate"],
   gps:"La mia posizione",gpsOn:"Posizione attiva",gpsWait:"Cerco il GPS…",
@@ -172,7 +190,9 @@ const UI = {
   byT:"Progetto",reset:"Azzera tappe visitate",close:"Chiudi",resetDone:"Tappe visitate azzerate",visited:"visitata",noPhoto:"foto in arrivo"},
  en:{title:"Campobasso on foot",sub:"Old town walking tour",intro:"Start",
   lede:"A 14-stop walk from the 19th-century town up to Monforte Castle and back. Tap 'Start the tour': an arrow guides you from one stop to the next. When you arrive you confirm, and the card for that place opens.",
-  startTour:"Start the tour",browse:"Browse the stops",guideChip:"Compass",headTo:"Head to stop {n}",remain:"{d} · about {m} min",imHere:"I'm here ✓",manual:"Confirm manually",exitGuide:"Exit the tour",nextGo:"Next stop →",thenNext:"Next: {name}",tourDone:"You have completed the tour. Well done!",nearToast:"Almost there: confirm when you arrive",hereNow:"You are here",factsT:"Key facts",tipT:"Look for",moreT:"Learn more",cropped:"cropped",compassOn:"Compass on: hold your phone flat in front of you.",compassGps:"Direction estimated from your movement: walk a few steps.",compassOff:"Compass not available: the arrow is oriented like the map, north up.",guideNoGps:"Without your location the arrow cannot work: follow the red line and confirm manually.",waitFix:"Looking for your location…",
+  startTour:"Start the tour",browse:"Browse the stops",guideChip:"Compass",headTo:"Head to stop {n}",remain:"{d} · about {m} min",imHere:"I'm here ✓",manual:"Confirm manually",exitGuide:"Exit the tour",nextGo:"Next stop →",thenNext:"Next: {name}",tourDone:"You have completed the tour. Well done!",nearToast:"Almost there: confirm when you arrive",hereNow:"You are here",factsT:"Key facts",tipT:"Look for",moreT:"Learn more",cropped:"cropped",
+  quizChip:"Quiz",quizT:"Final quiz",quizIntro:"At the end of the tour there is a {n}-question quiz on what you read in the cards: with at least {p} correct answers you win a prize.",quizLocked:"The quiz unlocks when you have completed all the stops: you are at {n} of {t}.",quizStart:"Start the quiz",quizQ:"Question {n} of {t}",quizRight:"Correct!",quizWrong:"Wrong. The right answer is: {a}",quizNext:"Next →",quizSee:"See the result",quizWon:"You won!",quizWonText:"Show this screen to the organisers to collect your prize.",quizLost:"Not enough: you need at least {p} correct answers. You can try again.",quizRetry:"Try again",quizScore:"{s} correct answers out of {t}",quizAttempt:"Attempt no. {n}",quizStops:"Stops completed: {n} of {t}",quizPassedAt:"Passed on {d}",quizNow:"Now: {d}",quizGo:"Go to the final quiz →",supplied:"Image supplied by the organisers",
+  compassOn:"Compass on: hold your phone flat in front of you.",compassGps:"Direction estimated from your movement: walk a few steps.",compassOff:"Compass not available: the arrow is oriented like the map, north up.",guideNoGps:"Without your location the arrow cannot work: follow the red line and confirm manually.",waitFix:"Looking for your location…",
   
   facts:["14 stops","1.7 km","about 2 hours with visits","slopes and stairs"],
   gps:"Show my location",gpsOn:"Location on",gpsWait:"Looking for GPS…",
@@ -189,7 +209,9 @@ const UI = {
   byT:"Project",reset:"Reset visited stops",close:"Close",resetDone:"Visited stops reset",visited:"visited",noPhoto:"photo coming soon"},
  es:{title:"Campobasso a pie",sub:"Ruta por el casco antiguo",intro:"Inicio",
   lede:"Un paseo de 14 paradas desde la ciudad del siglo XIX hasta el Castillo Monforte y vuelta. Pulsa «Empezar la ruta»: una flecha te guía de una parada a la siguiente. Al llegar confirmas y se abre la ficha del lugar.",
-  startTour:"Empezar la ruta",browse:"Ver las paradas",guideChip:"Brújula",headTo:"Ve hacia la parada {n}",remain:"{d} · unos {m} min",imHere:"Ya estoy ✓",manual:"Confirmar a mano",exitGuide:"Salir de la ruta",nextGo:"Siguiente parada →",thenNext:"Después: {name}",tourDone:"Has completado la ruta. ¡Enhorabuena!",nearToast:"Ya casi estás: confirma al llegar",hereNow:"Ya estás aquí",factsT:"En breve",tipT:"Fíjate",moreT:"Más información",cropped:"recorte",compassOn:"Brújula activa: mantén el teléfono plano delante de ti.",compassGps:"Dirección estimada por tu movimiento: camina unos pasos.",compassOff:"Brújula no disponible: la flecha está orientada como el mapa, con el norte arriba.",guideNoGps:"Sin ubicación la flecha no funciona: sigue la línea roja y confirma a mano.",waitFix:"Buscando tu ubicación…",
+  startTour:"Empezar la ruta",browse:"Ver las paradas",guideChip:"Brújula",headTo:"Ve hacia la parada {n}",remain:"{d} · unos {m} min",imHere:"Ya estoy ✓",manual:"Confirmar a mano",exitGuide:"Salir de la ruta",nextGo:"Siguiente parada →",thenNext:"Después: {name}",tourDone:"Has completado la ruta. ¡Enhorabuena!",nearToast:"Ya casi estás: confirma al llegar",hereNow:"Ya estás aquí",factsT:"En breve",tipT:"Fíjate",moreT:"Más información",cropped:"recorte",
+  quizChip:"Quiz",quizT:"Quiz final",quizIntro:"Al final de la ruta hay un quiz de {n} preguntas sobre lo que has leído en las fichas: con al menos {p} respuestas correctas ganas un premio.",quizLocked:"El quiz se desbloquea cuando completas todas las paradas: llevas {n} de {t}.",quizStart:"Empezar el quiz",quizQ:"Pregunta {n} de {t}",quizRight:"¡Correcto!",quizWrong:"Incorrecto. La respuesta correcta es: {a}",quizNext:"Siguiente →",quizSee:"Ver el resultado",quizWon:"¡Has ganado!",quizWonText:"Enseña esta pantalla a los organizadores para recoger tu premio.",quizLost:"No basta: necesitas al menos {p} respuestas correctas. Puedes volver a intentarlo.",quizRetry:"Reintentar",quizScore:"{s} respuestas correctas de {t}",quizAttempt:"Intento n.º {n}",quizStops:"Paradas completadas: {n} de {t}",quizPassedAt:"Superado el {d}",quizNow:"Ahora: {d}",quizGo:"Ir al quiz final →",supplied:"Imagen facilitada por los organizadores",
+  compassOn:"Brújula activa: mantén el teléfono plano delante de ti.",compassGps:"Dirección estimada por tu movimiento: camina unos pasos.",compassOff:"Brújula no disponible: la flecha está orientada como el mapa, con el norte arriba.",guideNoGps:"Sin ubicación la flecha no funciona: sigue la línea roja y confirma a mano.",waitFix:"Buscando tu ubicación…",
   
   facts:["14 paradas","1,7 km","unas 2 horas con visitas","cuestas y escaleras"],
   gps:"Mi ubicación",gpsOn:"Ubicación activa",gpsWait:"Buscando GPS…",
@@ -206,7 +228,9 @@ const UI = {
   byT:"Proyecto",reset:"Borrar paradas visitadas",close:"Cerrar",resetDone:"Paradas visitadas borradas",visited:"visitada",noPhoto:"foto próximamente"},
  fr:{title:"Campobasso à pied",sub:"Visite de la vieille ville",intro:"Début",
   lede:"Une balade en 14 étapes, de la ville du XIXe siècle jusqu'au château Monforte et retour. Touchez « Commencer la visite » : une flèche vous guide d'une étape à l'autre. À l'arrivée, vous confirmez et la fiche du lieu s'ouvre.",
-  startTour:"Commencer la visite",browse:"Parcourir les étapes",guideChip:"Boussole",headTo:"Direction l'étape {n}",remain:"{d} · environ {m} min",imHere:"J'y suis ✓",manual:"Confirmer à la main",exitGuide:"Quitter la visite",nextGo:"Étape suivante →",thenNext:"Ensuite : {name}",tourDone:"Vous avez terminé la visite. Bravo !",nearToast:"Vous y êtes presque : confirmez à l'arrivée",hereNow:"Vous y êtes",factsT:"En bref",tipT:"À remarquer",moreT:"En savoir plus",cropped:"recadrée",compassOn:"Boussole active : tenez le téléphone à plat devant vous.",compassGps:"Direction estimée d'après votre déplacement : faites quelques pas.",compassOff:"Boussole indisponible : la flèche est orientée comme la carte, nord en haut.",guideNoGps:"Sans position, la flèche ne fonctionne pas : suivez la ligne rouge et confirmez à la main.",waitFix:"Recherche de votre position…",
+  startTour:"Commencer la visite",browse:"Parcourir les étapes",guideChip:"Boussole",headTo:"Direction l'étape {n}",remain:"{d} · environ {m} min",imHere:"J'y suis ✓",manual:"Confirmer à la main",exitGuide:"Quitter la visite",nextGo:"Étape suivante →",thenNext:"Ensuite : {name}",tourDone:"Vous avez terminé la visite. Bravo !",nearToast:"Vous y êtes presque : confirmez à l'arrivée",hereNow:"Vous y êtes",factsT:"En bref",tipT:"À remarquer",moreT:"En savoir plus",cropped:"recadrée",
+  quizChip:"Quiz",quizT:"Quiz final",quizIntro:"À la fin de la visite, un quiz de {n} questions porte sur ce que vous avez lu dans les fiches : avec au moins {p} bonnes réponses, vous gagnez un prix.",quizLocked:"Le quiz se débloque quand vous avez terminé toutes les étapes : vous en êtes à {n} sur {t}.",quizStart:"Commencer le quiz",quizQ:"Question {n} sur {t}",quizRight:"Bonne réponse !",quizWrong:"Mauvaise réponse. La bonne réponse est : {a}",quizNext:"Suivant →",quizSee:"Voir le résultat",quizWon:"Vous avez gagné !",quizWonText:"Montrez cet écran aux organisateurs pour recevoir votre prix.",quizLost:"Ce n'est pas assez : il faut au moins {p} bonnes réponses. Vous pouvez réessayer.",quizRetry:"Réessayer",quizScore:"{s} bonnes réponses sur {t}",quizAttempt:"Tentative n° {n}",quizStops:"Étapes terminées : {n} sur {t}",quizPassedAt:"Réussi le {d}",quizNow:"Maintenant : {d}",quizGo:"Aller au quiz final →",supplied:"Image fournie par les organisateurs",
+  compassOn:"Boussole active : tenez le téléphone à plat devant vous.",compassGps:"Direction estimée d'après votre déplacement : faites quelques pas.",compassOff:"Boussole indisponible : la flèche est orientée comme la carte, nord en haut.",guideNoGps:"Sans position, la flèche ne fonctionne pas : suivez la ligne rouge et confirmez à la main.",waitFix:"Recherche de votre position…",
   
   facts:["14 étapes","1,7 km","environ 2 heures avec les visites","montées et escaliers"],
   gps:"Ma position",gpsOn:"Position active",gpsWait:"Recherche du GPS…",
@@ -223,7 +247,9 @@ const UI = {
   byT:"Projet",reset:"Effacer les étapes visitées",close:"Fermer",resetDone:"Étapes visitées effacées",visited:"visitée",noPhoto:"photo à venir"},
  de:{title:"Campobasso zu Fuß",sub:"Rundgang durch die Altstadt",intro:"Start",
   lede:"Ein Rundgang mit 14 Stationen von der Stadt des 19. Jahrhunderts hinauf zur Burg Monforte und zurück. Tippe auf „Tour starten“: Ein Pfeil führt dich von Station zu Station. Bei der Ankunft bestätigst du, und die Karte zum Ort öffnet sich.",
-  startTour:"Tour starten",browse:"Stationen ansehen",guideChip:"Kompass",headTo:"Auf zu Station {n}",remain:"{d} · etwa {m} Min.",imHere:"Ich bin da ✓",manual:"Von Hand bestätigen",exitGuide:"Tour beenden",nextGo:"Nächste Station →",thenNext:"Danach: {name}",tourDone:"Du hast die Tour geschafft. Glückwunsch!",nearToast:"Fast da: bestätige bei der Ankunft",hereNow:"Du bist da",factsT:"Kurz gefasst",tipT:"Achte auf",moreT:"Mehr erfahren",cropped:"Ausschnitt",compassOn:"Kompass aktiv: Halte das Handy flach vor dich.",compassGps:"Richtung aus deiner Bewegung geschätzt: Geh ein paar Schritte.",compassOff:"Kompass nicht verfügbar: Der Pfeil ist wie die Karte ausgerichtet, Norden oben.",guideNoGps:"Ohne Standort funktioniert der Pfeil nicht: Folge der roten Linie und bestätige von Hand.",waitFix:"Suche deinen Standort…",
+  startTour:"Tour starten",browse:"Stationen ansehen",guideChip:"Kompass",headTo:"Auf zu Station {n}",remain:"{d} · etwa {m} Min.",imHere:"Ich bin da ✓",manual:"Von Hand bestätigen",exitGuide:"Tour beenden",nextGo:"Nächste Station →",thenNext:"Danach: {name}",tourDone:"Du hast die Tour geschafft. Glückwunsch!",nearToast:"Fast da: bestätige bei der Ankunft",hereNow:"Du bist da",factsT:"Kurz gefasst",tipT:"Achte auf",moreT:"Mehr erfahren",cropped:"Ausschnitt",
+  quizChip:"Quiz",quizT:"Abschlussquiz",quizIntro:"Am Ende der Tour wartet ein Quiz mit {n} Fragen zu dem, was du in den Karten gelesen hast: Mit mindestens {p} richtigen Antworten gewinnst du einen Preis.",quizLocked:"Das Quiz wird freigeschaltet, wenn du alle Stationen geschafft hast: Du bist bei {n} von {t}.",quizStart:"Quiz starten",quizQ:"Frage {n} von {t}",quizRight:"Richtig!",quizWrong:"Falsch. Die richtige Antwort ist: {a}",quizNext:"Weiter →",quizSee:"Ergebnis ansehen",quizWon:"Du hast gewonnen!",quizWonText:"Zeig diesen Bildschirm den Organisatoren, um deinen Preis abzuholen.",quizLost:"Das reicht nicht: Du brauchst mindestens {p} richtige Antworten. Du kannst es noch einmal versuchen.",quizRetry:"Noch einmal",quizScore:"{s} richtige Antworten von {t}",quizAttempt:"Versuch Nr. {n}",quizStops:"Geschaffte Stationen: {n} von {t}",quizPassedAt:"Bestanden am {d}",quizNow:"Jetzt: {d}",quizGo:"Zum Abschlussquiz →",supplied:"Bild von den Organisatoren bereitgestellt",
+  compassOn:"Kompass aktiv: Halte das Handy flach vor dich.",compassGps:"Richtung aus deiner Bewegung geschätzt: Geh ein paar Schritte.",compassOff:"Kompass nicht verfügbar: Der Pfeil ist wie die Karte ausgerichtet, Norden oben.",guideNoGps:"Ohne Standort funktioniert der Pfeil nicht: Folge der roten Linie und bestätige von Hand.",waitFix:"Suche deinen Standort…",
   
   facts:["14 Stationen","1,7 km","etwa 2 Stunden mit Besichtigungen","Steigungen und Treppen"],
   gps:"Mein Standort",gpsOn:"Standort aktiv",gpsWait:"Suche GPS…",
@@ -248,10 +274,14 @@ const LOOKAHEAD_M = 30;       // the arrow aims this far ahead along the walking
 const SHARP_TURN_DEG = 45;    // ...or at the next corner sharper than this, so it never points through a wall
 const CORNER_MIN_M = 8;       // a corner closer than this is treated as already reached
 const WALK_M_PER_MIN = 60;    // slow pace: slopes and stairs
+const QUIZ_SIZE = 10;         // questions per attempt, drawn from one per stop
+const QUIZ_PASS = 8;          // correct answers needed to win
+const QUIZ_KEY = "tourcb-quiz";
+const QUIZ_PREVIEW = new URLSearchParams(location.search).has("quiz");   // organisers: ?quiz opens it without walking
 const COMPASS_FRESH_MS = 3000;// a compass reading older than this is ignored
 
-const state = {lang:"it", stops:[], credits:{}, route:null, cur:-1, visited:new Set(), me:null, acc:0, watch:null, follow:true, wake:null, minimized:false,
-  guide:null, heading:null, headingSrc:null, compassAt:0, compassOn:false, arrowAngle:0};
+const state = {lang:DEFAULT_LANG, stops:[], credits:{}, route:null, cur:-1, visited:new Set(), me:null, acc:0, watch:null, follow:true, wake:null, minimized:false,
+  guide:null, quizData:[], quiz:null, quizLog:{attempts:0, won:null}, heading:null, headingSrc:null, compassAt:0, compassOn:false, arrowAngle:0};
 const $ = s => document.querySelector(s);
 const t = (k, vars={}) => String(UI[state.lang][k]).replace(/\{(\w+)\}/g, (_, v) => vars[v] ?? "");
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -260,8 +290,7 @@ function pickLang(){
   const q = new URLSearchParams(location.search).get("lang");
   if (LANGS.includes(q)) return q;
   try { const s = localStorage.getItem("tourcb-lang"); if (LANGS.includes(s)) return s; } catch(e) {}
-  const nav = (navigator.languages || [navigator.language || "en"]).map(l => l.slice(0,2));
-  return nav.find(l => LANGS.includes(l)) || "en";
+  return DEFAULT_LANG;
 }
 function loadVisited(){
   try { return new Set(JSON.parse(localStorage.getItem(STORE_KEY) || "[]")); } catch(e) { return new Set(); }
@@ -349,6 +378,8 @@ function renderGpsButton(){
 function renderChips(){
   const chips = [`<button type="button" class="chip intro ${state.cur<0?"on":""}" data-i="-1">${esc(t(state.guide ? "guideChip" : "intro"))}</button>`]
     .concat(state.stops.map((s,i) => `<button type="button" class="chip ${i===state.cur?"on":""} ${state.visited.has(s.id)?"visited":""}" data-i="${i}" title="${esc(s.name[state.lang])}">${i+1}${state.visited.has(s.id)?" ✓":""}</button>`));
+  const n = state.stops.length;
+  chips.push(`<button type="button" class="chip quiz ${state.cur>=n?"on":""} ${quizUnlocked()?"":"locked"}" data-i="${n}">${esc(t("quizChip"))}</button>`);
   $("#chips").innerHTML = chips.join("");
   const on = $("#chips .on"); if (on) on.scrollIntoView({block:"nearest", inline:"center", behavior:"smooth"});
 }
@@ -356,6 +387,8 @@ function photoHtml(s, i){
   if (!s.img) return `<div class="ph" aria-hidden="true"><b>${i+1}</b><span>${esc(t("noPhoto"))}</span></div>`;
   const c = state.credits[s.img] || {};
   const cap = s.caption ? esc(s.caption[state.lang]) + " · " : "";
+  if (c.note === "supplied") return `<figure class="fig"><img src="img/${s.img}.jpg" alt="${esc(s.name[state.lang])}" loading="lazy">
+    <figcaption>${cap}${esc(t("supplied"))}</figcaption></figure>`;
   const lic = c.license_url ? `<a href="${esc(c.license_url)}" target="_blank" rel="noopener">${esc(c.license||"")}</a>` : esc(c.license||"");
   return `<figure class="fig"><img src="img/${s.img}.jpg" alt="${esc(s.name[state.lang])}" loading="lazy">
     <figcaption>${cap}${esc(t("photosT"))}: <a href="${esc(c.source||"#")}" target="_blank" rel="noopener">${esc(c.author||"Wikimedia Commons")}</a>, ${lic}${c.note === "cropped" ? ` (${esc(t("cropped"))})` : ""}</figcaption></figure>`;
@@ -365,6 +398,7 @@ function renderIntro(){
     <h2>${esc(t("title"))}</h2>
     <div class="facts">${UI[state.lang].facts.map(f => `<span>${esc(f)}</span>`).join("")}</div>
     <p>${esc(t("lede"))}</p>
+    <p>${esc(t("quizIntro",{n:QUIZ_SIZE, p:QUIZ_PASS}))}</p>
     <p class="note">${esc(t("privacy"))}</p>
     <div class="actions">
       <button class="btn primary big" type="button" id="startbtn">${esc(t("startTour"))}</button>
@@ -389,6 +423,7 @@ function renderStop(i){
   if ($("#nextbtn")) $("#nextbtn").onclick = () => select(i+1);
   if ($("#g-next")) $("#g-next").onclick = goNext;
   if ($("#g-exit")) $("#g-exit").onclick = exitGuide;
+  if ($("#g-quiz")) $("#g-quiz").onclick = () => { state.guide = null; stopCompass(); showLeg(); select(state.stops.length); };
 }
 /* Key facts, what to look for on site and further reading, when the stop has them. */
 function stopExtraHtml(s){
@@ -402,7 +437,8 @@ function stopExtraHtml(s){
 function stopNavHtml(i){
   const n = state.stops.length, g = state.guide;
   if (g && g.phase === "read" && g.target === i){
-    if (i === n-1) return `<div class="gnext"><b>${esc(t("tourDone"))}</b><button class="btn" type="button" id="g-exit">${esc(t("exitGuide"))}</button></div>`;
+    if (i === n-1) return `<div class="gnext"><b>${esc(t("tourDone"))}</b><button class="btn primary big" type="button" id="g-quiz">${esc(t("quizGo"))}</button>
+      <button class="btn quiet" type="button" id="g-exit">${esc(t("exitGuide"))}</button></div>`;
     return `<div class="gnext"><span class="note">${esc(t("thenNext",{name:state.stops[i+1].name[state.lang]}))}</span>
       <button class="btn primary big" type="button" id="g-next">${esc(t("nextGo"))}</button></div>`;
   }
@@ -413,7 +449,11 @@ function stopNavHtml(i){
 }
 function renderCard(){
   $("#card").scrollTop = 0;
-  if (state.cur >= 0) renderStop(state.cur); else if (state.guide) renderGuide(); else renderIntro();
+  clearInterval(quizClock);
+  if (state.cur >= state.stops.length) renderQuiz();
+  else if (state.cur >= 0) renderStop(state.cur);
+  else if (state.guide) renderGuide();
+  else renderIntro();
 }
 function renderMarkers(){
   state.stops.forEach((s,i) => {
@@ -429,6 +469,7 @@ function renderAll(){ renderHeader(); renderChips(); renderCard(); renderMarkers
 function renderInfo(){
   const photos = state.stops.filter(s => s.img).map(s => {
     const c = state.credits[s.img] || {};
+    if (c.note === "supplied") return `<li>${esc(s.name[state.lang])}: ${esc(t("supplied"))}</li>`;
     return `<li>${esc(s.name[state.lang])}: <a href="${esc(c.source)}" target="_blank" rel="noopener">${esc(c.author)}</a>, ${esc(c.license)}${c.note === "cropped" ? ` (${esc(t("cropped"))})` : ""}</li>`;
   }).join("");
   const hero = state.credits.hero;
@@ -497,7 +538,10 @@ function select(i){
   state.cur = i;
   if (state.minimized) setMinimized(false);
   renderChips(); renderCard(); renderMarkers();
-  if (i >= 0) flyToStop(i); else if (g) focusGuide(); else fitRoute();
+  if (i >= state.stops.length) fitRoute();          // the quiz card: show the whole walk
+  else if (i >= 0) flyToStop(i);
+  else if (g) focusGuide();
+  else fitRoute();
 }
 function setMinimized(v){
   state.minimized = v;
@@ -549,7 +593,7 @@ function onPos(pos){
   }
   renderGpsButton();
   updateGuide();
-  if (state.cur >= 0){ const k = document.querySelector("#card .dist"); if (k) k.textContent = t("away",{d:fmtDist(haversine(state.me,[state.stops[state.cur].lon,state.stops[state.cur].lat]))}); else renderCard(); }
+  if (state.cur >= 0 && state.cur < state.stops.length){ const k = document.querySelector("#card .dist"); if (k) k.textContent = t("away",{d:fmtDist(haversine(state.me,[state.stops[state.cur].lon,state.stops[state.cur].lat]))}); else renderCard(); }
 }
 function arrive(i){
   const s = state.stops[i];
@@ -557,7 +601,8 @@ function arrive(i){
   state.visited.add(s.id); saveVisited();
   if (navigator.vibrate) navigator.vibrate([120,80,120]);
   toast(t("arrived",{name:s.name[state.lang]}));
-  select(i);
+  if (state.cur < state.stops.length) select(i);
+  else { renderChips(); renderMarkers(); }   // never pull the walker out of the quiz
 }
 function onPosError(err){
   if (err.code === 1){ gpsMessage(t("gpsDenied"), true); stopWatchOnly(); }
@@ -729,6 +774,92 @@ function exitGuide(){
   stopCompass(); showLeg(); select(-1);
 }
 
+/* ---------- final quiz ---------- */
+function loadQuizLog(){
+  try { return Object.assign({attempts:0, won:null}, JSON.parse(localStorage.getItem(QUIZ_KEY) || "{}")); } catch(e) { return {attempts:0, won:null}; }
+}
+function saveQuizLog(){
+  try { localStorage.setItem(QUIZ_KEY, JSON.stringify(state.quizLog)); } catch(e) {}
+}
+function shuffled(list){
+  const out = list.slice();
+  for (let i = out.length-1; i > 0; i--){ const j = Math.floor(Math.random()*(i+1)); [out[i], out[j]] = [out[j], out[i]]; }
+  return out;
+}
+function visitedCount(){ return state.stops.filter(s => state.visited.has(s.id)).length; }
+function quizUnlocked(){ return QUIZ_PREVIEW || visitedCount() === state.stops.length; }
+function startQuiz(){
+  state.quizLog.attempts += 1; saveQuizLog();
+  const items = shuffled(state.quizData).slice(0, QUIZ_SIZE).map(q => ({q, order:shuffled(q.options.map((_, k) => k))}));
+  state.quiz = {items, pos:0, score:0, picked:null, done:false};
+  renderCard();
+}
+function pickAnswer(k){
+  const z = state.quiz, item = z.items[z.pos];
+  if (z.picked !== null) return;
+  z.picked = k;
+  if (item.order[k] === item.q.answer) z.score += 1;
+  renderCard();
+}
+function nextQuestion(){
+  const z = state.quiz;
+  if (z.pos < z.items.length-1){ z.pos += 1; z.picked = null; }
+  else {
+    z.done = true;
+    if (z.score >= QUIZ_PASS && !state.quizLog.won){
+      state.quizLog.won = {score:z.score, of:z.items.length, attempt:state.quizLog.attempts, at:new Date().toISOString()};
+      saveQuizLog();
+    }
+  }
+  renderCard();
+}
+function fmtDateTime(d){ return d.toLocaleString(state.lang, {dateStyle:"medium", timeStyle:"medium"}); }
+let quizClock = 0;
+function renderQuiz(){
+  const L = state.lang, z = state.quiz, won = state.quizLog.won, total = state.stops.length, card = $("#card");
+  const head = `<div class="k"><span>${esc(t("quizT"))}</span></div>`;
+  if (!quizUnlocked()){
+    card.innerHTML = `${head}<h2>${esc(t("quizT"))}</h2><p>${esc(t("quizIntro",{n:QUIZ_SIZE, p:QUIZ_PASS}))}</p>
+      <p class="note">${esc(t("quizLocked",{n:visitedCount(), t:total}))}</p>`;
+    return;
+  }
+  if (z && !z.done){                                  // a question
+    const item = z.items[z.pos], right = item.order.indexOf(item.q.answer), answered = z.picked !== null, ok = z.picked === right;
+    const opts = item.order.map((oi, k) => {
+      const cls = !answered ? "" : k === right ? "ok" : k === z.picked ? "ko" : "";
+      return `<button type="button" class="opt ${cls}" data-k="${k}" ${answered ? "disabled" : ""}>${esc(item.q.options[oi][L])}</button>`;
+    }).join("");
+    const verdict = !answered ? "" : `<p class="verdict ${ok ? "right" : "wrong"}">${esc(ok ? t("quizRight") : t("quizWrong",{a:item.q.options[item.q.answer][L]}))}</p>
+      <button class="btn primary big" type="button" id="q-next">${esc(t(z.pos === z.items.length-1 ? "quizSee" : "quizNext"))}</button>`;
+    card.innerHTML = `<div class="k"><span>${esc(t("quizQ",{n:z.pos+1, t:z.items.length}))}</span></div>
+      <h2 class="qq">${esc(item.q.q[L])}</h2><div class="opts">${opts}</div>${verdict}`;
+    card.querySelectorAll(".opt").forEach(b => { b.onclick = () => pickAnswer(+b.dataset.k); });
+    if ($("#q-next")) $("#q-next").onclick = nextQuestion;
+    return;
+  }
+  if (won){                                           // the prize screen, shown to the organisers
+    card.innerHTML = `${head}<h2>${esc(t("quizWon"))}</h2><p>${esc(t("quizWonText"))}</p>
+      <div class="ticket">
+        <div class="big">${won.score}/${won.of}</div>
+        <div>${esc(t("quizScore",{s:won.score, t:won.of}))}</div>
+        <div>${esc(t("quizStops",{n:visitedCount(), t:total}))} · ${esc(t("quizAttempt",{n:won.attempt}))}</div>
+        <div>${esc(t("quizPassedAt",{d:fmtDateTime(new Date(won.at))}))}</div>
+        <div class="clock" id="q-clock"></div>
+      </div>`;
+    const tick = () => { const el = document.getElementById("q-clock"); if (el) el.textContent = t("quizNow",{d:fmtDateTime(new Date())}); };
+    tick(); quizClock = setInterval(tick, 1000);      // a running clock: a forwarded screenshot shows a stale time
+    return;
+  }
+  if (z && z.done){                                   // not enough correct answers
+    card.innerHTML = `${head}<h2>${esc(t("quizScore",{s:z.score, t:z.items.length}))}</h2><p>${esc(t("quizLost",{p:QUIZ_PASS}))}</p>
+      <div class="actions"><button class="btn primary big" type="button" id="q-start">${esc(t("quizRetry"))}</button></div>`;
+  } else {
+    card.innerHTML = `${head}<h2>${esc(t("quizT"))}</h2><p>${esc(t("quizIntro",{n:QUIZ_SIZE, p:QUIZ_PASS}))}</p>
+      <div class="actions"><button class="btn primary big" type="button" id="q-start">${esc(t("quizStart"))}</button></div>`;
+  }
+  $("#q-start").onclick = startQuiz;
+}
+
 /* ---------- events ---------- */
 $("#langs").addEventListener("click", e => {
   const l = e.target.dataset && e.target.dataset.l; if (!l) return;
@@ -755,8 +886,9 @@ document.addEventListener("keydown", e => {
   state.lang = pickLang();
   state.visited = loadVisited();
   try {
-    const [stops, route, credits] = await Promise.all(["data/stops.json","data/route.geojson","data/credits.json"].map(u => fetch(u).then(r => { if (!r.ok) throw new Error(u+" "+r.status); return r.json(); })));
-    state.stops = stops; state.route = route; state.credits = credits;
+    const [stops, route, credits, quiz] = await Promise.all(["data/stops.json","data/route.geojson","data/credits.json","data/quiz.json"].map(u => fetch(u).then(r => { if (!r.ok) throw new Error(u+" "+r.status); return r.json(); })));
+    state.stops = stops; state.route = route; state.credits = credits; state.quizData = quiz;
+    state.quizLog = loadQuizLog();
   } catch(err) {
     console.error(err);
     $("#card").innerHTML = `<p>Error loading the tour data. Please reload the page.</p>`;

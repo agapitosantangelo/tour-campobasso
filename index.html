@@ -49,6 +49,7 @@ header h1 small{font-weight:400;color:var(--ink-mute);font-size:.9rem;margin-lef
 .mk{width:28px;height:28px;border-radius:50%;background:var(--paper);border:2px solid var(--accent-h);color:var(--accent-h);font-family:var(--sans);font-size:.78rem;font-weight:600;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 1px 3px rgba(0,0,0,.25);transition:transform .15s}
 .mk.visited{background:var(--accent-h);color:#fff}
 .mk.active{transform:scale(1.3);border-color:var(--accent);background:var(--accent);color:#fff;z-index:5}
+.mk.target{border-color:var(--accent);color:var(--accent);box-shadow:0 0 0 6px rgba(26,58,110,.22),0 1px 3px rgba(0,0,0,.25)}
 /* bottom panel */
 #panel{position:fixed;left:50%;transform:translateX(-50%);bottom:0;width:min(760px,100%);max-height:62vh;display:flex;flex-direction:column;background:var(--paper);border:1px solid var(--rule);border-bottom:0;border-radius:14px 14px 0 0;box-shadow:0 -4px 18px rgba(0,0,0,.12);z-index:25;padding-bottom:env(safe-area-inset-bottom)}
 #panel.min #card{display:none}
@@ -80,6 +81,20 @@ header h1 small{font-weight:400;color:var(--ink-mute);font-size:.9rem;margin-lef
 .btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
 .btn:disabled{opacity:.4;cursor:default}
 .nav{display:flex;justify-content:space-between;gap:.5rem;margin-top:.6rem}
+/* guided tour */
+.guide{display:flex;gap:14px;align-items:center}
+.compass{flex:none;width:104px;height:104px;border-radius:50%;border:2px solid var(--accent);background:var(--bg);display:flex;align-items:center;justify-content:center;position:relative}
+.compass::before{content:"";position:absolute;top:-8px;left:50%;width:3px;height:11px;background:var(--accent);transform:translateX(-50%);border-radius:2px}
+.compass svg{width:80px;height:80px;fill:var(--accent-h);transition:transform .15s linear}
+.compass.wait{border-color:var(--rule)}
+.compass.wait::before{background:var(--rule)}
+.compass.wait svg{fill:var(--rule);animation:pulse 1.2s infinite}
+.gtext{min-width:0;flex:1}
+.gdist{font-family:var(--sans);font-size:1.2rem;font-weight:600;color:var(--me);margin:.1rem 0 .25rem}
+.btn.big{font-size:.95rem;padding:.75rem 1.2rem;flex:1 1 100%;justify-content:center}
+.btn.quiet{border-color:transparent;background:none;color:var(--ink-mute)}
+.gnext{display:flex;flex-direction:column;gap:.4rem;margin-top:.8rem}
+.gnext b{font-size:1.05rem}
 /* toast */
 #toast{position:fixed;left:50%;top:calc(var(--head) + 14px);transform:translateX(-50%) translateY(-20px);opacity:0;pointer-events:none;background:var(--ok);color:#fff;font-family:var(--sans);font-size:.85rem;font-weight:500;padding:.55rem 1rem;border-radius:999px;box-shadow:0 2px 10px rgba(0,0,0,.2);z-index:40;transition:all .3s;max-width:90vw;text-align:center}
 #toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
@@ -130,9 +145,11 @@ const LANGS = ["it","en","es","fr","de"];
 const LANG_NAMES = {it:"Italiano",en:"English",es:"Español",fr:"Français",de:"Deutsch"};
 const UI = {
  it:{title:"Campobasso a piedi",sub:"Tour del centro storico",intro:"Inizio",
-  lede:"Un giro di 14 tappe dalla città ottocentesca al Castello Monforte e ritorno. Attiva la posizione per vedere dove sei sulla mappa: quando arrivi vicino a una tappa, la sua scheda si apre da sola.",
-  facts:["14 tappe","2,1 km","circa 2 ore con le soste","salite e scalinate"],
-  start:"Inizia dalla tappa 1",gps:"La mia posizione",gpsOn:"Posizione attiva",gpsWait:"Cerco il GPS…",
+  lede:"Un giro di 14 tappe dalla città ottocentesca al Castello Monforte e ritorno. Premi «Inizia il tour»: una freccia ti guida da una tappa all'altra. Quando arrivi confermi, e si apre la scheda del luogo.",
+  startTour:"Inizia il tour",browse:"Sfoglia le tappe",guideChip:"Bussola",headTo:"Vai verso la tappa {n}",remain:"{d} · circa {m} min",imHere:"Ci sono ✓",manual:"Conferma a mano",exitGuide:"Esci dal tour",nextGo:"Prossima tappa →",thenNext:"Poi: {name}",tourDone:"Hai completato il tour. Complimenti!",nearToast:"Ci sei quasi: conferma quando arrivi",hereNow:"Ci sei",compassOn:"Bussola attiva: tieni il telefono piatto davanti a te.",compassGps:"Direzione stimata dal tuo movimento: cammina qualche passo.",compassOff:"Bussola non disponibile: la freccia è orientata come la mappa, con il nord in alto.",guideNoGps:"Senza posizione la freccia non funziona: segui la linea rossa e conferma a mano.",waitFix:"Cerco la tua posizione…",
+  
+  facts:["14 tappe","1,8 km","circa 2 ore con le soste","salite e scalinate"],
+  gps:"La mia posizione",gpsOn:"Posizione attiva",gpsWait:"Cerco il GPS…",
   gpsDenied:"Permesso di posizione negato. Consentilo nelle impostazioni del browser per questo sito e riprova.",
   gpsUnavail:"Posizione non disponibile. Prova all'aperto e controlla che la localizzazione sia attiva.",
   gpsNo:"Questo browser non supporta la geolocalizzazione.",acc:"precisione ±{a} m",
@@ -145,9 +162,11 @@ const UI = {
   mapText:"Dati © contributori OpenStreetMap · stile OpenFreeMap · percorso pedonale calcolato con OSRM.",
   byT:"Progetto",reset:"Azzera tappe visitate",close:"Chiudi",resetDone:"Tappe visitate azzerate",visited:"visitata",noPhoto:"foto in arrivo"},
  en:{title:"Campobasso on foot",sub:"Old town walking tour",intro:"Start",
-  lede:"A 14-stop walk from the 19th-century town up to Monforte Castle and back. Turn on your location to see where you are on the map: when you get close to a stop, its card opens by itself.",
-  facts:["14 stops","2.1 km","about 2 hours with visits","slopes and stairs"],
-  start:"Start from stop 1",gps:"Show my location",gpsOn:"Location on",gpsWait:"Looking for GPS…",
+  lede:"A 14-stop walk from the 19th-century town up to Monforte Castle and back. Tap 'Start the tour': an arrow guides you from one stop to the next. When you arrive you confirm, and the card for that place opens.",
+  startTour:"Start the tour",browse:"Browse the stops",guideChip:"Compass",headTo:"Head to stop {n}",remain:"{d} · about {m} min",imHere:"I'm here ✓",manual:"Confirm manually",exitGuide:"Exit the tour",nextGo:"Next stop →",thenNext:"Next: {name}",tourDone:"You have completed the tour. Well done!",nearToast:"Almost there: confirm when you arrive",hereNow:"You are here",compassOn:"Compass on: hold your phone flat in front of you.",compassGps:"Direction estimated from your movement: walk a few steps.",compassOff:"Compass not available: the arrow is oriented like the map, north up.",guideNoGps:"Without your location the arrow cannot work: follow the red line and confirm manually.",waitFix:"Looking for your location…",
+  
+  facts:["14 stops","1.8 km","about 2 hours with visits","slopes and stairs"],
+  gps:"Show my location",gpsOn:"Location on",gpsWait:"Looking for GPS…",
   gpsDenied:"Location permission denied. Allow it for this site in your browser settings and try again.",
   gpsUnavail:"Location unavailable. Try outdoors and check that location services are on.",
   gpsNo:"This browser does not support geolocation.",acc:"accuracy ±{a} m",
@@ -160,9 +179,11 @@ const UI = {
   mapText:"Data © OpenStreetMap contributors · OpenFreeMap style · walking route computed with OSRM.",
   byT:"Project",reset:"Reset visited stops",close:"Close",resetDone:"Visited stops reset",visited:"visited",noPhoto:"photo coming soon"},
  es:{title:"Campobasso a pie",sub:"Ruta por el casco antiguo",intro:"Inicio",
-  lede:"Un paseo de 14 paradas desde la ciudad del siglo XIX hasta el Castillo Monforte y vuelta. Activa tu ubicación para ver dónde estás en el mapa: al acercarte a una parada, su ficha se abre sola.",
-  facts:["14 paradas","2,1 km","unas 2 horas con visitas","cuestas y escaleras"],
-  start:"Empezar por la parada 1",gps:"Mi ubicación",gpsOn:"Ubicación activa",gpsWait:"Buscando GPS…",
+  lede:"Un paseo de 14 paradas desde la ciudad del siglo XIX hasta el Castillo Monforte y vuelta. Pulsa «Empezar la ruta»: una flecha te guía de una parada a la siguiente. Al llegar confirmas y se abre la ficha del lugar.",
+  startTour:"Empezar la ruta",browse:"Ver las paradas",guideChip:"Brújula",headTo:"Ve hacia la parada {n}",remain:"{d} · unos {m} min",imHere:"Ya estoy ✓",manual:"Confirmar a mano",exitGuide:"Salir de la ruta",nextGo:"Siguiente parada →",thenNext:"Después: {name}",tourDone:"Has completado la ruta. ¡Enhorabuena!",nearToast:"Ya casi estás: confirma al llegar",hereNow:"Ya estás aquí",compassOn:"Brújula activa: mantén el teléfono plano delante de ti.",compassGps:"Dirección estimada por tu movimiento: camina unos pasos.",compassOff:"Brújula no disponible: la flecha está orientada como el mapa, con el norte arriba.",guideNoGps:"Sin ubicación la flecha no funciona: sigue la línea roja y confirma a mano.",waitFix:"Buscando tu ubicación…",
+  
+  facts:["14 paradas","1,8 km","unas 2 horas con visitas","cuestas y escaleras"],
+  gps:"Mi ubicación",gpsOn:"Ubicación activa",gpsWait:"Buscando GPS…",
   gpsDenied:"Permiso de ubicación denegado. Permítelo para este sitio en los ajustes del navegador y vuelve a intentarlo.",
   gpsUnavail:"Ubicación no disponible. Prueba al aire libre y comprueba que la localización esté activada.",
   gpsNo:"Este navegador no admite la geolocalización.",acc:"precisión ±{a} m",
@@ -175,9 +196,11 @@ const UI = {
   mapText:"Datos © colaboradores de OpenStreetMap · estilo OpenFreeMap · ruta a pie calculada con OSRM.",
   byT:"Proyecto",reset:"Borrar paradas visitadas",close:"Cerrar",resetDone:"Paradas visitadas borradas",visited:"visitada",noPhoto:"foto próximamente"},
  fr:{title:"Campobasso à pied",sub:"Visite de la vieille ville",intro:"Début",
-  lede:"Une balade en 14 étapes, de la ville du XIXe siècle jusqu'au château Monforte et retour. Activez votre position pour vous voir sur la carte : près d'une étape, sa fiche s'ouvre toute seule.",
-  facts:["14 étapes","2,1 km","environ 2 heures avec les visites","montées et escaliers"],
-  start:"Commencer par l'étape 1",gps:"Ma position",gpsOn:"Position active",gpsWait:"Recherche du GPS…",
+  lede:"Une balade en 14 étapes, de la ville du XIXe siècle jusqu'au château Monforte et retour. Touchez « Commencer la visite » : une flèche vous guide d'une étape à l'autre. À l'arrivée, vous confirmez et la fiche du lieu s'ouvre.",
+  startTour:"Commencer la visite",browse:"Parcourir les étapes",guideChip:"Boussole",headTo:"Direction l'étape {n}",remain:"{d} · environ {m} min",imHere:"J'y suis ✓",manual:"Confirmer à la main",exitGuide:"Quitter la visite",nextGo:"Étape suivante →",thenNext:"Ensuite : {name}",tourDone:"Vous avez terminé la visite. Bravo !",nearToast:"Vous y êtes presque : confirmez à l'arrivée",hereNow:"Vous y êtes",compassOn:"Boussole active : tenez le téléphone à plat devant vous.",compassGps:"Direction estimée d'après votre déplacement : faites quelques pas.",compassOff:"Boussole indisponible : la flèche est orientée comme la carte, nord en haut.",guideNoGps:"Sans position, la flèche ne fonctionne pas : suivez la ligne rouge et confirmez à la main.",waitFix:"Recherche de votre position…",
+  
+  facts:["14 étapes","1,8 km","environ 2 heures avec les visites","montées et escaliers"],
+  gps:"Ma position",gpsOn:"Position active",gpsWait:"Recherche du GPS…",
   gpsDenied:"Autorisation de localisation refusée. Autorisez-la pour ce site dans les réglages du navigateur et réessayez.",
   gpsUnavail:"Position indisponible. Essayez en plein air et vérifiez que la localisation est activée.",
   gpsNo:"Ce navigateur ne prend pas en charge la géolocalisation.",acc:"précision ±{a} m",
@@ -190,9 +213,11 @@ const UI = {
   mapText:"Données © contributeurs OpenStreetMap · style OpenFreeMap · itinéraire piéton calculé avec OSRM.",
   byT:"Projet",reset:"Effacer les étapes visitées",close:"Fermer",resetDone:"Étapes visitées effacées",visited:"visitée",noPhoto:"photo à venir"},
  de:{title:"Campobasso zu Fuß",sub:"Rundgang durch die Altstadt",intro:"Start",
-  lede:"Ein Rundgang mit 14 Stationen von der Stadt des 19. Jahrhunderts hinauf zur Burg Monforte und zurück. Schalte deinen Standort ein, um dich auf der Karte zu sehen: In der Nähe einer Station öffnet sich ihre Karte von selbst.",
-  facts:["14 Stationen","2,1 km","etwa 2 Stunden mit Besichtigungen","Steigungen und Treppen"],
-  start:"Bei Station 1 beginnen",gps:"Mein Standort",gpsOn:"Standort aktiv",gpsWait:"Suche GPS…",
+  lede:"Ein Rundgang mit 14 Stationen von der Stadt des 19. Jahrhunderts hinauf zur Burg Monforte und zurück. Tippe auf „Tour starten“: Ein Pfeil führt dich von Station zu Station. Bei der Ankunft bestätigst du, und die Karte zum Ort öffnet sich.",
+  startTour:"Tour starten",browse:"Stationen ansehen",guideChip:"Kompass",headTo:"Auf zu Station {n}",remain:"{d} · etwa {m} Min.",imHere:"Ich bin da ✓",manual:"Von Hand bestätigen",exitGuide:"Tour beenden",nextGo:"Nächste Station →",thenNext:"Danach: {name}",tourDone:"Du hast die Tour geschafft. Glückwunsch!",nearToast:"Fast da: bestätige bei der Ankunft",hereNow:"Du bist da",compassOn:"Kompass aktiv: Halte das Handy flach vor dich.",compassGps:"Richtung aus deiner Bewegung geschätzt: Geh ein paar Schritte.",compassOff:"Kompass nicht verfügbar: Der Pfeil ist wie die Karte ausgerichtet, Norden oben.",guideNoGps:"Ohne Standort funktioniert der Pfeil nicht: Folge der roten Linie und bestätige von Hand.",waitFix:"Suche deinen Standort…",
+  
+  facts:["14 Stationen","1,8 km","etwa 2 Stunden mit Besichtigungen","Steigungen und Treppen"],
+  gps:"Mein Standort",gpsOn:"Standort aktiv",gpsWait:"Suche GPS…",
   gpsDenied:"Standortzugriff verweigert. Erlaube ihn für diese Seite in den Browsereinstellungen und versuche es erneut.",
   gpsUnavail:"Standort nicht verfügbar. Versuche es im Freien und prüfe, ob die Ortungsdienste aktiv sind.",
   gpsNo:"Dieser Browser unterstützt keine Standortbestimmung.",acc:"Genauigkeit ±{a} m",
@@ -208,8 +233,16 @@ const UI = {
 const ARRIVE_M = 35;          // radius that counts as "arrived" at a stop
 const FAR_M = 800;            // beyond this distance from every stop, show the "far" hint
 const STORE_KEY = "tourcb-visited";
+const CONFIRM_M = 40;         // within this distance the "I'm here" button unlocks
+const ACCESS_M = 25;          // ...or this close to the spot on the street where the route reaches the stop
+const LOOKAHEAD_M = 30;       // the arrow aims this far ahead along the walking route...
+const SHARP_TURN_DEG = 45;    // ...or at the next corner sharper than this, so it never points through a wall
+const CORNER_MIN_M = 8;       // a corner closer than this is treated as already reached
+const WALK_M_PER_MIN = 60;    // slow pace: slopes and stairs
+const COMPASS_FRESH_MS = 3000;// a compass reading older than this is ignored
 
-const state = {lang:"it", stops:[], credits:{}, route:null, cur:-1, visited:new Set(), me:null, watch:null, follow:true, wake:null, minimized:false};
+const state = {lang:"it", stops:[], credits:{}, route:null, cur:-1, visited:new Set(), me:null, acc:0, watch:null, follow:true, wake:null, minimized:false,
+  guide:null, heading:null, headingSrc:null, compassAt:0, compassOn:false, arrowAngle:0};
 const $ = s => document.querySelector(s);
 const t = (k, vars={}) => String(UI[state.lang][k]).replace(/\{(\w+)\}/g, (_, v) => vars[v] ?? "");
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -242,6 +275,40 @@ function circlePolygon(lon, lat, radius){
   for (let i = 0; i <= n; i++){ const a = 2*Math.PI*i/n; pts.push([lon + dLon*Math.cos(a), lat + dLat*Math.sin(a)]); }
   return {type:"Feature", geometry:{type:"Polygon", coordinates:[pts]}};
 }
+/* Initial bearing a -> b in degrees clockwise from north; points are [lon, lat]. */
+function bearing(a, b){
+  const r = Math.PI/180, dLon = (b[0]-a[0])*r;
+  const y = Math.sin(dLon)*Math.cos(b[1]*r);
+  const x = Math.cos(a[1]*r)*Math.sin(b[1]*r) - Math.sin(a[1]*r)*Math.cos(b[1]*r)*Math.cos(dLon);
+  return (Math.atan2(y, x)/r + 360) % 360;
+}
+/* Nearest point of a polyline to p, in metres: distance off the line, distance along it, total length. */
+function projectOnLine(p, line){
+  const k = Math.cos(p[1]*Math.PI/180), M = 111320;
+  const xy = c => [(c[0]-p[0])*k*M, (c[1]-p[1])*M];
+  let best = {off:Infinity, along:0}, acc = 0;
+  for (let i = 0; i < line.length-1; i++){
+    const a = xy(line[i]), b = xy(line[i+1]);
+    const dx = b[0]-a[0], dy = b[1]-a[1], len = Math.hypot(dx, dy);
+    const f = len ? Math.max(0, Math.min(1, -(a[0]*dx + a[1]*dy)/(len*len))) : 0;
+    const off = Math.hypot(a[0]+f*dx, a[1]+f*dy);
+    if (off < best.off) best = {off, along:acc + f*len};
+    acc += len;
+  }
+  return {off:best.off, along:best.along, total:acc};
+}
+function pointAlong(line, dist){
+  let acc = 0;
+  for (let i = 0; i < line.length-1; i++){
+    const len = haversine(line[i], line[i+1]);
+    if (len > 0 && acc + len >= dist){
+      const f = (dist-acc)/len;
+      return [line[i][0] + (line[i+1][0]-line[i][0])*f, line[i][1] + (line[i+1][1]-line[i][1])*f];
+    }
+    acc += len;
+  }
+  return line[line.length-1];
+}
 function toast(msg){
   const el = $("#toast"); el.textContent = msg; el.classList.add("show");
   clearTimeout(toast._t); toast._t = setTimeout(() => el.classList.remove("show"), 3500);
@@ -271,7 +338,7 @@ function renderGpsButton(){
   $("#followbtn").style.display = state.watch && state.me && !state.follow ? "inline-flex" : "none";
 }
 function renderChips(){
-  const chips = [`<button type="button" class="chip intro ${state.cur<0?"on":""}" data-i="-1">${esc(t("intro"))}</button>`]
+  const chips = [`<button type="button" class="chip intro ${state.cur<0?"on":""}" data-i="-1">${esc(t(state.guide ? "guideChip" : "intro"))}</button>`]
     .concat(state.stops.map((s,i) => `<button type="button" class="chip ${i===state.cur?"on":""} ${state.visited.has(s.id)?"visited":""}" data-i="${i}" title="${esc(s.name[state.lang])}">${i+1}${state.visited.has(s.id)?" ✓":""}</button>`));
   $("#chips").innerHTML = chips.join("");
   const on = $("#chips .on"); if (on) on.scrollIntoView({block:"nearest", inline:"center", behavior:"smooth"});
@@ -291,12 +358,12 @@ function renderIntro(){
     <p>${esc(t("lede"))}</p>
     <p class="note">${esc(t("privacy"))}</p>
     <div class="actions">
-      <button class="btn primary" type="button" id="startbtn">${esc(t("start"))}</button>
-      <button class="btn" type="button" id="gpsbtn2">${esc(t("gps"))}</button>
+      <button class="btn primary big" type="button" id="startbtn">${esc(t("startTour"))}</button>
+      <button class="btn" type="button" id="browsebtn">${esc(t("browse"))}</button>
       <a class="btn" href="locandina-${state.lang}.pdf" target="_blank" rel="noopener">${esc(t("poster"))}</a>
     </div>`;
-  $("#startbtn").onclick = () => select(0);
-  $("#gpsbtn2").onclick = () => { if (!state.watch) startGps(); };
+  $("#startbtn").onclick = startGuide;
+  $("#browsebtn").onclick = () => select(0);
 }
 function renderStop(i){
   const s = state.stops[i], n = state.stops.length;
@@ -306,22 +373,35 @@ function renderStop(i){
     <div class="k"><span>${esc(t("stopOf",{n:i+1,t:n}))}</span>${dist}${vis}</div>
     <h2>${esc(s.name[state.lang])}</h2>
     <p>${esc(s.text[state.lang])}</p>
-    <div class="nav">
+    ${stopNavHtml(i)}`;
+  if ($("#prevbtn")) $("#prevbtn").onclick = () => select(i-1);
+  if ($("#nextbtn")) $("#nextbtn").onclick = () => select(i+1);
+  if ($("#g-next")) $("#g-next").onclick = goNext;
+  if ($("#g-exit")) $("#g-exit").onclick = exitGuide;
+}
+/* Buttons under a stop card: guided (confirm -> next stop) or free browsing. */
+function stopNavHtml(i){
+  const n = state.stops.length, g = state.guide;
+  if (g && g.phase === "read" && g.target === i){
+    if (i === n-1) return `<div class="gnext"><b>${esc(t("tourDone"))}</b><button class="btn" type="button" id="g-exit">${esc(t("exitGuide"))}</button></div>`;
+    return `<div class="gnext"><span class="note">${esc(t("thenNext",{name:state.stops[i+1].name[state.lang]}))}</span>
+      <button class="btn primary big" type="button" id="g-next">${esc(t("nextGo"))}</button></div>`;
+  }
+  return `<div class="nav">
       <button class="btn" type="button" id="prevbtn" ${i===0?"disabled":""}>${esc(t("prev"))}</button>
       ${i<n-1 ? `<button class="btn primary" type="button" id="nextbtn">${esc(t("next"))}</button>` : `<span class="btn" aria-disabled="true">${esc(t("end"))}</span>`}
     </div>`;
-  $("#prevbtn").onclick = () => select(i-1);
-  if ($("#nextbtn")) $("#nextbtn").onclick = () => select(i+1);
 }
 function renderCard(){
   $("#card").scrollTop = 0;
-  if (state.cur < 0) renderIntro(); else renderStop(state.cur);
+  if (state.cur >= 0) renderStop(state.cur); else if (state.guide) renderGuide(); else renderIntro();
 }
 function renderMarkers(){
   state.stops.forEach((s,i) => {
     if (!s._el) return;
     s._el.classList.toggle("active", i === state.cur);
     s._el.classList.toggle("visited", state.visited.has(s.id));
+    s._el.classList.toggle("target", !!state.guide && state.guide.phase === "walk" && state.guide.target === i);
     s._el.title = `${i+1}. ${s.name[state.lang]}`;
   });
 }
@@ -346,10 +426,14 @@ function renderInfo(){
 /* ---------- map ---------- */
 let map;
 function panelPadding(){ return {top:60, bottom:$("#panel").offsetHeight + 20, left:40, right:40}; }
+/* The bottom panel covers part of the map: keep the map's own padding in step with it before every camera move.
+   (Passing `padding` to fitBounds instead would add to the padding already set and stop fitting on a phone.) */
+function syncPadding(){ map.setPadding(panelPadding()); }
 function fitRoute(){
   const b = new maplibregl.LngLatBounds();
   state.route.geometry.coordinates.forEach(c => b.extend(c));
-  map.fitBounds(b, {padding:panelPadding(), duration:600, maxZoom:17});
+  syncPadding();
+  map.fitBounds(b, {duration:600, maxZoom:17});
 }
 function initMap(){
   map = new maplibregl.Map({container:"map", style:"https://tiles.openfreemap.org/styles/positron",
@@ -359,6 +443,8 @@ function initMap(){
     map.addSource("route", {type:"geojson", data:state.route});
     map.addLayer({id:"route-casing", type:"line", source:"route", layout:{"line-join":"round","line-cap":"round"}, paint:{"line-color":"#fff","line-width":8}});
     map.addLayer({id:"route", type:"line", source:"route", layout:{"line-join":"round","line-cap":"round"}, paint:{"line-color":"#c14b3f","line-width":4,"line-opacity":.85}});
+    map.addSource("leg", {type:"geojson", data:{type:"FeatureCollection", features:[]}});
+    map.addLayer({id:"leg", type:"line", source:"leg", layout:{"line-join":"round","line-cap":"round"}, paint:{"line-color":"#1a3a6e","line-width":6}});
     map.addSource("acc", {type:"geojson", data:{type:"FeatureCollection", features:[]}});
     map.addLayer({id:"acc", type:"fill", source:"acc", paint:{"fill-color":"#2b6cb0","fill-opacity":.12}});
     map.addLayer({id:"acc-line", type:"line", source:"acc", paint:{"line-color":"#2b6cb0","line-width":1,"line-opacity":.4}});
@@ -373,23 +459,26 @@ function initMap(){
       new maplibregl.Marker({element:el}).setLngLat([s.lon,s.lat]).addTo(map);
     });
     renderMarkers();
-    drawMe();
-    if (state.me && state.follow) map.jumpTo({center:state.me, zoom:17, padding:panelPadding()}); else fitRoute();
+    drawMe(); showLeg();
+    if (state.me && state.follow){ syncPadding(); map.jumpTo({center:state.me, zoom:17}); } else fitRoute();
   });
   map.on("dragstart", () => { if (state.watch){ state.follow = false; renderGpsButton(); } });
 }
 function flyToStop(i){
   if (!map) return;
   const s = state.stops[i];
-  map.easeTo({center:[s.lon,s.lat], zoom:Math.max(map.getZoom(),17), padding:panelPadding(), duration:700});
+  syncPadding();
+  map.easeTo({center:[s.lon,s.lat], zoom:Math.max(map.getZoom(),17), duration:700});
 }
 
 /* ---------- navigation ---------- */
 function select(i){
+  const g = state.guide;
+  if (i < 0 && g && g.phase === "read") i = g.target;   // the compass chip brings back the stop being read
   state.cur = i;
   if (state.minimized) setMinimized(false);
   renderChips(); renderCard(); renderMarkers();
-  if (i >= 0) flyToStop(i); else fitRoute();
+  if (i >= 0) flyToStop(i); else if (g) focusGuide(); else fitRoute();
 }
 function setMinimized(v){
   state.minimized = v;
@@ -408,7 +497,7 @@ function stopGps(){
   if (state.watch !== null) navigator.geolocation.clearWatch(state.watch);
   state.watch = null; state.me = null;
   drawMe();
-  releaseWake(); gpsMessage(""); renderGpsButton(); if (state.cur >= 0) renderCard();
+  releaseWake(); gpsMessage(""); renderGpsButton(); if (state.cur >= 0) renderCard(); else updateGuide();
 }
 /* Draws the blue dot; safe to call before the map style has loaded (the load handler redraws). */
 function drawMe(){
@@ -423,14 +512,24 @@ function onPos(pos){
   const {longitude:lon, latitude:lat, accuracy} = pos.coords;
   const first = !state.me;
   state.me = [lon, lat]; state.acc = accuracy;
+  const compassLive = Date.now() - state.compassAt < COMPASS_FRESH_MS;
+  if (!compassLive){
+    const moving = typeof pos.coords.heading === "number" && !isNaN(pos.coords.heading) && pos.coords.speed > 0.7;
+    state.heading = moving ? pos.coords.heading : null;
+    state.headingSrc = moving ? "gps" : null;
+  }
   drawMe();
   let nearest = -1, nd = Infinity;
   state.stops.forEach((s,i) => { const d = haversine(state.me,[s.lon,s.lat]); if (d < nd){ nd = d; nearest = i; } });
   if (nd > FAR_M) gpsMessage(t("far",{d:fmtDist(nd)}));
   else gpsMessage(t("acc",{a:Math.round(accuracy)}));
-  if (nd <= ARRIVE_M && accuracy <= 60) arrive(nearest);
-  if (state.follow && nd <= FAR_M) map.easeTo({center:state.me, padding:panelPadding(), duration:first?800:500, zoom:first?Math.max(map.getZoom(),17):map.getZoom()});
+  if (!state.guide && nd <= ARRIVE_M && accuracy <= 60) arrive(nearest);
+  if (state.follow && nd <= FAR_M){
+    syncPadding();
+    map.easeTo({center:state.me, duration:first?800:500, zoom:first?Math.max(map.getZoom(),17):map.getZoom()});
+  }
   renderGpsButton();
+  updateGuide();
   if (state.cur >= 0){ const k = document.querySelector("#card .dist"); if (k) k.textContent = t("away",{d:fmtDist(haversine(state.me,[state.stops[state.cur].lon,state.stops[state.cur].lat]))}); else renderCard(); }
 }
 function arrive(i){
@@ -448,13 +547,168 @@ function onPosError(err){
 }
 function stopWatchOnly(){
   if (state.watch !== null) navigator.geolocation.clearWatch(state.watch);
-  state.watch = null; state.me = null; releaseWake(); renderGpsButton();
+  state.watch = null; state.me = null; releaseWake(); renderGpsButton(); updateGuide();
 }
 async function requestWake(){
   try { if ("wakeLock" in navigator) state.wake = await navigator.wakeLock.request("screen"); } catch(e) { state.wake = null; }
 }
 function releaseWake(){ try { state.wake && state.wake.release(); } catch(e) {} state.wake = null; }
 document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible" && state.watch) requestWake(); });
+
+/* ---------- guided tour: a compass towards the next stop ---------- */
+function legLine(i){
+  const ix = state.route.properties.stop_idx;
+  if (!ix || i <= 0) return null;
+  const line = state.route.geometry.coordinates.slice(ix[i-1], ix[i]+1);
+  return line.length > 1 ? line : null;
+}
+/* Where to point and how far is left. The arrow follows the walking route, not the straight line. */
+function guideInfo(){
+  const g = state.guide;
+  if (!g || !state.me) return null;
+  const s = state.stops[g.target], dest = [s.lon, s.lat];
+  const direct = haversine(state.me, dest);
+  const line = legLine(g.target);
+  let aim = dest, remain = direct;
+  if (line){
+    const pr = projectOnLine(state.me, line), left = pr.total - pr.along;
+    remain = pr.off + left;
+    if (direct > CONFIRM_M && left > CORNER_MIN_M) aim = aimAlong(line, pr.along);
+  }
+  // A church or a theatre is marked at its centre, but the walker stops in front of it: both count as arrived.
+  const access = line ? line[line.length-1] : dest;
+  const near = direct <= Math.max(CONFIRM_M, Math.min(state.acc || 0, 60)) || haversine(state.me, access) <= ACCESS_M;
+  return {remain, near, bearing:bearing(state.me, aim)};
+}
+/* Point to walk towards from `along` metres into the leg: the next sharp corner if one is close, else a point ahead. */
+function aimAlong(line, along){
+  let acc = 0;
+  for (let i = 0; i < line.length-2; i++){
+    const len = haversine(line[i], line[i+1]);
+    acc += len;                                   // distance of vertex i+1 from the start of the leg
+    const ahead = acc - along;
+    if (len === 0 || ahead < CORNER_MIN_M) continue;
+    if (ahead > LOOKAHEAD_M) break;
+    const turn = Math.abs(((bearing(line[i+1], line[i+2]) - bearing(line[i], line[i+1]) + 540) % 360) - 180);
+    if (turn > SHARP_TURN_DEG) return line[i+1];
+  }
+  return pointAlong(line, along + LOOKAHEAD_M);
+}
+function showLeg(){
+  const src = map && map.getSource("leg");
+  if (!src) return;
+  const g = state.guide, line = g && g.phase === "walk" ? legLine(g.target) : null;
+  src.setData(line ? {type:"Feature", geometry:{type:"LineString", coordinates:line}} : {type:"FeatureCollection", features:[]});
+}
+/* Frames the map on the walker with the target stop in view (bounds are symmetric around the walker). */
+function focusGuide(){
+  if (!map) return;
+  const s = state.stops[state.guide.target], dest = [s.lon, s.lat];
+  if (!state.me || haversine(state.me, dest) > FAR_M){ flyToStop(state.guide.target); return; }
+  state.follow = true; renderGpsButton();
+  const mirror = [2*state.me[0]-dest[0], 2*state.me[1]-dest[1]];
+  syncPadding();
+  map.fitBounds(new maplibregl.LngLatBounds(dest, dest).extend(mirror), {maxZoom:18, duration:700});
+}
+function screenAngle(){ return (screen.orientation && screen.orientation.angle) || window.orientation || 0; }
+function onOrient(e){
+  let h = null;
+  if (typeof e.webkitCompassHeading === "number" && !isNaN(e.webkitCompassHeading)) h = e.webkitCompassHeading;   // iOS
+  else if (e.absolute && typeof e.alpha === "number") h = 360 - e.alpha;                                          // Android
+  if (h === null) return;
+  const wasCompass = state.headingSrc === "compass";
+  state.heading = (h + screenAngle() + 360) % 360; state.headingSrc = "compass"; state.compassAt = Date.now();
+  if (wasCompass) scheduleArrow(); else updateGuide();
+}
+const ORIENT_EVENT = "ondeviceorientationabsolute" in window ? "deviceorientationabsolute" : "deviceorientation";
+/* Must be called from inside a tap: iOS only shows its motion-permission prompt then. */
+function startCompass(){
+  const D = window.DeviceOrientationEvent;
+  if (state.compassOn || !D) return;
+  const listen = () => { state.compassOn = true; window.addEventListener(ORIENT_EVENT, onOrient); };
+  if (typeof D.requestPermission === "function") D.requestPermission().then(r => { if (r === "granted") listen(); }).catch(err => console.warn("compass permission", err));
+  else listen();
+}
+function stopCompass(){
+  window.removeEventListener(ORIENT_EVENT, onOrient);
+  state.compassOn = false; state.heading = null; state.headingSrc = null; state.compassAt = 0;
+}
+const ARROW_REDRAW_MS = 50;   // compass events arrive up to 60 times a second: redraw at most 20
+let arrowTimer = 0;
+function scheduleArrow(){ if (!arrowTimer) arrowTimer = setTimeout(() => { arrowTimer = 0; drawArrow(); }, ARROW_REDRAW_MS); }
+function drawArrow(){
+  const el = document.getElementById("g-arrow");
+  if (!el) return;
+  const info = guideInfo();
+  el.parentElement.classList.toggle("wait", !info);
+  if (!info) return;
+  const want = info.bearing - (state.heading === null ? 0 : state.heading);
+  state.arrowAngle += ((want - state.arrowAngle) % 360 + 540) % 360 - 180;   // shortest way round, no spinning at 359 -> 0
+  el.style.transform = `rotate(${state.arrowAngle.toFixed(1)}deg)`;
+}
+function updateGuide(){
+  const g = state.guide;
+  if (!g || g.phase !== "walk") return;
+  const info = guideInfo();
+  if (info && info.near && !g.nearNotified){
+    g.nearNotified = true;
+    if (navigator.vibrate) navigator.vibrate([120,80,120]);
+    toast(t("nearToast"));
+  }
+  if (!document.getElementById("g-arrow")) return;   // the compass card is not on screen
+  $("#g-dist").textContent = !info ? (state.watch ? t("waitFix") : "") : info.near ? t("hereNow")
+    : t("remain",{d:fmtDist(info.remain), m:Math.max(1, Math.round(info.remain/WALK_M_PER_MIN))});
+  $("#g-status").textContent = !state.watch ? t("guideNoGps") : !info ? t("gpsWait")
+    : state.headingSrc === "compass" ? t("compassOn") : state.headingSrc === "gps" ? t("compassGps") : t("compassOff");
+  $("#g-here").disabled = !(info && info.near);
+  drawArrow();
+}
+function renderGuide(){
+  const g = state.guide, s = state.stops[g.target];
+  $("#card").innerHTML = `
+    <div class="guide">
+      <div class="compass wait" aria-hidden="true"><svg id="g-arrow" viewBox="0 0 100 100"><path d="M50 8 L76 80 L50 64 L24 80 Z"/></svg></div>
+      <div class="gtext">
+        <div class="k"><span>${esc(t("headTo",{n:g.target+1}))}</span></div>
+        <h2>${esc(s.name[state.lang])}</h2>
+        <div class="gdist" id="g-dist"></div>
+        <p class="note" id="g-status"></p>
+      </div>
+    </div>
+    <div class="actions">
+      <button class="btn primary big" type="button" id="g-here" disabled>${esc(t("imHere"))}</button>
+      <button class="btn" type="button" id="g-manual">${esc(t("manual"))}</button>
+      <button class="btn quiet" type="button" id="g-exit">${esc(t("exitGuide"))}</button>
+    </div>`;
+  $("#g-here").onclick = confirmArrival;
+  $("#g-manual").onclick = confirmArrival;
+  $("#g-exit").onclick = exitGuide;
+  $("#card .compass").onclick = startCompass;   // a tap retries the compass permission if it was refused
+  updateGuide();
+}
+function startGuide(){
+  startCompass();
+  if (!state.watch) startGps();
+  let first = state.stops.findIndex(s => !state.visited.has(s.id));
+  if (first < 0){ state.visited.clear(); saveVisited(); first = 0; }   // everything visited: start over
+  state.guide = {target:first, phase:"walk", nearNotified:false};
+  showLeg(); select(-1);
+}
+function confirmArrival(){
+  const g = state.guide;
+  state.visited.add(state.stops[g.target].id); saveVisited();
+  g.phase = "read";
+  showLeg(); select(g.target);
+}
+function goNext(){
+  const g = state.guide;
+  g.target += 1; g.phase = "walk"; g.nearNotified = false;
+  showLeg(); select(-1);
+}
+function exitGuide(){
+  state.guide = null;
+  stopCompass(); showLeg(); select(-1);
+}
 
 /* ---------- events ---------- */
 $("#langs").addEventListener("click", e => {
@@ -467,7 +721,7 @@ $("#langs").addEventListener("click", e => {
 $("#chips").addEventListener("click", e => { const b = e.target.closest(".chip"); if (b) select(+b.dataset.i); });
 $("#handle").addEventListener("click", () => setMinimized(!state.minimized));
 $("#gpsbtn").addEventListener("click", () => state.watch ? stopGps() : startGps());
-$("#followbtn").addEventListener("click", () => { state.follow = true; renderGpsButton(); if (state.me) map.easeTo({center:state.me, padding:panelPadding()}); });
+$("#followbtn").addEventListener("click", () => { state.follow = true; renderGpsButton(); if (state.me){ syncPadding(); map.easeTo({center:state.me}); } });
 $("#infobtn").addEventListener("click", () => $("#info").showModal());
 $("#closebtn").addEventListener("click", () => $("#info").close());
 $("#resetbtn").addEventListener("click", () => { state.visited.clear(); saveVisited(); renderChips(); renderMarkers(); if (state.cur>=0) renderCard(); toast(t("resetDone")); });

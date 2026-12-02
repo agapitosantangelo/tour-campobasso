@@ -9,21 +9,24 @@
    "en": "Villetta Flora",
    "es": "Villetta Flora",
    "fr": "Villetta Flora",
-   "de": "Villetta Flora"
+   "de": "Villetta Flora",
+   "ar": "حديقة فيليتا فلورا (Villetta Flora)"
   },
   "short": {
    "it": "Il giardino del centro ottocentesco: qui si parte.",
    "en": "The garden of the 19th-century town centre: the starting point.",
    "es": "El jardín del centro decimonónico: aquí empieza el recorrido.",
    "fr": "Le jardin du centre du XIXe siècle : point de départ.",
-   "de": "Der Garten der Neustadt aus dem 19. Jahrhundert: hier geht es los."
+   "de": "Der Garten der Neustadt aus dem 19. Jahrhundert: hier geht es los.",
+   "ar": "حديقة مركز القرن التاسع عشر: من هنا نبدأ."
   },
   "text": {
    "it": "Il tour parte dal piccolo giardino di Piazza Gabriele Pepe, inaugurato nel 1873. Il nome viene dalla statua femminile al centro: era una Venere, ma i campobassani la presero per Flora, dea della primavera, e il nome rimase. Siamo nel centro murattiano, la città nuova a scacchiera costruita dopo il terremoto del 1805. Curiosità: nel 1943-44 i soldati canadesi chiamavano questa piazza «Piccadilly Circus».",
    "en": "The tour starts in the small garden of Piazza Gabriele Pepe, opened in 1873. Its name comes from the female statue in the middle: it was a Venus, but locals took her for Flora, goddess of spring, and the name stuck. You are in the 'Murattian' centre, the grid-plan new town built after the 1805 earthquake. Fun fact: in 1943-44 Canadian soldiers called this square 'Piccadilly Circus'.",
    "es": "El recorrido empieza en el pequeño jardín de la Piazza Gabriele Pepe, inaugurado en 1873. Su nombre viene de la estatua femenina del centro: era una Venus, pero los vecinos la confundieron con Flora, diosa de la primavera, y el nombre se quedó. Estás en el centro «murattiano», la ciudad nueva en cuadrícula construida tras el terremoto de 1805. Curiosidad: en 1943-44 los soldados canadienses llamaban a esta plaza «Piccadilly Circus».",
    "fr": "La visite commence dans le petit jardin de la Piazza Gabriele Pepe, inauguré en 1873. Son nom vient de la statue féminine au centre : c'était une Vénus, mais les habitants y virent Flore, déesse du printemps, et le nom est resté. Vous êtes dans le centre « murattien », la ville nouvelle en damier bâtie après le séisme de 1805. Anecdote : en 1943-44, les soldats canadiens appelaient cette place « Piccadilly Circus ».",
-   "de": "Die Tour beginnt im kleinen Garten an der Piazza Gabriele Pepe, eröffnet 1873. Der Name stammt von der Frauenstatue in der Mitte: Es war eine Venus, doch die Einwohner hielten sie für Flora, die Göttin des Frühlings, und der Name blieb. Du stehst im „murattianischen“ Zentrum, der schachbrettartigen Neustadt, die nach dem Erdbeben von 1805 entstand. Kurios: 1943-44 nannten kanadische Soldaten diesen Platz „Piccadilly Circus“."
+   "de": "Die Tour beginnt im kleinen Garten an der Piazza Gabriele Pepe, eröffnet 1873. Der Name stammt von der Frauenstatue in der Mitte: Es war eine Venus, doch die Einwohner hielten sie für Flora, die Göttin des Frühlings, und der Name blieb. Du stehst im „murattianischen“ Zentrum, der schachbrettartigen Neustadt, die nach dem Erdbeben von 1805 entstand. Kurios: 1943-44 nannten kanadische Soldaten diesen Platz „Piccadilly Circus“.",
+   "ar": "تبدأ الجولة من الحديقة الصغيرة في ساحة غابرييلي بيبي، التي افتُتحت عام 1873. اسمها يعود إلى التمثال النسائي في وسطها: كان تمثالًا لفينوس، لكن أهل كامبوباسو ظنّوه لفلورا، إلهة الربيع، فبقي الاسم. نحن في المركز «المورّاتي»، المدينة الجديدة ذات التخطيط الشبكي التي بُنيت بعد زلزال عام 1805. طرفة: في عامي 1943 و1944 كان الجنود الكنديون يسمّون هذه الساحة «بيكاديللي سيركس»."
   },
   "address": "Piazza Gabriele Pepe",
   "facts": {
@@ -51,6 +54,11 @@
     "Eröffnet am 4. August 1873",
     "Die Statue in der Brunnenmitte ist eine Venus: Die Einwohner nannten sie Flora",
     "Schon 1856 sah ein königliches Dekret hier einen Garten vor"
+   ],
+   "ar": [
+    "افتُتحت في 4 أغسطس 1873",
+    "التمثال في وسط النافورة لفينوس، لكن أهل المدينة سمّوه فلورا",
+    "منذ عام 1856 نصّ مرسوم ملكي على إنشاء حديقة في هذا المكان"
    ]
   },
   "tip": {
@@ -58,7 +66,8 @@
    "en": "Look for the statue among the trees. Next to the garden stands the Palazzo del Governo, seat of the Prefecture.",
    "es": "Busca la estatua entre los árboles. Junto al jardín está el Palazzo del Governo, sede de la Prefectura.",
    "fr": "Cherchez la statue entre les arbres. À côté du jardin se trouve le Palazzo del Governo, siège de la préfecture.",
-   "de": "Such die Statue zwischen den Bäumen. Neben dem Garten steht der Palazzo del Governo, Sitz der Präfektur."
+   "de": "Such die Statue zwischen den Bäumen. Neben dem Garten steht der Palazzo del Governo, Sitz der Präfektur.",
+   "ar": "ابحث عن التمثال بين الأشجار. بجوار الحديقة قصر الحكومة، مقرّ المحافظة."
   },
   "links": []
  },
@@ -72,28 +81,32 @@
    "en": "Cathedral of the Holy Trinity",
    "es": "Catedral de la Santísima Trinidad",
    "fr": "Cathédrale de la Sainte-Trinité",
-   "de": "Kathedrale der Heiligen Dreifaltigkeit"
+   "de": "Kathedrale der Heiligen Dreifaltigkeit",
+   "ar": "كاتدرائية الثالوث الأقدس (Cattedrale)"
   },
   "short": {
    "it": "Neoclassica, ricostruita dopo il terremoto del 1805.",
    "en": "Neoclassical, rebuilt after the 1805 earthquake.",
    "es": "Neoclásica, reconstruida tras el terremoto de 1805.",
    "fr": "Néoclassique, reconstruite après le séisme de 1805.",
-   "de": "Klassizistisch, nach dem Erdbeben von 1805 neu errichtet."
+   "de": "Klassizistisch, nach dem Erdbeben von 1805 neu errichtet.",
+   "ar": "على الطراز النيوكلاسيكي، أُعيد بناؤها بعد زلزال 1805."
   },
   "text": {
    "it": "La prima chiesa della Santissima Trinità fu costruita nel 1504, fuori dalle mura, per volere del feudatario Andrea de Capoa. Era la sede della confraternita dei Trinitari, rivali storici dei Crociati. Distrutta dal terremoto del 1805, fu ricostruita su progetto di Bernardino Musenga e riaperta nel 1829. La facciata neoclassica ha un pronao di sei colonne. È cattedrale dal 1927.",
    "en": "The first Holy Trinity church was built in 1504, outside the town walls, at the wish of the feudal lord Andrea de Capoa. It was the seat of the Trinitari brotherhood, historic rivals of the Crociati. Destroyed by the 1805 earthquake, it was rebuilt to a design by Bernardino Musenga and reopened in 1829. The neoclassical façade has a portico of six columns. It has been a cathedral since 1927.",
    "es": "La primera iglesia de la Santísima Trinidad se construyó en 1504, fuera de las murallas, por voluntad del señor feudal Andrea de Capoa. Era la sede de la cofradía de los Trinitarios, rivales históricos de los Cruzados. Destruida por el terremoto de 1805, fue reconstruida según el proyecto de Bernardino Musenga y reabierta en 1829. La fachada neoclásica tiene un pórtico de seis columnas. Es catedral desde 1927.",
    "fr": "La première église de la Sainte-Trinité fut construite en 1504, hors des remparts, à la demande du seigneur Andrea de Capoa. Elle abritait la confrérie des Trinitari, rivaux historiques des Crociati. Détruite par le séisme de 1805, elle fut rebâtie sur un projet de Bernardino Musenga et rouverte en 1829. La façade néoclassique présente un portique de six colonnes. C'est une cathédrale depuis 1927.",
-   "de": "Die erste Dreifaltigkeitskirche entstand 1504 außerhalb der Stadtmauern auf Wunsch des Feudalherrn Andrea de Capoa. Sie war Sitz der Bruderschaft der Trinitari, der historischen Rivalen der Crociati. Nach der Zerstörung durch das Erdbeben von 1805 wurde sie nach Plänen von Bernardino Musenga neu gebaut und 1829 wieder geöffnet. Die klassizistische Fassade hat eine Vorhalle mit sechs Säulen. Seit 1927 ist sie Kathedrale."
+   "de": "Die erste Dreifaltigkeitskirche entstand 1504 außerhalb der Stadtmauern auf Wunsch des Feudalherrn Andrea de Capoa. Sie war Sitz der Bruderschaft der Trinitari, der historischen Rivalen der Crociati. Nach der Zerstörung durch das Erdbeben von 1805 wurde sie nach Plänen von Bernardino Musenga neu gebaut und 1829 wieder geöffnet. Die klassizistische Fassade hat eine Vorhalle mit sechs Säulen. Seit 1927 ist sie Kathedrale.",
+   "ar": "بُنيت أول كنيسة للثالوث الأقدس عام 1504 خارج الأسوار، بإرادة الإقطاعي أندريا دي كابوا. كانت مقرّ أخوية «الترينيتاري»، الخصم التاريخي لأخوية «الكروتشاتي». دمّرها زلزال 1805 فأُعيد بناؤها وفق تصميم برناردينو موسينغا وافتُتحت من جديد عام 1829. للواجهة النيوكلاسيكية رواق من ستة أعمدة. وهي كاتدرائية منذ عام 1927."
   },
   "caption": {
    "it": "Piazza Gabriele Pepe e la Cattedrale",
    "en": "Piazza Gabriele Pepe and the Cathedral",
    "es": "Piazza Gabriele Pepe y la Catedral",
    "fr": "La Piazza Gabriele Pepe et la cathédrale",
-   "de": "Piazza Gabriele Pepe und die Kathedrale"
+   "de": "Piazza Gabriele Pepe und die Kathedrale",
+   "ar": "ساحة غابرييلي بيبي والكاتدرائية"
   },
   "address": "Piazza Gabriele Pepe",
   "facts": {
@@ -121,6 +134,11 @@
     "Erste Kirche 1504, außerhalb der Mauern",
     "Nach dem Erdbeben von 1805 neu gebaut, 1829 wiedereröffnet",
     "Kathedrale seit 1927, als der Bischofssitz von Bojano nach Campobasso kam"
+   ],
+   "ar": [
+    "أول كنيسة عام 1504، خارج الأسوار",
+    "أُعيد بناؤها بعد زلزال 1805 وافتُتحت مجددًا عام 1829",
+    "كاتدرائية منذ 1927، حين انتقل مقرّ الأسقف من بويانو إلى كامبوباسو"
    ]
   },
   "tip": {
@@ -128,7 +146,8 @@
    "en": "Inside: Romeo Musa's Pentecost fresco in the apse and the granite baptismal font from 1745.",
    "es": "Dentro: el fresco de Pentecostés de Romeo Musa en el ábside y la pila bautismal de granito de 1745.",
    "fr": "À l'intérieur : la fresque de la Pentecôte de Romeo Musa dans l'abside et les fonts baptismaux en granit de 1745.",
-   "de": "Innen: Romeo Musas Pfingstfresko in der Apsis und das Taufbecken aus Granit von 1745."
+   "de": "Innen: Romeo Musas Pfingstfresko in der Apsis und das Taufbecken aus Granit von 1745.",
+   "ar": "في الداخل: جدارية العنصرة لروميو موزا في الحنية، وجرن المعمودية الغرانيتي من عام 1745."
   },
   "links": [
    {
@@ -147,28 +166,32 @@
    "en": "Teatro Savoia",
    "es": "Teatro Savoia",
    "fr": "Teatro Savoia",
-   "de": "Teatro Savoia"
+   "de": "Teatro Savoia",
+   "ar": "مسرح سافويا (Teatro Savoia)"
   },
   "short": {
    "it": "Il teatro liberty della città, inaugurato nel 1926 con la Tosca.",
    "en": "The city's Art Nouveau theatre, opened in 1926 with Tosca.",
    "es": "El teatro modernista de la ciudad, inaugurado en 1926 con Tosca.",
    "fr": "Le théâtre Art nouveau de la ville, inauguré en 1926 avec Tosca.",
-   "de": "Das Jugendstiltheater der Stadt, 1926 mit Tosca eröffnet."
+   "de": "Das Jugendstiltheater der Stadt, 1926 mit Tosca eröffnet.",
+   "ar": "مسرح المدينة على طراز الآرت نوفو، افتُتح عام 1926 بأوبرا توسكا."
   },
   "text": {
    "it": "Il teatro sorge dove c'era il Teatro Margherita (1894). L'edificio attuale, progettato da Leonardo Paterna Baldizzi, fu costruito tra il 1923 e il 1925 e inaugurato nel 1926 con la Tosca di Puccini. Fuori si notano i ferri battuti in stile liberty; dentro, il soffitto della platea è affrescato da Arnaldo De Lisio con «Il Trionfo dei Sanniti». Restaurato, ha riaperto nel 2002.",
    "en": "The theatre stands where the Teatro Margherita (1894) used to be. The current building, designed by Leonardo Paterna Baldizzi, was built in 1923-1925 and opened in 1926 with Puccini's Tosca. Outside, look at the Art Nouveau wrought iron; inside, the ceiling of the auditorium is frescoed by Arnaldo De Lisio with 'The Triumph of the Samnites'. After a restoration it reopened in 2002.",
    "es": "El teatro se alza donde estaba el Teatro Margherita (1894). El edificio actual, proyectado por Leonardo Paterna Baldizzi, se construyó entre 1923 y 1925 y se inauguró en 1926 con la Tosca de Puccini. Fuera destacan los hierros forjados modernistas; dentro, el techo de la platea tiene un fresco de Arnaldo De Lisio, «El triunfo de los samnitas». Restaurado, reabrió en 2002.",
    "fr": "Le théâtre occupe l'emplacement de l'ancien Teatro Margherita (1894). Le bâtiment actuel, dessiné par Leonardo Paterna Baldizzi, fut construit de 1923 à 1925 et inauguré en 1926 avec la Tosca de Puccini. À l'extérieur, remarquez les ferronneries Art nouveau ; à l'intérieur, le plafond de la salle est peint à fresque par Arnaldo De Lisio : « Le Triomphe des Samnites ». Restauré, il a rouvert en 2002.",
-   "de": "Das Theater steht an der Stelle des früheren Teatro Margherita (1894). Der heutige Bau nach Plänen von Leonardo Paterna Baldizzi entstand 1923-1925 und wurde 1926 mit Puccinis Tosca eröffnet. Außen fallen die schmiedeeisernen Jugendstilelemente auf; innen schmückt Arnaldo De Lisios Fresko „Der Triumph der Samniten“ die Decke des Saals. Nach der Restaurierung wurde es 2002 wiedereröffnet."
+   "de": "Das Theater steht an der Stelle des früheren Teatro Margherita (1894). Der heutige Bau nach Plänen von Leonardo Paterna Baldizzi entstand 1923-1925 und wurde 1926 mit Puccinis Tosca eröffnet. Außen fallen die schmiedeeisernen Jugendstilelemente auf; innen schmückt Arnaldo De Lisios Fresko „Der Triumph der Samniten“ die Decke des Saals. Nach der Restaurierung wurde es 2002 wiedereröffnet.",
+   "ar": "يقوم المسرح في موضع مسرح مارغريتا القديم (1894). المبنى الحالي، من تصميم ليوناردو باتيرنا بالديتسي، شُيّد بين عامي 1923 و1925 وافتُتح عام 1926 بأوبرا «توسكا» لبوتشيني. من الخارج تلفت النظر المشغولات الحديدية على طراز الآرت نوفو؛ وفي الداخل تزيّن سقفَ القاعة جداريةُ أرنالدو دي ليزيو «انتصار السامنيين». بعد ترميمه أُعيد افتتاحه عام 2002."
   },
   "caption": {
    "it": "Il campanile della Cattedrale e, a destra, il complesso del Teatro Savoia",
    "en": "The cathedral bell tower and, on the right, the Teatro Savoia building",
    "es": "El campanario de la Catedral y, a la derecha, el edificio del Teatro Savoia",
    "fr": "Le clocher de la cathédrale et, à droite, l'édifice du Teatro Savoia",
-   "de": "Der Glockenturm der Kathedrale und rechts das Gebäude des Teatro Savoia"
+   "de": "Der Glockenturm der Kathedrale und rechts das Gebäude des Teatro Savoia",
+   "ar": "برج جرس الكاتدرائية، وإلى اليمين مبنى مسرح سافويا"
   },
   "address": "Piazza Gabriele Pepe",
   "facts": {
@@ -196,6 +219,11 @@
     "Entwurf des Architekten Leonardo Paterna Baldizzi, 1923",
     "1926 mit Puccinis Tosca eröffnet",
     "Vier Logenränge; restauriert und 2002 wiedereröffnet"
+   ],
+   "ar": [
+    "تصميم المعماري ليوناردو باتيرنا بالديتسي، 1923",
+    "افتُتح عام 1926 بأوبرا «توسكا» لبوتشيني",
+    "أربعة طوابق من المقصورات؛ رُمّم وأُعيد افتتاحه عام 2002"
    ]
   },
   "tip": {
@@ -203,7 +231,8 @@
    "en": "Look at the Art Nouveau wrought iron on balconies and lamps, by local craftsman Giuseppe Tucci.",
    "es": "Fíjate en los hierros forjados modernistas de balcones y farolas, obra del campobasano Giuseppe Tucci.",
    "fr": "Regardez les ferronneries Art nouveau des balcons et des lampes, œuvre de Giuseppe Tucci, artisan de Campobasso.",
-   "de": "Achte auf die schmiedeeisernen Jugendstilgitter an Balkonen und Lampen, ein Werk von Giuseppe Tucci aus Campobasso."
+   "de": "Achte auf die schmiedeeisernen Jugendstilgitter an Balkonen und Lampen, ein Werk von Giuseppe Tucci aus Campobasso.",
+   "ar": "انظر إلى المشغولات الحديدية على طراز الآرت نوفو في الشرفات والمصابيح، من صنع جوزيبي توتشي ابن كامبوباسو."
   },
   "links": [
    {
@@ -222,21 +251,24 @@
    "en": "The 'Mezza canna'",
    "es": "La «Mezza canna»",
    "fr": "La « Mezza canna »",
-   "de": "Die „Mezza canna“"
+   "de": "Die „Mezza canna“",
+   "ar": "الميتزا كانّا (Mezza canna)"
   },
   "short": {
    "it": "L'antico campione di misura usato per controllare le merci.",
    "en": "The old measuring standard used to check goods.",
    "es": "El antiguo patrón de medida para controlar las mercancías.",
    "fr": "L'ancien étalon de mesure pour contrôler les marchandises.",
-   "de": "Das alte Längenmaß zur Kontrolle der Waren."
+   "de": "Das alte Längenmaß zur Kontrolle der Waren.",
+   "ar": "مقياس الطول القديم لمراقبة البضائع."
   },
   "text": {
    "it": "Sul muro c'è una barra di metallo incastrata nel marmo: è il campione ufficiale della «mezza canna», lunga cinque palmi, cioè 132 cm. Il 6 aprile 1840 il re Ferdinando II di Borbone ordinò di esporne uno in ogni capoluogo di provincia, «infisso in un solido muro», perché chiunque potesse verificare una misura. Di qui passavano le merci: siamo dove sorgeva Porta San Leonardo, ingresso del borgo, tra le vie degli artigiani e dei mercanti. Rimase in uso fino al 1861, quando arrivò il sistema metrico.",
    "en": "On the wall there is a metal bar set into marble: the official standard of the 'mezza canna' (half a canna), five palms long, that is 132 cm. On 6 April 1840 King Ferdinand II of Bourbon ordered one to be displayed in every provincial capital, 'fixed into a solid wall', so that anyone could check a measurement. Goods passed through here: this is where Porta San Leonardo, a gate of the old town, once stood, among the streets of craftsmen and merchants. It stayed in use until 1861, when the metric system arrived.",
    "es": "En el muro hay una barra de metal encajada en mármol: es el patrón oficial de la «mezza canna» (media canna), de cinco palmos, es decir 132 cm. El 6 de abril de 1840 el rey Fernando II de Borbón ordenó exponer uno en cada capital de provincia, «fijado en un muro sólido», para que cualquiera pudiera comprobar una medida. Por aquí pasaban las mercancías: estamos donde se alzaba la Porta San Leonardo, entrada del burgo, entre las calles de artesanos y mercaderes. Estuvo en uso hasta 1861, cuando llegó el sistema métrico.",
    "fr": "Sur le mur, une barre de métal est encastrée dans le marbre : c'est l'étalon officiel de la « mezza canna » (demi-canna), longue de cinq palmes, soit 132 cm. Le 6 avril 1840, le roi Ferdinand II de Bourbon ordonna d'en exposer un dans chaque chef-lieu de province, « fixé dans un mur solide », pour que chacun puisse vérifier une mesure. Les marchandises passaient par ici : nous sommes à l'emplacement de la Porta San Leonardo, entrée du bourg, entre les rues des artisans et des marchands. Elle resta en usage jusqu'en 1861, à l'arrivée du système métrique.",
-   "de": "An der Mauer sitzt ein in Marmor eingelassener Metallstab: das offizielle Normalmaß der „mezza canna“ (halbe canna), fünf Palmi lang, also 132 cm. Am 6. April 1840 ordnete König Ferdinand II. von Bourbon an, in jeder Provinzhauptstadt eines auszustellen, „in einer festen Mauer befestigt“, damit jeder ein Maß nachprüfen konnte. Hier kamen die Waren durch: An dieser Stelle stand die Porta San Leonardo, ein Tor der Altstadt, zwischen den Gassen der Handwerker und Händler. In Gebrauch blieb es bis 1861, als das metrische System kam."
+   "de": "An der Mauer sitzt ein in Marmor eingelassener Metallstab: das offizielle Normalmaß der „mezza canna“ (halbe canna), fünf Palmi lang, also 132 cm. Am 6. April 1840 ordnete König Ferdinand II. von Bourbon an, in jeder Provinzhauptstadt eines auszustellen, „in einer festen Mauer befestigt“, damit jeder ein Maß nachprüfen konnte. Hier kamen die Waren durch: An dieser Stelle stand die Porta San Leonardo, ein Tor der Altstadt, zwischen den Gassen der Handwerker und Händler. In Gebrauch blieb es bis 1861, als das metrische System kam.",
+   "ar": "على الجدار قضيب معدني مثبّت في الرخام: إنه المعيار الرسمي لـ«الميتزا كانّا» (نصف قصبة)، وطوله خمسة أشبار، أي 132 سم. في 6 أبريل 1840 أمر الملك فرديناند الثاني من آل بوربون بعرض واحد منه في كل عاصمة إقليم، «مثبّتًا في جدار متين»، ليتمكّن أي شخص من التحقق من القياس. من هنا كانت تمرّ البضائع: نحن في موضع بوابة سان ليوناردو، مدخل البلدة القديمة، بين أزقّة الحرفيين والتجار. وبقي مستعملًا حتى عام 1861، حين جاء النظام المتري."
   },
   "address": "Via Vittorino Cannavina, 3",
   "caption": {
@@ -244,7 +276,8 @@
    "en": "The Mezza canna on the wall of Via Cannavina, with the plaque that explains it",
    "es": "La Mezza canna en el muro de via Cannavina, con la placa que la explica",
    "fr": "La Mezza canna sur le mur de la via Cannavina, avec la plaque qui l'explique",
-   "de": "Die Mezza canna an der Mauer der Via Cannavina, mit der erklärenden Tafel"
+   "de": "Die Mezza canna an der Mauer der Via Cannavina, mit der erklärenden Tafel",
+   "ar": "الميتزا كانّا على جدار شارع كانّافينا، مع اللوحة التي تشرحها"
   },
   "facts": {
    "it": [
@@ -271,6 +304,11 @@
     "132,27 cm lang: fünf neapolitanische Palmi",
     "Dekret Ferdinands II. von Bourbon, 6. April 1840",
     "Bis 1861 in Gebrauch, dann vom Meter abgelöst"
+   ],
+   "ar": [
+    "طولها 132.27 سم: خمسة أشبار نابولية",
+    "مرسوم فرديناند الثاني من آل بوربون، 6 أبريل 1840",
+    "بقيت مستعملة حتى 1861 ثم حلّ المتر محلّها"
    ]
   },
   "tip": {
@@ -278,7 +316,8 @@
    "en": "It is at 3 Via Cannavina, next to a plaque that explains it. The decree required decimal divisions on the bar: it was used mostly to measure cloth.",
    "es": "Está en el número 3 de via Cannavina, junto a una placa que la explica. El decreto exigía divisiones decimales en la barra: servía sobre todo para medir telas.",
    "fr": "Elle se trouve au 3, via Cannavina, près d'une plaque qui l'explique. Le décret exigeait des divisions décimales sur la barre : elle servait surtout à mesurer les étoffes.",
-   "de": "Sie hängt in der Via Cannavina 3, neben einer Tafel, die sie erklärt. Das Dekret verlangte eine Dezimalteilung auf dem Stab: Gemessen wurden damit vor allem Stoffe."
+   "de": "Sie hängt in der Via Cannavina 3, neben einer Tafel, die sie erklärt. Das Dekret verlangte eine Dezimalteilung auf dem Stab: Gemessen wurden damit vor allem Stoffe.",
+   "ar": "تجدها عند الرقم 3 في شارع كانّافينا، بجوار لوحة تشرحها. نصّ المرسوم على أن يكون القضيب مقسّمًا تقسيمًا عشريًّا، وكانت تُستعمل خصوصًا لقياس الأقمشة."
   },
   "links": [
    {
@@ -291,27 +330,30 @@
   "id": "fondaco",
   "lat": 41.56096,
   "lon": 14.659243,
-  "img": null,
+  "img": "fondaco",
   "name": {
    "it": "Fondaco della Farina",
    "en": "Fondaco della Farina",
    "es": "Fondaco della Farina",
    "fr": "Fondaco della Farina",
-   "de": "Fondaco della Farina"
+   "de": "Fondaco della Farina",
+   "ar": "فونداكو ديلّا فارينا (Fondaco della Farina)"
   },
   "short": {
    "it": "Dove si conservava e si vendeva la farina.",
    "en": "Where flour was stored and sold.",
    "es": "Donde se guardaba y se vendía la harina.",
    "fr": "Là où l'on stockait et vendait la farine.",
-   "de": "Wo Mehl gelagert und verkauft wurde."
+   "de": "Wo Mehl gelagert und verkauft wurde.",
+   "ar": "حيث كان يُخزَّن الدقيق ويُباع."
   },
   "text": {
    "it": "«Fondaco» è una parola di origine araba che indica un magazzino. In questo slargo dentro le mura arrivavano la farina e i cereali macinati nei mulini intorno alla città: qui venivano pesati e tassati con il dazio. Il grano era la ricchezza di Campobasso, mercato importante del Regno di Napoli. La Mezza canna, a pochi metri, era la misura usata dai doganieri. Oggi è una piazzetta tranquilla, da cui comincia la salita nel centro storico.",
    "en": "'Fondaco' is a word of Arabic origin meaning a warehouse. To this small square inside the walls came the flour and cereals ground in the mills around the town: here they were weighed and taxed. Grain was Campobasso's wealth, and the town was an important market of the Kingdom of Naples. The Mezza canna, a few metres away, was the measure used by the customs officers. Today it is a quiet little square, where the climb into the old town begins.",
    "es": "«Fondaco» es una palabra de origen árabe que significa almacén. A esta placita dentro de las murallas llegaban la harina y los cereales molidos en los molinos de los alrededores: aquí se pesaban y se gravaban con un impuesto. El grano era la riqueza de Campobasso, un mercado importante del Reino de Nápoles. La Mezza canna, a pocos metros, era la medida que usaban los aduaneros. Hoy es una placita tranquila, donde empieza la subida al casco antiguo.",
    "fr": "« Fondaco » est un mot d'origine arabe qui désigne un entrepôt. Sur cette placette à l'intérieur des remparts arrivaient la farine et les céréales moulues dans les moulins des environs : on les pesait et on les taxait ici. Le blé faisait la richesse de Campobasso, marché important du royaume de Naples. La Mezza canna, à quelques mètres, était la mesure utilisée par les douaniers. Aujourd'hui, c'est une placette tranquille, d'où commence la montée dans la vieille ville.",
-   "de": "„Fondaco“ ist ein Wort arabischen Ursprungs und bedeutet Lagerhaus. Auf diesen kleinen Platz innerhalb der Mauern kamen Mehl und Getreide aus den Mühlen rund um die Stadt: Hier wurden sie gewogen und besteuert. Getreide war Campobassos Reichtum, die Stadt ein wichtiger Markt im Königreich Neapel. Die Mezza canna, wenige Meter entfernt, war das Maß der Zöllner. Heute ist es ein ruhiger kleiner Platz, an dem der Aufstieg in die Altstadt beginnt."
+   "de": "„Fondaco“ ist ein Wort arabischen Ursprungs und bedeutet Lagerhaus. Auf diesen kleinen Platz innerhalb der Mauern kamen Mehl und Getreide aus den Mühlen rund um die Stadt: Hier wurden sie gewogen und besteuert. Getreide war Campobassos Reichtum, die Stadt ein wichtiger Markt im Königreich Neapel. Die Mezza canna, wenige Meter entfernt, war das Maß der Zöllner. Heute ist es ein ruhiger kleiner Platz, an dem der Aufstieg in die Altstadt beginnt.",
+   "ar": "«فونداكو» كلمة من أصل عربي (فندق) تعني المخزن. إلى هذه الساحة الصغيرة داخل الأسوار كان يصل الدقيق والحبوب المطحونة في الطواحين المحيطة بالمدينة: هنا كانت تُوزَن وتُفرض عليها الرسوم. كان القمح ثروة كامبوباسو، وهي سوق مهمة في مملكة نابولي. والميتزا كانّا، على بُعد أمتار، كانت المقياس الذي يستعمله موظفو الجمارك. واليوم هي ساحة هادئة يبدأ منها الصعود إلى البلدة القديمة."
   },
   "address": "Via Fondaco della Farina",
   "facts": {
@@ -339,6 +381,11 @@
     "Hier wurden Mehl und Getreide gewogen und besteuert",
     "„Fondaco“ kommt aus dem Arabischen: Warenlager",
     "Er öffnet sich wenige Schritte von der Kirche San Leonardo"
+   ],
+   "ar": [
+    "هنا كان الدقيق والحبوب يُوزَنان وتُفرض عليهما الرسوم",
+    "«فونداكو» من العربية «فندق»: مخزن للبضائع",
+    "على بُعد خطوات من كنيسة سان ليوناردو"
    ]
   },
   "tip": {
@@ -346,14 +393,23 @@
    "en": "Today it is a cosy little square with houses, a restaurant and plenty of potted plants: a good place for a break before the climb.",
    "es": "Hoy es una placita recogida, con casas, un restaurante y muchas macetas: un buen lugar para una pausa antes de la subida.",
    "fr": "Aujourd'hui, c'est une placette intime, avec des maisons, un restaurant et beaucoup de plantes en pot : un bon endroit pour une pause avant la montée.",
-   "de": "Heute ist es ein gemütlicher kleiner Platz mit Wohnhäusern, einem Restaurant und vielen Topfpflanzen: gut für eine Pause vor dem Aufstieg."
+   "de": "Heute ist es ein gemütlicher kleiner Platz mit Wohnhäusern, einem Restaurant und vielen Topfpflanzen: gut für eine Pause vor dem Aufstieg.",
+   "ar": "اليوم ساحة صغيرة هادئة فيها بيوت ومطعم وكثير من النباتات في الأصص: مكان مناسب لاستراحة قبل الصعود."
   },
   "links": [
    {
     "label": "Centro storico Campobasso (IT)",
     "url": "https://centrostoricocb.it/home-page/in-visita/le-piazze/fondaco-della-farina/"
    }
-  ]
+  ],
+  "caption": {
+   "it": "La fontanella in ghisa del Fondaco della Farina",
+   "en": "The cast-iron fountain in the Fondaco della Farina",
+   "es": "La fuente de hierro fundido del Fondaco della Farina",
+   "fr": "La fontaine en fonte du Fondaco della Farina",
+   "de": "Der gusseiserne Brunnen im Fondaco della Farina",
+   "ar": "النافورة الحديدية في فونداكو ديلّا فارينا"
+  }
  },
  {
   "id": "sanleonardo",
@@ -365,21 +421,24 @@
    "en": "Church of San Leonardo",
    "es": "Iglesia de San Leonardo",
    "fr": "Église San Leonardo",
-   "de": "Kirche San Leonardo"
+   "de": "Kirche San Leonardo",
+   "ar": "كنيسة سان ليوناردو (San Leonardo)"
   },
   "short": {
    "it": "Gotica del Trecento, chiesa principale del borgo medievale.",
    "en": "14th-century Gothic, the main church of the medieval town.",
    "es": "Gótica del siglo XIV, iglesia principal del burgo medieval.",
    "fr": "Gothique du XIVe siècle, église principale du bourg médiéval.",
-   "de": "Gotisch, 14. Jahrhundert, Hauptkirche der mittelalterlichen Stadt."
+   "de": "Gotisch, 14. Jahrhundert, Hauptkirche der mittelalterlichen Stadt.",
+   "ar": "قوطية من القرن الرابع عشر، الكنيسة الرئيسية في البلدة القديمة."
   },
   "text": {
    "it": "Costruita nel Trecento in stile romanico-gotico e aperta nel 1338, era affidata a una confraternita legata ai Domenicani. Dopo il terremoto del 1456 divenne la chiesa principale della città: qui fu trasferito da San Giorgio il fonte battesimale. Guarda il portale gotico in cima alla scalinata. All'interno si conservano tele del Cinquecento.",
    "en": "Built in the 14th century in Romanesque-Gothic style and opened in 1338, it was run by a brotherhood linked to the Dominicans. After the 1456 earthquake it became the town's main church, and the baptismal font was moved here from San Giorgio. Look at the Gothic portal at the top of the stairs. Inside there are 16th-century paintings.",
    "es": "Construida en el siglo XIV en estilo románico-gótico y abierta en 1338, estaba a cargo de una cofradía vinculada a los dominicos. Tras el terremoto de 1456 se convirtió en la iglesia principal de la ciudad y aquí se trasladó la pila bautismal de San Giorgio. Fíjate en el portal gótico en lo alto de la escalinata. Dentro hay lienzos del siglo XVI.",
    "fr": "Construite au XIVe siècle dans un style roman-gothique et ouverte en 1338, elle était confiée à une confrérie liée aux Dominicains. Après le séisme de 1456, elle devint l'église principale de la ville et l'on y transféra les fonts baptismaux de San Giorgio. Admirez le portail gothique en haut de l'escalier. À l'intérieur, des toiles du XVIe siècle.",
-   "de": "Im 14. Jahrhundert im romanisch-gotischen Stil erbaut und 1338 eröffnet, wurde sie von einer mit den Dominikanern verbundenen Bruderschaft betreut. Nach dem Erdbeben von 1456 wurde sie zur Hauptkirche der Stadt; das Taufbecken kam von San Giorgio hierher. Achte auf das gotische Portal oben an der Treppe. Innen hängen Gemälde aus dem 16. Jahrhundert."
+   "de": "Im 14. Jahrhundert im romanisch-gotischen Stil erbaut und 1338 eröffnet, wurde sie von einer mit den Dominikanern verbundenen Bruderschaft betreut. Nach dem Erdbeben von 1456 wurde sie zur Hauptkirche der Stadt; das Taufbecken kam von San Giorgio hierher. Achte auf das gotische Portal oben an der Treppe. Innen hängen Gemälde aus dem 16. Jahrhundert.",
+   "ar": "بُنيت في القرن الرابع عشر على الطراز الرومانسكي-القوطي وافتُتحت عام 1338، وكانت في عهدة أخوية مرتبطة بالدومينيكان. بعد زلزال 1456 أصبحت الكنيسة الرئيسية في المدينة، ونُقل إليها جرن المعمودية من كنيسة سان جورجو. تأمّل البوابة القوطية في أعلى الدرج. وفي الداخل لوحات من القرن السادس عشر."
   },
   "address": "Largo San Leonardo",
   "facts": {
@@ -407,6 +466,11 @@
     "1338 eröffnet, im romanisch-gotischen Stil",
     "Nach dem Erdbeben von 1456 wird sie zur Hauptkirche der Stadt",
     "1829 wird die Pfarrei San Giorgio hierher verlegt"
+   ],
+   "ar": [
+    "افتُتحت عام 1338 على الطراز الرومانسكي-القوطي",
+    "بعد زلزال 1456 أصبحت الكنيسة الرئيسية في المدينة",
+    "في عام 1829 نُقلت إليها رعية سان جورجو"
    ]
   },
   "tip": {
@@ -414,7 +478,8 @@
    "en": "Look at the stone façade: the pointed Gothic portal, the round window and the double staircase, rebuilt in the 20th century.",
    "es": "Fíjate en la fachada de piedra: el portal gótico de arco apuntado, la ventana redonda y la doble escalinata, rehecha en el siglo XX.",
    "fr": "Observez la façade en pierre : le portail gothique en arc brisé, la fenêtre ronde et le double escalier, refait au XXe siècle.",
-   "de": "Sieh dir die Steinfassade an: das gotische Spitzbogenportal, das Rundfenster und die Doppeltreppe, im 20. Jahrhundert erneuert."
+   "de": "Sieh dir die Steinfassade an: das gotische Spitzbogenportal, das Rundfenster und die Doppeltreppe, im 20. Jahrhundert erneuert.",
+   "ar": "تأمّل الواجهة الحجرية: البوابة القوطية ذات القوس المدبّب، والنافذة المستديرة، والدرج المزدوج الذي أُعيد بناؤه في القرن العشرين."
   },
   "links": [
    {
@@ -433,21 +498,24 @@
    "en": "Samnite Museum",
    "es": "Museo Samnita",
    "fr": "Musée samnite",
-   "de": "Samnitisches Museum"
+   "de": "Samnitisches Museum",
+   "ar": "المتحف السامني (Museo Sannitico)"
   },
   "short": {
    "it": "I reperti dell'antico Sannio in un palazzo del Cinquecento.",
    "en": "Finds from ancient Samnium in a 16th-century palace.",
    "es": "Hallazgos del antiguo Samnio en un palacio del siglo XVI.",
    "fr": "Les vestiges de l'antique Samnium dans un palais du XVIe siècle.",
-   "de": "Funde aus dem antiken Samnium in einem Palast des 16. Jahrhunderts."
+   "de": "Funde aus dem antiken Samnium in einem Palast des 16. Jahrhunderts.",
+   "ar": "آثار سامنيوم القديمة في قصر من القرن السادس عشر."
   },
   "text": {
    "it": "Il Museo archeologico nazionale, noto come Museo Sannitico, nasce nel 1881 e dal 1995 ha sede nel cinquecentesco Palazzo Mazzarotta. Espone oggetti dell'antico Samnium, la terra dei Sanniti che corrisponde all'attuale Molise: armi, elmi, bronzetti, ceramiche e corredi funerari. Sulla facciata c'è lo stemma dei Mazzarotta con un delfino.",
    "en": "The National Archaeological Museum, known as the Samnite Museum, was founded in 1881 and since 1995 has been housed in the 16th-century Palazzo Mazzarotta. It displays objects from ancient Samnium, the land of the Samnites that roughly matches today's Molise: weapons, helmets, small bronzes, pottery and grave goods. On the façade you can see the Mazzarotta coat of arms with a dolphin.",
    "es": "El Museo Arqueológico Nacional, conocido como Museo Samnita, nació en 1881 y desde 1995 tiene su sede en el Palazzo Mazzarotta, del siglo XVI. Expone objetos del antiguo Samnio, la tierra de los samnitas que corresponde al actual Molise: armas, cascos, pequeños bronces, cerámica y ajuares funerarios. En la fachada está el escudo de los Mazzarotta con un delfín.",
    "fr": "Le Musée archéologique national, dit Musée samnite, fondé en 1881, occupe depuis 1995 le Palazzo Mazzarotta, du XVIe siècle. Il expose des objets de l'antique Samnium, la terre des Samnites qui correspond à l'actuel Molise : armes, casques, petits bronzes, céramiques et mobiliers funéraires. Sur la façade, les armoiries des Mazzarotta avec un dauphin.",
-   "de": "Das Nationale Archäologische Museum, bekannt als Samnitisches Museum, wurde 1881 gegründet und befindet sich seit 1995 im Palazzo Mazzarotta aus dem 16. Jahrhundert. Es zeigt Objekte aus dem antiken Samnium, dem Land der Samniten, das etwa dem heutigen Molise entspricht: Waffen, Helme, Kleinbronzen, Keramik und Grabbeigaben. An der Fassade prangt das Wappen der Mazzarotta mit einem Delfin."
+   "de": "Das Nationale Archäologische Museum, bekannt als Samnitisches Museum, wurde 1881 gegründet und befindet sich seit 1995 im Palazzo Mazzarotta aus dem 16. Jahrhundert. Es zeigt Objekte aus dem antiken Samnium, dem Land der Samniten, das etwa dem heutigen Molise entspricht: Waffen, Helme, Kleinbronzen, Keramik und Grabbeigaben. An der Fassade prangt das Wappen der Mazzarotta mit einem Delfin.",
+   "ar": "المتحف الأثري الوطني، المعروف بالمتحف السامني، تأسّس عام 1881 ومقرّه منذ 1995 قصر ماتساروتا العائد إلى القرن السادس عشر. يعرض قطعًا من سامنيوم القديمة، أرض السامنيين التي تقابل تقريبًا إقليم موليزي اليوم: أسلحة وخوذات وتماثيل برونزية صغيرة وفخاريات ولُقى جنائزية. وعلى الواجهة شعار آل ماتساروتا وفيه دلفين."
   },
   "address": "Via Anselmo Chiarizia, 12",
   "facts": {
@@ -475,6 +543,11 @@
     "1881 als Samnitisches Provinzmuseum gegründet",
     "Seit 1995 im Palazzo Mazzarotta aus dem 16. Jahrhundert",
     "Funde aus dem Gebiet des antiken Samnium, aus mehreren Epochen"
+   ],
+   "ar": [
+    "تأسّس عام 1881 باسم المتحف السامني الإقليمي",
+    "منذ 1995 في قصر ماتساروتا من القرن السادس عشر",
+    "لُقى من أرض سامنيوم القديمة، من عصور مختلفة"
    ]
   },
   "tip": {
@@ -482,7 +555,8 @@
    "en": "On the façade look for the Mazzarotta coat of arms, a dolphin on the sea. It is a state museum: check opening hours before you go in.",
    "es": "En la fachada busca el escudo de los Mazzarotta, con un delfín sobre el mar. Es un museo estatal: consulta los horarios antes de entrar.",
    "fr": "Sur la façade, cherchez les armoiries des Mazzarotta, un dauphin sur la mer. C'est un musée d'État : vérifiez les horaires avant d'entrer.",
-   "de": "Such an der Fassade das Wappen der Mazzarotta, einen Delfin auf dem Meer. Es ist ein staatliches Museum: Prüfe vorher die Öffnungszeiten."
+   "de": "Such an der Fassade das Wappen der Mazzarotta, einen Delfin auf dem Meer. Es ist ein staatliches Museum: Prüfe vorher die Öffnungszeiten.",
+   "ar": "ابحث على الواجهة عن شعار آل ماتساروتا: دلفين على البحر. وهو متحف حكومي، فتحقّق من مواعيد الزيارة قبل الدخول."
   },
   "links": [
    {
@@ -501,21 +575,24 @@
    "en": "Palazzo Pistilli",
    "es": "Palazzo Pistilli",
    "fr": "Palazzo Pistilli",
-   "de": "Palazzo Pistilli"
+   "de": "Palazzo Pistilli",
+   "ar": "قصر بيستيلّي (Palazzo Pistilli)"
   },
   "short": {
    "it": "Sei secoli di pittura in un palazzo-museo.",
    "en": "Six centuries of painting in a palace museum.",
    "es": "Seis siglos de pintura en un palacio-museo.",
    "fr": "Six siècles de peinture dans un palais-musée.",
-   "de": "Sechs Jahrhunderte Malerei in einem Palastmuseum."
+   "de": "Sechs Jahrhunderte Malerei in einem Palastmuseum.",
+   "ar": "ستة قرون من فن الرسم في قصر تحوّل إلى متحف."
   },
   "text": {
    "it": "Il palazzo della famiglia Pistilli ospita un museo statale con la collezione di Michele Praitano, raccolta in oltre cinquant'anni e donata allo Stato nel 2014. Il percorso attraversa sei secoli di storia dell'arte, con molta pittura napoletana e molisana dell'Ottocento e del primo Novecento. Tra le opere più amate c'è la «Suonatrice di chitarra» di Gaetano Esposito.",
    "en": "The Pistilli family palace houses a state museum with the collection of Michele Praitano, gathered over more than fifty years and donated to the Italian State in 2014. The visit covers six centuries of art history, with plenty of 19th- and early 20th-century painting from Naples and Molise. A favourite is Gaetano Esposito's 'Guitar Player'.",
    "es": "El palacio de la familia Pistilli alberga un museo estatal con la colección de Michele Praitano, reunida durante más de cincuenta años y donada al Estado en 2014. El recorrido abarca seis siglos de historia del arte, con mucha pintura napolitana y molisana del siglo XIX y principios del XX. Una de las obras más queridas es la «Tocadora de guitarra» de Gaetano Esposito.",
    "fr": "Le palais de la famille Pistilli abrite un musée d'État avec la collection de Michele Praitano, réunie pendant plus de cinquante ans et donnée à l'État en 2014. Le parcours couvre six siècles d'histoire de l'art, avec beaucoup de peinture napolitaine et molisane du XIXe et du début du XXe siècle. Une œuvre très aimée : la « Joueuse de guitare » de Gaetano Esposito.",
-   "de": "Der Palast der Familie Pistilli beherbergt ein staatliches Museum mit der Sammlung von Michele Praitano, die er in über fünfzig Jahren zusammentrug und 2014 dem Staat schenkte. Der Rundgang umfasst sechs Jahrhunderte Kunstgeschichte, mit viel neapolitanischer und molisanischer Malerei des 19. und frühen 20. Jahrhunderts. Besonders beliebt: Gaetano Espositos „Gitarrenspielerin“."
+   "de": "Der Palast der Familie Pistilli beherbergt ein staatliches Museum mit der Sammlung von Michele Praitano, die er in über fünfzig Jahren zusammentrug und 2014 dem Staat schenkte. Der Rundgang umfasst sechs Jahrhunderte Kunstgeschichte, mit viel neapolitanischer und molisanischer Malerei des 19. und frühen 20. Jahrhunderts. Besonders beliebt: Gaetano Espositos „Gitarrenspielerin“.",
+   "ar": "قصر آل بيستيلّي يضمّ متحفًا حكوميًّا فيه مجموعة ميكيلي برايتانو، التي جمعها على مدى أكثر من خمسين عامًا ووهبها للدولة عام 2014. يمتد المسار على ستة قرون من تاريخ الفن، مع كثير من لوحات نابولي وموليزي من القرن التاسع عشر وأوائل القرن العشرين. ومن أحبّ الأعمال إلى الزوار «عازفة الغيتار» لغايتانو إسبوزيتو."
   },
   "address": "Salita San Bartolomeo, 18",
   "facts": {
@@ -543,6 +620,11 @@
     "Palast des 18. Jahrhunderts, heute staatliches Museum",
     "Sammlung Praitano, 2014 dem Staat geschenkt",
     "Vor allem neapolitanische und molisanische Malerei des 19. und 20. Jahrhunderts"
+   ],
+   "ar": [
+    "قصر من القرن الثامن عشر، وهو اليوم متحف حكومي",
+    "مجموعة برايتانو، وُهبت للدولة عام 2014",
+    "معظمها لوحات من نابولي وموليزي بين القرنين التاسع عشر والعشرين"
    ]
   },
   "tip": {
@@ -550,7 +632,8 @@
    "en": "You will recognise it by the stone portal at number 18. Inside, don't miss Gaetano Esposito's 'Guitar Player'.",
    "es": "Lo reconocerás por el portal de piedra del número 18. Dentro, no te pierdas la «Tocadora de guitarra» de Gaetano Esposito.",
    "fr": "Vous le reconnaîtrez à son portail de pierre, au numéro 18. À l'intérieur, ne manquez pas la « Joueuse de guitare » de Gaetano Esposito.",
-   "de": "Du erkennst ihn am Steinportal bei Hausnummer 18. Drinnen solltest du Gaetano Espositos „Gitarrenspielerin“ nicht verpassen."
+   "de": "Du erkennst ihn am Steinportal bei Hausnummer 18. Drinnen solltest du Gaetano Espositos „Gitarrenspielerin“ nicht verpassen.",
+   "ar": "تعرفه من بوابته الحجرية عند الرقم 18. وفي الداخل لا تفوّت «عازفة الغيتار» لغايتانو إسبوزيتو."
   },
   "links": [
    {
@@ -573,21 +656,24 @@
    "en": "Church of San Bartolomeo",
    "es": "Iglesia de San Bartolomeo",
    "fr": "Église San Bartolomeo",
-   "de": "Kirche San Bartolomeo"
+   "de": "Kirche San Bartolomeo",
+   "ar": "كنيسة سان بارتولوميو (San Bartolomeo)"
   },
   "short": {
    "it": "Romanica del Duecento, con un portale scolpito.",
    "en": "13th-century Romanesque, with a carved portal.",
    "es": "Románica del siglo XIII, con un portal esculpido.",
    "fr": "Romane du XIIIe siècle, avec un portail sculpté.",
-   "de": "Romanisch, 13. Jahrhundert, mit skulptiertem Portal."
+   "de": "Romanisch, 13. Jahrhundert, mit skulptiertem Portal.",
+   "ar": "رومانسكية من القرن الثالث عشر، ببوابة منحوتة."
   },
   "text": {
    "it": "È una delle testimonianze più antiche del romanico a Campobasso, della metà del XIII secolo. Sopra il portale, la lunetta mostra Cristo benedicente circondato dai simboli dei quattro evangelisti. L'interno ha tre navate. Custodisce una Crocifissione di Paolo De Matteis, pittore del barocco napoletano, e un'antica croce in pietra del XIV-XV secolo.",
    "en": "One of the oldest Romanesque buildings in Campobasso, from the mid-13th century. Above the portal, the lunette shows Christ giving a blessing, surrounded by the symbols of the four Evangelists. Inside there are three naves. It keeps a Crucifixion by Paolo De Matteis, a painter of the Neapolitan Baroque, and an old stone cross from the 14th-15th century.",
    "es": "Es uno de los testimonios más antiguos del románico en Campobasso, de mediados del siglo XIII. Sobre el portal, el tímpano muestra a Cristo bendiciendo rodeado de los símbolos de los cuatro evangelistas. El interior tiene tres naves. Conserva una Crucifixión de Paolo De Matteis, pintor del barroco napolitano, y una antigua cruz de piedra de los siglos XIV-XV.",
    "fr": "C'est l'un des plus anciens témoignages de l'art roman à Campobasso, du milieu du XIIIe siècle. Au-dessus du portail, le tympan montre le Christ bénissant entouré des symboles des quatre évangélistes. L'intérieur compte trois nefs. Elle conserve une Crucifixion de Paolo De Matteis, peintre du baroque napolitain, et une ancienne croix de pierre des XIVe-XVe siècles.",
-   "de": "Eines der ältesten romanischen Bauwerke Campobassos, aus der Mitte des 13. Jahrhunderts. Über dem Portal zeigt die Lünette den segnenden Christus, umgeben von den Symbolen der vier Evangelisten. Innen gibt es drei Schiffe. Die Kirche bewahrt eine Kreuzigung von Paolo De Matteis, einem Maler des neapolitanischen Barock, und ein altes Steinkreuz aus dem 14.-15. Jahrhundert."
+   "de": "Eines der ältesten romanischen Bauwerke Campobassos, aus der Mitte des 13. Jahrhunderts. Über dem Portal zeigt die Lünette den segnenden Christus, umgeben von den Symbolen der vier Evangelisten. Innen gibt es drei Schiffe. Die Kirche bewahrt eine Kreuzigung von Paolo De Matteis, einem Maler des neapolitanischen Barock, und ein altes Steinkreuz aus dem 14.-15. Jahrhundert.",
+   "ar": "من أقدم شواهد الفن الرومانسكي في كامبوباسو، من منتصف القرن الثالث عشر. فوق البوابة قوس مزخرف يصوّر المسيح مبارِكًا تحيط به رموز الإنجيليين الأربعة. في الداخل ثلاثة أروقة. وتحتفظ الكنيسة بلوحة «الصلب» لباولو دي ماتّيس، من رسّامي الباروك النابولي، وبصليب حجري قديم من القرنين الرابع عشر والخامس عشر."
   },
   "address": "Salita Santa Maria Maggiore",
   "facts": {
@@ -615,6 +701,11 @@
     "Mitte des 13. Jahrhunderts: Romanik mit apulischem Einfluss",
     "Drei Schiffe, mit Säulen ohne Basis und Rundbögen",
     "Innen: eine Kreuzigung von Paolo De Matteis"
+   ],
+   "ar": [
+    "منتصف القرن الثالث عشر: رومانسكي بتأثير من إقليم بوليا",
+    "ثلاثة أروقة، بأعمدة بلا قواعد وأقواس نصف دائرية",
+    "في الداخل: لوحة «الصلب» لباولو دي ماتّيس"
    ]
   },
   "tip": {
@@ -622,7 +713,8 @@
    "en": "In the lunette above the portal: Christ giving a blessing, surrounded by the symbols of the four Evangelists.",
    "es": "En el tímpano sobre el portal: Cristo bendiciendo rodeado de los símbolos de los cuatro evangelistas.",
    "fr": "Dans le tympan au-dessus du portail : le Christ bénissant, entouré des symboles des quatre évangélistes.",
-   "de": "In der Lünette über dem Portal: der segnende Christus, umgeben von den Symbolen der vier Evangelisten."
+   "de": "In der Lünette über dem Portal: der segnende Christus, umgeben von den Symbolen der vier Evangelisten.",
+   "ar": "في القوس المزخرف فوق البوابة: المسيح مبارِكًا تحيط به رموز الإنجيليين الأربعة."
   },
   "links": [
    {
@@ -641,21 +733,24 @@
    "en": "Torre Terzano",
    "es": "Torre Terzano",
    "fr": "Torre Terzano",
-   "de": "Torre Terzano"
+   "de": "Torre Terzano",
+   "ar": "برج تيرتسانو (Torre Terzano)"
   },
   "short": {
    "it": "La torre della leggenda di Delicata Civerra.",
    "en": "The tower of the legend of Delicata Civerra.",
    "es": "La torre de la leyenda de Delicata Civerra.",
    "fr": "La tour de la légende de Delicata Civerra.",
-   "de": "Der Turm der Legende von Delicata Civerra."
+   "de": "Der Turm der Legende von Delicata Civerra.",
+   "ar": "برج أسطورة ديليكاتا تشيفيرّا."
   },
   "text": {
    "it": "Torre rotonda del XIII secolo, rinforzata dai Monforte nel Quattrocento, faceva parte delle mura. Nel Cinquecento la città era divisa tra due confraternite rivali, Crociati e Trinitari. La leggenda racconta che la trinitaria Delicata Civerra e il crociato Fonzo Mastrangelo si amassero; le famiglie si opposero e Delicata fu rinchiusa nella torre, dove morì di dolore proprio quando le fazioni fecero pace, nel 1587. Fonzo si fece frate. È la «Giulietta e Romeo» di Campobasso.",
    "en": "A round tower from the 13th century, strengthened by the Monforte family in the 1400s, it was part of the town walls. In the 16th century the town was split between two rival brotherhoods, the Crociati and the Trinitari. Legend says that Delicata Civerra, a Trinitaria, and Fonzo Mastrangelo, a Crociato, fell in love; their families opposed it and Delicata was locked in this tower, where she died of grief on the very day the factions made peace, in 1587. Fonzo became a friar. It is Campobasso's 'Romeo and Juliet'.",
    "es": "Torre redonda del siglo XIII, reforzada por los Monforte en el siglo XV, formaba parte de las murallas. En el siglo XVI la ciudad estaba dividida entre dos cofradías rivales, Cruzados y Trinitarios. La leyenda cuenta que la trinitaria Delicata Civerra y el cruzado Fonzo Mastrangelo se amaban; las familias se opusieron y Delicata fue encerrada en la torre, donde murió de pena justo el día en que las facciones hicieron las paces, en 1587. Fonzo se hizo fraile. Es el «Romeo y Julieta» de Campobasso.",
    "fr": "Tour ronde du XIIIe siècle, renforcée par les Monforte au XVe siècle, elle faisait partie des remparts. Au XVIe siècle, la ville était divisée entre deux confréries rivales, les Crociati et les Trinitari. La légende raconte que la trinitaire Delicata Civerra et le croisé Fonzo Mastrangelo s'aimaient ; leurs familles s'y opposèrent et Delicata fut enfermée dans la tour, où elle mourut de chagrin le jour même où les factions firent la paix, en 1587. Fonzo devint moine. C'est le « Roméo et Juliette » de Campobasso.",
-   "de": "Ein runder Turm aus dem 13. Jahrhundert, im 15. Jahrhundert von den Monforte verstärkt, Teil der Stadtmauer. Im 16. Jahrhundert war die Stadt zwischen zwei rivalisierenden Bruderschaften gespalten, den Crociati und den Trinitari. Der Legende nach liebten sich die Trinitarierin Delicata Civerra und der Crociato Fonzo Mastrangelo; die Familien waren dagegen, Delicata wurde in diesen Turm gesperrt und starb vor Kummer genau an dem Tag, an dem die Parteien 1587 Frieden schlossen. Fonzo wurde Mönch. Es ist Campobassos „Romeo und Julia“."
+   "de": "Ein runder Turm aus dem 13. Jahrhundert, im 15. Jahrhundert von den Monforte verstärkt, Teil der Stadtmauer. Im 16. Jahrhundert war die Stadt zwischen zwei rivalisierenden Bruderschaften gespalten, den Crociati und den Trinitari. Der Legende nach liebten sich die Trinitarierin Delicata Civerra und der Crociato Fonzo Mastrangelo; die Familien waren dagegen, Delicata wurde in diesen Turm gesperrt und starb vor Kummer genau an dem Tag, an dem die Parteien 1587 Frieden schlossen. Fonzo wurde Mönch. Es ist Campobassos „Romeo und Julia“.",
+   "ar": "برج مستدير من القرن الثالث عشر، دعّمه آل مونفورتي في القرن الخامس عشر، وكان جزءًا من الأسوار. في القرن السادس عشر كانت المدينة منقسمة بين أخويتين متخاصمتين: الكروتشاتي والترينيتاري. تروي الأسطورة أن ديليكاتا تشيفيرّا، من الترينيتاري، وفونتسو ماسترانجيلو، من الكروتشاتي، تحابّا؛ فعارضت العائلتان وحُبست ديليكاتا في البرج، حيث ماتت حزنًا في اليوم نفسه الذي تصالح فيه الفريقان، عام 1587. أما فونتسو فصار راهبًا. إنها «روميو وجولييت» كامبوباسو."
   },
   "address": "Salita Santa Maria Maggiore",
   "facts": {
@@ -683,6 +778,11 @@
     "Runder Turm des 13. Jahrhunderts, im 15. Jahrhundert von den Monforte restauriert",
     "Teil der Stadtmauer, neben einem Tor zur Burg",
     "Der Friede zwischen Crociati und Trinitari stammt von 1587"
+   ],
+   "ar": [
+    "برج مستدير من القرن الثالث عشر، رمّمه آل مونفورتي في القرن الخامس عشر",
+    "كان جزءًا من الأسوار، بجوار بوابة نحو القلعة",
+    "الصلح بين الكروتشاتي والترينيتاري كان عام 1587"
    ]
   },
   "tip": {
@@ -690,7 +790,8 @@
    "en": "Every year a parade in period costume recalls the peace of 1587 and the story of Delicata and Fonzo.",
    "es": "Cada año un desfile con trajes de época recuerda la paz de 1587 y la historia de Delicata y Fonzo.",
    "fr": "Chaque année, un cortège en costumes d'époque rappelle la paix de 1587 et l'histoire de Delicata et Fonzo.",
-   "de": "Jedes Jahr erinnert ein Umzug in historischen Kostümen an den Frieden von 1587 und die Geschichte von Delicata und Fonzo."
+   "de": "Jedes Jahr erinnert ein Umzug in historischen Kostümen an den Frieden von 1587 und die Geschichte von Delicata und Fonzo.",
+   "ar": "في كل عام يُحيي موكب بالأزياء التاريخية ذكرى صلح 1587 وقصة ديليكاتا وفونتسو."
   },
   "links": [
    {
@@ -709,21 +810,24 @@
    "en": "Church of San Giorgio",
    "es": "Iglesia de San Giorgio",
    "fr": "Église San Giorgio",
-   "de": "Kirche San Giorgio"
+   "de": "Kirche San Giorgio",
+   "ar": "كنيسة سان جورجو (San Giorgio)"
   },
   "short": {
    "it": "La chiesa più antica della città, con vista panoramica.",
    "en": "The oldest church in town, with a panoramic view.",
    "es": "La iglesia más antigua de la ciudad, con vista panorámica.",
    "fr": "La plus ancienne église de la ville, avec vue panoramique.",
-   "de": "Die älteste Kirche der Stadt, mit Panoramablick."
+   "de": "Die älteste Kirche der Stadt, mit Panoramablick.",
+   "ar": "أقدم كنيسة في المدينة، مع إطلالة بانورامية."
   },
   "text": {
    "it": "Dedicata al patrono della città, è considerata la chiesa più antica di Campobasso: potrebbe risalire al X secolo. La facciata a capanna ha una lunetta con l'Agnello e un piccolo rosone. Sui muri esterni cerca le sculture: un pellicano, un sole e una testa d'asino. Dal sagrato si vede tutta la città, dal centro storico ai quartieri moderni.",
    "en": "Dedicated to the town's patron saint, it is considered the oldest church in Campobasso and may date back to the 10th century. The simple gabled façade has a lunette with the Lamb of God and a small rose window. On the outer walls, look for the carvings: a pelican, a sun and a donkey's head. From the churchyard you can see the whole city, from the old town to the modern districts.",
    "es": "Dedicada al patrón de la ciudad, se considera la iglesia más antigua de Campobasso y podría remontarse al siglo X. La sencilla fachada a dos aguas tiene un tímpano con el Cordero y un pequeño rosetón. En los muros exteriores busca las esculturas: un pelícano, un sol y una cabeza de burro. Desde el atrio se ve toda la ciudad, del casco antiguo a los barrios modernos.",
    "fr": "Dédiée au saint patron de la ville, elle est considérée comme la plus ancienne église de Campobasso et pourrait remonter au Xe siècle. La façade à pignon présente un tympan avec l'Agneau et une petite rosace. Sur les murs extérieurs, cherchez les sculptures : un pélican, un soleil et une tête d'âne. Depuis le parvis, on voit toute la ville, de la vieille ville aux quartiers modernes.",
-   "de": "Sie ist dem Stadtpatron geweiht, gilt als älteste Kirche Campobassos und könnte aus dem 10. Jahrhundert stammen. Die schlichte Giebelfassade hat eine Lünette mit dem Lamm Gottes und eine kleine Rosette. Such an den Außenmauern die Reliefs: einen Pelikan, eine Sonne und einen Eselskopf. Vom Kirchplatz aus sieht man die ganze Stadt, von der Altstadt bis zu den neuen Vierteln."
+   "de": "Sie ist dem Stadtpatron geweiht, gilt als älteste Kirche Campobassos und könnte aus dem 10. Jahrhundert stammen. Die schlichte Giebelfassade hat eine Lünette mit dem Lamm Gottes und eine kleine Rosette. Such an den Außenmauern die Reliefs: einen Pelikan, eine Sonne und einen Eselskopf. Vom Kirchplatz aus sieht man die ganze Stadt, von der Altstadt bis zu den neuen Vierteln.",
+   "ar": "مكرّسة للقديس جرجس شفيع المدينة، وتُعدّ أقدم كنيسة في كامبوباسو، وربما تعود إلى القرن العاشر. في واجهتها البسيطة قوس مزخرف فيه الحَمَل ونافذة وردية صغيرة. ابحث على الجدران الخارجية عن المنحوتات: طائر البجع والشمس ورأس حمار. ومن ساحة الكنيسة تُرى المدينة كلها، من البلدة القديمة إلى الأحياء الحديثة."
   },
   "address": "Largo Don Giovanni Battista",
   "facts": {
@@ -751,6 +855,11 @@
     "Dem heiligen Georg geweiht, dem Stadtpatron",
     "Schon in einem Dokument von 1100 erwähnt",
     "1829 geht die Pfarrei an San Leonardo"
+   ],
+   "ar": [
+    "مكرّسة للقديس جرجس، شفيع المدينة",
+    "ورد ذكرها في وثيقة من عام 1100",
+    "في عام 1829 انتقلت الرعية إلى سان ليوناردو"
    ]
   },
   "tip": {
@@ -758,7 +867,8 @@
    "en": "Above the portal: the lunette with the Lamb carrying the cross, among plant motifs. On the outer walls look for the pelican, the sun and the donkey's head.",
    "es": "Sobre el portal: el tímpano con el Cordero que lleva la cruz, entre motivos vegetales. En los muros exteriores busca el pelícano, el sol y la cabeza de burro.",
    "fr": "Au-dessus du portail : le tympan avec l'Agneau portant la croix, parmi des motifs végétaux. Sur les murs extérieurs, cherchez le pélican, le soleil et la tête d'âne.",
-   "de": "Über dem Portal: die Lünette mit dem kreuztragenden Lamm zwischen Pflanzenmotiven. Such an den Außenmauern den Pelikan, die Sonne und den Eselskopf."
+   "de": "Über dem Portal: die Lünette mit dem kreuztragenden Lamm zwischen Pflanzenmotiven. Such an den Außenmauern den Pelikan, die Sonne und den Eselskopf.",
+   "ar": "فوق البوابة: القوس المزخرف وفيه الحَمَل حاملًا الصليب بين زخارف نباتية. وعلى الجدران الخارجية ابحث عن طائر البجع والشمس ورأس الحمار."
   },
   "links": [
    {
@@ -785,21 +895,24 @@
    "en": "Monforte Castle",
    "es": "Castillo Monforte",
    "fr": "Château Monforte",
-   "de": "Burg Monforte"
+   "de": "Burg Monforte",
+   "ar": "قلعة مونفورتي (Castello Monforte)"
   },
   "short": {
    "it": "Il simbolo della città, a quasi 800 metri.",
    "en": "The symbol of the city, at almost 800 metres.",
    "es": "El símbolo de la ciudad, a casi 800 metros.",
    "fr": "Le symbole de la ville, à près de 800 mètres.",
-   "de": "Das Wahrzeichen der Stadt, auf fast 800 Metern."
+   "de": "Das Wahrzeichen der Stadt, auf fast 800 Metern.",
+   "ar": "رمز المدينة، على ارتفاع نحو 800 متر."
   },
   "text": {
    "it": "Un castello esisteva già nel 1375, ma quello che vedi fu ricostruito da Nicola (Cola) II Monforte dopo il terremoto del 1456. Ha pianta quadrata con torri agli angoli e domina la città a circa 790 metri. Nei secoli fu anche carcere; dal 1937 ospita il sacrario dei caduti. È inciso su una moneta d'argento da 5 euro del 2012. Goditi il panorama.",
    "en": "A castle already existed in 1375, but what you see was rebuilt by Nicola (Cola) II Monforte after the 1456 earthquake. It has a square plan with corner towers and overlooks the city from about 790 metres. Over the centuries it was also a prison; since 1937 it has hosted a war memorial. It appears on a 2012 silver 5-euro coin. Enjoy the view.",
    "es": "Ya existía un castillo en 1375, pero el que ves fue reconstruido por Nicola (Cola) II Monforte tras el terremoto de 1456. Tiene planta cuadrada con torres en las esquinas y domina la ciudad desde unos 790 metros. Con los siglos fue también cárcel; desde 1937 alberga un memorial a los caídos. Aparece en una moneda de plata de 5 euros de 2012. Disfruta del panorama.",
    "fr": "Un château existait déjà en 1375, mais celui que vous voyez fut reconstruit par Nicola (Cola) II Monforte après le séisme de 1456. De plan carré avec des tours d'angle, il domine la ville à environ 790 mètres. Au fil des siècles, il servit aussi de prison ; depuis 1937, il abrite un mémorial aux morts. Il figure sur une pièce d'argent de 5 euros de 2012. Profitez du panorama.",
-   "de": "Eine Burg gab es schon 1375, doch die heutige wurde nach dem Erdbeben von 1456 von Nicola (Cola) II. Monforte neu errichtet. Sie hat einen quadratischen Grundriss mit Ecktürmen und überragt die Stadt auf etwa 790 Metern. Im Lauf der Jahrhunderte war sie auch Gefängnis; seit 1937 beherbergt sie eine Gedenkstätte für die Gefallenen. Sie ist auf einer silbernen 5-Euro-Münze von 2012 abgebildet. Genieß die Aussicht."
+   "de": "Eine Burg gab es schon 1375, doch die heutige wurde nach dem Erdbeben von 1456 von Nicola (Cola) II. Monforte neu errichtet. Sie hat einen quadratischen Grundriss mit Ecktürmen und überragt die Stadt auf etwa 790 Metern. Im Lauf der Jahrhunderte war sie auch Gefängnis; seit 1937 beherbergt sie eine Gedenkstätte für die Gefallenen. Sie ist auf einer silbernen 5-Euro-Münze von 2012 abgebildet. Genieß die Aussicht.",
+   "ar": "كانت هناك قلعة منذ عام 1375، لكن ما تراه أعاد بناءه نيكولا (كولا) الثاني مونفورتي بعد زلزال 1456. مخططها مربّع بأبراج في الزوايا، وتشرف على المدينة من ارتفاع نحو 790 مترًا. وكانت على مرّ القرون سجنًا أيضًا؛ ومنذ عام 1937 تضمّ نُصُبًا تذكاريًّا لضحايا الحرب. وهي منقوشة على عملة فضية من فئة 5 يورو صدرت عام 2012. استمتع بالمنظر."
   },
   "address": "Viale delle Rimembranze",
   "facts": {
@@ -827,6 +940,11 @@
     "Seit 1375 belegt; nach dem Erdbeben von 1456 von Cola di Monforte neu errichtet",
     "Auf etwa 790 m: fast hundert Meter über der Stadt",
     "Nationaldenkmal, mit Gefallenen-Gedenkstätte und Wetterstation"
+   ],
+   "ar": [
+    "موثّقة منذ 1375؛ أعاد بناءها كولا دي مونفورتي بعد زلزال 1456",
+    "على ارتفاع نحو 790 مترًا: أعلى من المدينة بنحو مئة متر",
+    "نصب وطني، فيه نُصُب تذكاري لضحايا الحرب ومحطة أرصاد جوية"
    ]
   },
   "tip": {
@@ -834,7 +952,8 @@
    "en": "On clear days the view reaches the Matese and Maiella mountains. Next to the castle is the church of Santa Maria Maggiore, known as Madonna del Monte.",
    "es": "En los días claros la vista llega hasta los montes del Matese y la Maiella. Al lado está la iglesia de Santa Maria Maggiore, llamada Madonna del Monte.",
    "fr": "Par temps clair, la vue porte jusqu'aux massifs du Matese et de la Maiella. À côté se trouve l'église Santa Maria Maggiore, dite Madonna del Monte.",
-   "de": "An klaren Tagen reicht der Blick bis zum Matese und zur Maiella. Daneben steht die Kirche Santa Maria Maggiore, auch Madonna del Monte genannt."
+   "de": "An klaren Tagen reicht der Blick bis zum Matese und zur Maiella. Daneben steht die Kirche Santa Maria Maggiore, auch Madonna del Monte genannt.",
+   "ar": "في الأيام الصافية يمتد النظر إلى جبال ماتيزي ومايلّا. وبجوارها كنيسة سانتا ماريا ماجوري، المعروفة بـ«مادونّا ديل مونتي»."
   },
   "links": [
    {
@@ -861,28 +980,32 @@
    "en": "Down to Porta San Paolo",
    "es": "Bajada hacia Porta San Paolo",
    "fr": "Descente vers la Porta San Paolo",
-   "de": "Hinab zur Porta San Paolo"
+   "de": "Hinab zur Porta San Paolo",
+   "ar": "النزول إلى بوابة سان باولو (Porta San Paolo)"
   },
   "short": {
    "it": "Una delle porte della città murata.",
    "en": "One of the gates of the walled town.",
    "es": "Una de las puertas de la ciudad amurallada.",
    "fr": "L'une des portes de la ville fortifiée.",
-   "de": "Eines der Tore der ummauerten Stadt."
+   "de": "Eines der Tore der ummauerten Stadt.",
+   "ar": "إحدى بوابات المدينة المسوّرة."
   },
   "text": {
    "it": "Scendendo dal castello si arriva a Porta San Paolo, detta anche Porta di Rosa: un arco semplice con un antico stemma, accanto alla torre dei Ferrante. Era uno degli ingressi della cinta muraria voluta da Cola di Monforte. Le sei torri merlate dello stemma di Campobasso ricordano proprio le porte della città; le mura furono smantellate dopo il terremoto del 1805.",
    "en": "Walking down from the castle you reach Porta San Paolo, also called Porta di Rosa: a simple arch with an old coat of arms, next to the Ferrante tower. It was one of the gates in the walls built by Cola di Monforte. The six battlemented towers on Campobasso's coat of arms recall these very gates; the walls were dismantled after the 1805 earthquake.",
    "es": "Bajando del castillo se llega a Porta San Paolo, también llamada Porta di Rosa: un arco sencillo con un antiguo escudo, junto a la torre de los Ferrante. Era una de las entradas de la muralla construida por Cola di Monforte. Las seis torres almenadas del escudo de Campobasso recuerdan precisamente estas puertas; las murallas se desmantelaron tras el terremoto de 1805.",
    "fr": "En descendant du château, on arrive à la Porta San Paolo, aussi appelée Porta di Rosa : un arc simple orné d'anciennes armoiries, à côté de la tour des Ferrante. C'était l'une des entrées de l'enceinte voulue par Cola di Monforte. Les six tours crénelées des armoiries de Campobasso rappellent justement ces portes ; les remparts furent démantelés après le séisme de 1805.",
-   "de": "Von der Burg abwärts erreichst du die Porta San Paolo, auch Porta di Rosa genannt: ein schlichter Bogen mit einem alten Wappen neben dem Turm der Ferrante. Sie war einer der Zugänge der Stadtmauer, die Cola di Monforte errichten ließ. Die sechs zinnenbewehrten Türme im Stadtwappen erinnern an genau diese Tore; die Mauern wurden nach dem Erdbeben von 1805 abgetragen."
+   "de": "Von der Burg abwärts erreichst du die Porta San Paolo, auch Porta di Rosa genannt: ein schlichter Bogen mit einem alten Wappen neben dem Turm der Ferrante. Sie war einer der Zugänge der Stadtmauer, die Cola di Monforte errichten ließ. Die sechs zinnenbewehrten Türme im Stadtwappen erinnern an genau diese Tore; die Mauern wurden nach dem Erdbeben von 1805 abgetragen.",
+   "ar": "بالنزول من القلعة تصل إلى بوابة سان باولو، وتُسمّى أيضًا «بورتا دي روزا»: قوس بسيط عليه شعار قديم، بجوار برج آل فيرّانتي. كانت أحد مداخل السور الذي أمر ببنائه كولا دي مونفورتي. والأبراج الستة ذات الشرفات في شعار كامبوباسو تذكّر ببوابات المدينة نفسها؛ وقد أُزيلت الأسوار بعد زلزال 1805."
   },
   "caption": {
    "it": "Resti delle mura medievali vicino a Porta San Paolo",
    "en": "Remains of the medieval walls near Porta San Paolo",
    "es": "Restos de la muralla medieval cerca de Porta San Paolo",
    "fr": "Vestiges des remparts médiévaux près de la Porta San Paolo",
-   "de": "Reste der mittelalterlichen Mauer nahe der Porta San Paolo"
+   "de": "Reste der mittelalterlichen Mauer nahe der Porta San Paolo",
+   "ar": "بقايا أسوار العصور الوسطى قرب بوابة سان باولو"
   },
   "address": "Viale del Castello",
   "facts": {
@@ -910,6 +1033,11 @@
     "Tor des 15. Jahrhunderts in der Mauer von Cola di Monforte",
     "Rundbogen, etwa 6 Meter hoch und 3 breit",
     "Über dem Bogen steht ein Wohnhaus: Die Mauern gingen in den Häusern auf"
+   ],
+   "ar": [
+    "بوابة من القرن الخامس عشر في سور كولا دي مونفورتي",
+    "قوس نصف دائري بارتفاع نحو 6 أمتار وعرض 3 أمتار",
+    "فوق القوس بيت: فقد اندمجت الأسوار في المساكن"
    ]
   },
   "tip": {
@@ -917,7 +1045,8 @@
    "en": "Look for the coat of arms carved on the face of the arch.",
    "es": "Busca el escudo esculpido en la cara del arco.",
    "fr": "Cherchez les armoiries sculptées sur la face de l'arc.",
-   "de": "Such das in die Stirnseite des Bogens gemeißelte Wappen."
+   "de": "Such das in die Stirnseite des Bogens gemeißelte Wappen.",
+   "ar": "ابحث عن الشعار المنحوت على واجهة القوس."
   },
   "links": []
  },
@@ -931,28 +1060,32 @@
    "en": "Back to Piazza San Leonardo",
    "es": "Regreso a Piazza San Leonardo",
    "fr": "Retour à la Piazza San Leonardo",
-   "de": "Zurück zur Piazza San Leonardo"
+   "de": "Zurück zur Piazza San Leonardo",
+   "ar": "العودة إلى ساحة سان ليوناردو (Piazza San Leonardo)"
   },
   "short": {
    "it": "Fine del tour nel cuore del borgo.",
    "en": "End of the tour in the heart of the old town.",
    "es": "Fin del recorrido en el corazón del burgo.",
    "fr": "Fin de la visite au cœur du bourg.",
-   "de": "Ende der Tour im Herzen der Altstadt."
+   "de": "Ende der Tour im Herzen der Altstadt.",
+   "ar": "نهاية الجولة في قلب البلدة القديمة."
   },
   "text": {
    "it": "Si torna nel punto più vivo del borgo medievale: dopo il 1456 la piazzetta di San Leonardo divenne il centro della vita cittadina. Da qui in pochi minuti si scende al centro murattiano. Se sei a Campobasso nella domenica del Corpus Domini (tra fine maggio e giugno), non perdere i «Misteri»: macchine del Settecento ideate da Paolo Saverio Di Zinno, su cui bambini e adulti sembrano volare per le strade.",
    "en": "You are back in the liveliest spot of the medieval town: after 1456 the little square of San Leonardo became the heart of city life. From here it is a few minutes' walk down to the 'Murattian' centre. If you are in Campobasso on Corpus Domini Sunday (late May or June), don't miss the 'Misteri': 18th-century structures designed by Paolo Saverio Di Zinno, on which children and adults seem to fly through the streets.",
    "es": "Vuelves al punto más animado del burgo medieval: tras 1456 la placita de San Leonardo se convirtió en el centro de la vida de la ciudad. Desde aquí se baja en pocos minutos al centro «murattiano». Si estás en Campobasso el domingo del Corpus Domini (entre finales de mayo y junio), no te pierdas los «Misteri»: estructuras del siglo XVIII ideadas por Paolo Saverio Di Zinno, sobre las que niños y adultos parecen volar por las calles.",
    "fr": "Vous voici de retour au cœur le plus animé du bourg médiéval : après 1456, la placette de San Leonardo devint le centre de la vie urbaine. D'ici, quelques minutes suffisent pour redescendre au centre « murattien ». Si vous êtes à Campobasso le dimanche de la Fête-Dieu (fin mai ou juin), ne manquez pas les « Misteri » : des structures du XVIIIe siècle conçues par Paolo Saverio Di Zinno, sur lesquelles enfants et adultes semblent voler dans les rues.",
-   "de": "Du bist zurück am lebendigsten Ort der mittelalterlichen Stadt: Nach 1456 wurde der kleine Platz von San Leonardo zum Zentrum des städtischen Lebens. Von hier sind es nur wenige Minuten hinunter ins „murattianische“ Zentrum. Bist du am Fronleichnamssonntag (Ende Mai oder Juni) in Campobasso, verpasse nicht die „Misteri“: Gerüste aus dem 18. Jahrhundert von Paolo Saverio Di Zinno, auf denen Kinder und Erwachsene durch die Straßen zu schweben scheinen."
+   "de": "Du bist zurück am lebendigsten Ort der mittelalterlichen Stadt: Nach 1456 wurde der kleine Platz von San Leonardo zum Zentrum des städtischen Lebens. Von hier sind es nur wenige Minuten hinunter ins „murattianische“ Zentrum. Bist du am Fronleichnamssonntag (Ende Mai oder Juni) in Campobasso, verpasse nicht die „Misteri“: Gerüste aus dem 18. Jahrhundert von Paolo Saverio Di Zinno, auf denen Kinder und Erwachsene durch die Straßen zu schweben scheinen.",
+   "ar": "نعود إلى أكثر أماكن البلدة القديمة حيوية: فبعد عام 1456 أصبحت ساحة سان ليوناردو الصغيرة مركز حياة المدينة. من هنا تنزل في دقائق إلى المركز «المورّاتي». وإن كنت في كامبوباسو يوم أحد عيد الجسد (بين أواخر مايو ويونيو) فلا تفوّت «الميستيري»: هياكل من القرن الثامن عشر ابتكرها باولو سافيريو دي تسينّو، يبدو الأطفال والكبار فوقها كأنهم يطيرون في الشوارع."
   },
   "caption": {
    "it": "La chiesa e la piazzetta di San Leonardo",
    "en": "San Leonardo church and its little square",
    "es": "La iglesia y la placita de San Leonardo",
    "fr": "L'église et la placette de San Leonardo",
-   "de": "Die Kirche und der kleine Platz von San Leonardo"
+   "de": "Die Kirche und der kleine Platz von San Leonardo",
+   "ar": "كنيسة سان ليوناردو وساحتها الصغيرة"
   },
   "address": "Largo San Leonardo",
   "facts": {
@@ -980,6 +1113,11 @@
     "Nach 1456 das Zentrum des städtischen Lebens",
     "Gleich nebenan: der Palazzo Cannavina, 17.-18. Jahrhundert",
     "Die Misteri ziehen am Fronleichnamssonntag durch die Stadt"
+   ],
+   "ar": [
+    "بعد 1456 صارت مركز حياة المدينة",
+    "على بُعد خطوات: قصر كانّافينا، من القرنين السابع عشر والثامن عشر",
+    "«الميستيري» تجوب الشوارع يوم أحد عيد الجسد"
    ]
   },
   "tip": {
@@ -987,7 +1125,8 @@
    "en": "From here Via Cannavina leads down in a few minutes to Piazza Gabriele Pepe, where the tour began.",
    "es": "Desde aquí via Cannavina baja en pocos minutos a Piazza Gabriele Pepe, donde empezó el recorrido.",
    "fr": "D'ici, la via Cannavina redescend en quelques minutes à la Piazza Gabriele Pepe, où la visite a commencé.",
-   "de": "Von hier führt die Via Cannavina in wenigen Minuten hinunter zur Piazza Gabriele Pepe, wo die Tour begann."
+   "de": "Von hier führt die Via Cannavina in wenigen Minuten hinunter zur Piazza Gabriele Pepe, wo die Tour begann.",
+   "ar": "من هنا ينزل شارع كانّافينا في دقائق إلى ساحة غابرييلي بيبي، حيث بدأت الجولة."
   },
   "links": []
  }

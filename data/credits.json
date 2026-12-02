@@ -99,5 +99,13 @@
   "license_url": "",
   "source": "",
   "note": "supplied"
+ },
+ "fondaco": {
+  "file": "10 - Fondaco della Farina, Campobasso",
+  "author": "maxwolf00",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/31788338@N05/7617293800",
+  "note": "cropped"
  }
 }

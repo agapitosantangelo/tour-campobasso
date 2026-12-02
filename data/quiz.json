@@ -6,7 +6,8 @@
    "en": "The statue in the middle of Villetta Flora actually depicts…",
    "es": "La estatua del centro de Villetta Flora en realidad representa a…",
    "fr": "La statue au centre de la Villetta Flora représente en réalité…",
-   "de": "Wen stellt die Statue in der Mitte der Villetta Flora in Wirklichkeit dar?"
+   "de": "Wen stellt die Statue in der Mitte der Villetta Flora in Wirklichkeit dar?",
+   "ar": "تمثال وسط حديقة فيليتا فلورا يمثّل في الحقيقة…"
   },
   "options": [
    {
@@ -14,21 +15,24 @@
     "en": "Venus",
     "es": "Venus",
     "fr": "Vénus",
-    "de": "Venus"
+    "de": "Venus",
+    "ar": "فينوس"
    },
    {
     "it": "Flora",
     "en": "Flora",
     "es": "Flora",
     "fr": "Flore",
-    "de": "Flora"
+    "de": "Flora",
+    "ar": "فلورا"
    },
    {
     "it": "Minerva",
     "en": "Minerva",
     "es": "Minerva",
     "fr": "Minerve",
-    "de": "Minerva"
+    "de": "Minerva",
+    "ar": "مينيرفا"
    }
   ],
   "answer": 0
@@ -40,7 +44,8 @@
    "en": "The Cathedral was rebuilt after the earthquake of…",
    "es": "La Catedral fue reconstruida tras el terremoto de…",
    "fr": "La cathédrale fut reconstruite après le séisme de…",
-   "de": "Nach dem Erdbeben welchen Jahres wurde die Kathedrale neu gebaut?"
+   "de": "Nach dem Erdbeben welchen Jahres wurde die Kathedrale neu gebaut?",
+   "ar": "أُعيد بناء الكاتدرائية بعد زلزال عام…"
   },
   "options": [
    {
@@ -48,21 +53,24 @@
     "en": "1805",
     "es": "1805",
     "fr": "1805",
-    "de": "1805"
+    "de": "1805",
+    "ar": "1805"
    },
    {
     "it": "1456",
     "en": "1456",
     "es": "1456",
     "fr": "1456",
-    "de": "1456"
+    "de": "1456",
+    "ar": "1456"
    },
    {
     "it": "1915",
     "en": "1915",
     "es": "1915",
     "fr": "1915",
-    "de": "1915"
+    "de": "1915",
+    "ar": "1915"
    }
   ],
   "answer": 0
@@ -74,7 +82,8 @@
    "en": "Which opera opened the Teatro Savoia in 1926?",
    "es": "¿Con qué ópera se inauguró el Teatro Savoia en 1926?",
    "fr": "Avec quel opéra le Teatro Savoia fut-il inauguré en 1926 ?",
-   "de": "Mit welcher Oper wurde das Teatro Savoia 1926 eröffnet?"
+   "de": "Mit welcher Oper wurde das Teatro Savoia 1926 eröffnet?",
+   "ar": "بأي أوبرا افتُتح مسرح سافويا عام 1926؟"
   },
   "options": [
    {
@@ -82,21 +91,24 @@
     "en": "Tosca",
     "es": "Tosca",
     "fr": "Tosca",
-    "de": "Tosca"
+    "de": "Tosca",
+    "ar": "توسكا"
    },
    {
     "it": "Aida",
     "en": "Aida",
     "es": "Aida",
     "fr": "Aida",
-    "de": "Aida"
+    "de": "Aida",
+    "ar": "عايدة"
    },
    {
     "it": "La Traviata",
     "en": "La Traviata",
     "es": "La Traviata",
     "fr": "La Traviata",
-    "de": "La Traviata"
+    "de": "La Traviata",
+    "ar": "لا ترافياتا"
    }
   ],
   "answer": 0
@@ -108,7 +120,8 @@
    "en": "How long is the Mezza canna?",
    "es": "¿Cuánto mide la Mezza canna?",
    "fr": "Quelle est la longueur de la Mezza canna ?",
-   "de": "Wie lang ist die Mezza canna?"
+   "de": "Wie lang ist die Mezza canna?",
+   "ar": "كم يبلغ طول الميتزا كانّا؟"
   },
   "options": [
    {
@@ -116,21 +129,24 @@
     "en": "Five palms, about 132 cm",
     "es": "Cinco palmos, unos 132 cm",
     "fr": "Cinq palmes, environ 132 cm",
-    "de": "Fünf Palmi, etwa 132 cm"
+    "de": "Fünf Palmi, etwa 132 cm",
+    "ar": "خمسة أشبار، نحو 132 سم"
    },
    {
     "it": "Un metro esatto",
     "en": "Exactly one metre",
     "es": "Un metro exacto",
     "fr": "Un mètre exactement",
-    "de": "Genau einen Meter"
+    "de": "Genau einen Meter",
+    "ar": "متر واحد بالضبط"
    },
    {
     "it": "Due palmi, circa 50 cm",
     "en": "Two palms, about 50 cm",
     "es": "Dos palmos, unos 50 cm",
     "fr": "Deux palmes, environ 50 cm",
-    "de": "Zwei Palmi, etwa 50 cm"
+    "de": "Zwei Palmi, etwa 50 cm",
+    "ar": "شبران، نحو 50 سم"
    }
   ],
   "answer": 0
@@ -142,7 +158,8 @@
    "en": "What was weighed and taxed at the Fondaco?",
    "es": "¿Qué se pesaba y se gravaba en el Fondaco?",
    "fr": "Que pesait-on et taxait-on au Fondaco ?",
-   "de": "Was wurde im Fondaco gewogen und besteuert?"
+   "de": "Was wurde im Fondaco gewogen und besteuert?",
+   "ar": "ما الذي كان يُوزَن وتُفرض عليه الرسوم في الفونداكو؟"
   },
   "options": [
    {
@@ -150,21 +167,24 @@
     "en": "Flour and cereals",
     "es": "Harina y cereales",
     "fr": "La farine et les céréales",
-    "de": "Mehl und Getreide"
+    "de": "Mehl und Getreide",
+    "ar": "الدقيق والحبوب"
    },
    {
     "it": "Vino e olio",
     "en": "Wine and oil",
     "es": "Vino y aceite",
     "fr": "Le vin et l'huile",
-    "de": "Wein und Öl"
+    "de": "Wein und Öl",
+    "ar": "النبيذ والزيت"
    },
    {
     "it": "Lana e stoffe",
     "en": "Wool and cloth",
     "es": "Lana y telas",
     "fr": "La laine et les étoffes",
-    "de": "Wolle und Stoffe"
+    "de": "Wolle und Stoffe",
+    "ar": "الصوف والأقمشة"
    }
   ],
   "answer": 0
@@ -176,7 +196,8 @@
    "en": "What style is the portal of the church of San Leonardo?",
    "es": "¿De qué estilo es el portal de la iglesia de San Leonardo?",
    "fr": "De quel style est le portail de l'église San Leonardo ?",
-   "de": "In welchem Stil ist das Portal der Kirche San Leonardo gebaut?"
+   "de": "In welchem Stil ist das Portal der Kirche San Leonardo gebaut?",
+   "ar": "ما طراز بوابة كنيسة سان ليوناردو؟"
   },
   "options": [
    {
@@ -184,21 +205,24 @@
     "en": "Gothic",
     "es": "Gótico",
     "fr": "Gothique",
-    "de": "Gotisch"
+    "de": "Gotisch",
+    "ar": "قوطي"
    },
    {
     "it": "Barocco",
     "en": "Baroque",
     "es": "Barroco",
     "fr": "Baroque",
-    "de": "Barock"
+    "de": "Barock",
+    "ar": "باروكي"
    },
    {
     "it": "Neoclassico",
     "en": "Neoclassical",
     "es": "Neoclásico",
     "fr": "Néoclassique",
-    "de": "Klassizistisch"
+    "de": "Klassizistisch",
+    "ar": "نيوكلاسيكي"
    }
   ],
   "answer": 0
@@ -210,7 +234,8 @@
    "en": "Which animal is on the Mazzarotta coat of arms, on the façade of the Samnite Museum?",
    "es": "¿Qué animal aparece en el escudo de los Mazzarotta, en la fachada del Museo Samnita?",
    "fr": "Quel animal figure sur les armoiries des Mazzarotta, sur la façade du Musée samnite ?",
-   "de": "Welches Tier zeigt das Wappen der Mazzarotta an der Fassade des Samnitischen Museums?"
+   "de": "Welches Tier zeigt das Wappen der Mazzarotta an der Fassade des Samnitischen Museums?",
+   "ar": "أي حيوان يظهر في شعار آل ماتساروتا على واجهة المتحف السامني؟"
   },
   "options": [
    {
@@ -218,21 +243,24 @@
     "en": "A dolphin",
     "es": "Un delfín",
     "fr": "Un dauphin",
-    "de": "Einen Delfin"
+    "de": "Einen Delfin",
+    "ar": "دلفين"
    },
    {
     "it": "Un leone",
     "en": "A lion",
     "es": "Un león",
     "fr": "Un lion",
-    "de": "Einen Löwen"
+    "de": "Einen Löwen",
+    "ar": "أسد"
    },
    {
     "it": "Un'aquila",
     "en": "An eagle",
     "es": "Un águila",
     "fr": "Un aigle",
-    "de": "Einen Adler"
+    "de": "Einen Adler",
+    "ar": "نسر"
    }
   ],
   "answer": 0
@@ -244,7 +272,8 @@
    "en": "What does the Palazzo Pistilli museum mainly display?",
    "es": "¿Qué expone sobre todo el museo del Palazzo Pistilli?",
    "fr": "Qu'expose surtout le musée du Palazzo Pistilli ?",
-   "de": "Was zeigt das Museum im Palazzo Pistilli vor allem?"
+   "de": "Was zeigt das Museum im Palazzo Pistilli vor allem?",
+   "ar": "ماذا يعرض متحف قصر بيستيلّي في المقام الأول؟"
   },
   "options": [
    {
@@ -252,21 +281,24 @@
     "en": "Paintings",
     "es": "Pinturas",
     "fr": "Des peintures",
-    "de": "Gemälde"
+    "de": "Gemälde",
+    "ar": "لوحات"
    },
    {
     "it": "Armi dei Sanniti",
     "en": "Samnite weapons",
     "es": "Armas samnitas",
     "fr": "Des armes samnites",
-    "de": "Samnitische Waffen"
+    "de": "Samnitische Waffen",
+    "ar": "أسلحة السامنيين"
    },
    {
     "it": "Strumenti musicali",
     "en": "Musical instruments",
     "es": "Instrumentos musicales",
     "fr": "Des instruments de musique",
-    "de": "Musikinstrumente"
+    "de": "Musikinstrumente",
+    "ar": "آلات موسيقية"
    }
   ],
   "answer": 0
@@ -278,7 +310,8 @@
    "en": "What is carved in the lunette above the portal of San Bartolomeo?",
    "es": "¿Qué hay esculpido en el tímpano sobre el portal de San Bartolomeo?",
    "fr": "Que voit-on sculpté dans le tympan au-dessus du portail de San Bartolomeo ?",
-   "de": "Was ist in der Lünette über dem Portal von San Bartolomeo dargestellt?"
+   "de": "Was ist in der Lünette über dem Portal von San Bartolomeo dargestellt?",
+   "ar": "ما المنحوت في القوس المزخرف فوق بوابة سان بارتولوميو؟"
   },
   "options": [
    {
@@ -286,21 +319,24 @@
     "en": "Christ giving a blessing and the symbols of the Evangelists",
     "es": "Cristo bendiciendo y los símbolos de los evangelistas",
     "fr": "Le Christ bénissant et les symboles des évangélistes",
-    "de": "Der segnende Christus und die Symbole der Evangelisten"
+    "de": "Der segnende Christus und die Symbole der Evangelisten",
+    "ar": "المسيح مبارِكًا ورموز الإنجيليين"
    },
    {
     "it": "San Giorgio che uccide il drago",
     "en": "Saint George slaying the dragon",
     "es": "San Jorge matando al dragón",
     "fr": "Saint Georges terrassant le dragon",
-    "de": "Der heilige Georg, der den Drachen tötet"
+    "de": "Der heilige Georg, der den Drachen tötet",
+    "ar": "القديس جرجس يقتل التنين"
    },
    {
     "it": "Le sei torri della città",
     "en": "The six towers of the town",
     "es": "Las seis torres de la ciudad",
     "fr": "Les six tours de la ville",
-    "de": "Die sechs Türme der Stadt"
+    "de": "Die sechs Türme der Stadt",
+    "ar": "أبراج المدينة الستة"
    }
   ],
   "answer": 0
@@ -312,7 +348,8 @@
    "en": "According to legend, who was locked in Torre Terzano?",
    "es": "Según la leyenda, ¿quién fue encerrada en la Torre Terzano?",
    "fr": "Selon la légende, qui fut enfermée dans la Torre Terzano ?",
-   "de": "Wer wurde der Legende nach in der Torre Terzano eingesperrt?"
+   "de": "Wer wurde der Legende nach in der Torre Terzano eingesperrt?",
+   "ar": "بحسب الأسطورة، من التي حُبست في برج تيرتسانو؟"
   },
   "options": [
    {
@@ -320,21 +357,24 @@
     "en": "Delicata Civerra",
     "es": "Delicata Civerra",
     "fr": "Delicata Civerra",
-    "de": "Delicata Civerra"
+    "de": "Delicata Civerra",
+    "ar": "ديليكاتا تشيفيرّا"
    },
    {
     "it": "Fonzo Mastrangelo",
     "en": "Fonzo Mastrangelo",
     "es": "Fonzo Mastrangelo",
     "fr": "Fonzo Mastrangelo",
-    "de": "Fonzo Mastrangelo"
+    "de": "Fonzo Mastrangelo",
+    "ar": "فونتسو ماسترانجيلو"
    },
    {
     "it": "Cola di Monforte",
     "en": "Cola di Monforte",
     "es": "Cola di Monforte",
     "fr": "Cola di Monforte",
-    "de": "Cola di Monforte"
+    "de": "Cola di Monforte",
+    "ar": "كولا دي مونفورتي"
    }
   ],
   "answer": 0
@@ -346,7 +386,8 @@
    "en": "The church of San Giorgio is considered…",
    "es": "La iglesia de San Giorgio se considera…",
    "fr": "L'église San Giorgio est considérée comme…",
-   "de": "Die Kirche San Giorgio gilt als…"
+   "de": "Die Kirche San Giorgio gilt als…",
+   "ar": "تُعدّ كنيسة سان جورجو…"
   },
   "options": [
    {
@@ -354,21 +395,24 @@
     "en": "the oldest in Campobasso",
     "es": "la más antigua de Campobasso",
     "fr": "la plus ancienne de Campobasso",
-    "de": "die älteste in Campobasso"
+    "de": "die älteste in Campobasso",
+    "ar": "الأقدم في كامبوباسو"
    },
    {
     "it": "la più grande del Molise",
     "en": "the largest in Molise",
     "es": "la más grande de Molise",
     "fr": "la plus grande du Molise",
-    "de": "die größte im Molise"
+    "de": "die größte im Molise",
+    "ar": "الأكبر في موليزي"
    },
    {
     "it": "la cattedrale della città",
     "en": "the town's cathedral",
     "es": "la catedral de la ciudad",
     "fr": "la cathédrale de la ville",
-    "de": "die Kathedrale der Stadt"
+    "de": "die Kathedrale der Stadt",
+    "ar": "كاتدرائية المدينة"
    }
   ],
   "answer": 0
@@ -380,7 +424,8 @@
    "en": "Who rebuilt the castle after the 1456 earthquake?",
    "es": "¿Quién reconstruyó el castillo tras el terremoto de 1456?",
    "fr": "Qui reconstruisit le château après le séisme de 1456 ?",
-   "de": "Wer baute die Burg nach dem Erdbeben von 1456 wieder auf?"
+   "de": "Wer baute die Burg nach dem Erdbeben von 1456 wieder auf?",
+   "ar": "من أعاد بناء القلعة بعد زلزال 1456؟"
   },
   "options": [
    {
@@ -388,21 +433,24 @@
     "en": "Cola di Monforte",
     "es": "Cola di Monforte",
     "fr": "Cola di Monforte",
-    "de": "Cola di Monforte"
+    "de": "Cola di Monforte",
+    "ar": "كولا دي مونفورتي"
    },
    {
     "it": "Ferdinando II di Borbone",
     "en": "Ferdinand II of Bourbon",
     "es": "Fernando II de Borbón",
     "fr": "Ferdinand II de Bourbon",
-    "de": "Ferdinand II. von Bourbon"
+    "de": "Ferdinand II. von Bourbon",
+    "ar": "فرديناند الثاني من آل بوربون"
    },
    {
     "it": "Andrea de Capoa",
     "en": "Andrea de Capoa",
     "es": "Andrea de Capoa",
     "fr": "Andrea de Capoa",
-    "de": "Andrea de Capoa"
+    "de": "Andrea de Capoa",
+    "ar": "أندريا دي كابوا"
    }
   ],
   "answer": 0
@@ -414,7 +462,8 @@
    "en": "How many towers are on Campobasso's coat of arms, recalling the town gates?",
    "es": "¿Cuántas torres hay en el escudo de Campobasso, en recuerdo de las puertas de la ciudad?",
    "fr": "Combien de tours figurent sur les armoiries de Campobasso, en souvenir des portes de la ville ?",
-   "de": "Wie viele Türme zeigt das Wappen von Campobasso zur Erinnerung an die Stadttore?"
+   "de": "Wie viele Türme zeigt das Wappen von Campobasso zur Erinnerung an die Stadttore?",
+   "ar": "كم برجًا في شعار كامبوباسو، تذكيرًا ببوابات المدينة؟"
   },
   "options": [
    {
@@ -422,21 +471,24 @@
     "en": "Six",
     "es": "Seis",
     "fr": "Six",
-    "de": "Sechs"
+    "de": "Sechs",
+    "ar": "ستة"
    },
    {
     "it": "Quattro",
     "en": "Four",
     "es": "Cuatro",
     "fr": "Quatre",
-    "de": "Vier"
+    "de": "Vier",
+    "ar": "أربعة"
    },
    {
     "it": "Dieci",
     "en": "Ten",
     "es": "Diez",
     "fr": "Dix",
-    "de": "Zehn"
+    "de": "Zehn",
+    "ar": "عشرة"
    }
   ],
   "answer": 0
@@ -448,7 +500,8 @@
    "en": "On which day do the Misteri parade?",
    "es": "¿Qué día desfilan los Misteri?",
    "fr": "Quel jour les Misteri défilent-ils ?",
-   "de": "An welchem Tag ziehen die Misteri durch die Stadt?"
+   "de": "An welchem Tag ziehen die Misteri durch die Stadt?",
+   "ar": "في أي يوم تجوب «الميستيري» الشوارع؟"
   },
   "options": [
    {
@@ -456,21 +509,24 @@
     "en": "Corpus Domini Sunday",
     "es": "El domingo del Corpus Domini",
     "fr": "Le dimanche de la Fête-Dieu",
-    "de": "Am Fronleichnamssonntag"
+    "de": "Am Fronleichnamssonntag",
+    "ar": "يوم أحد عيد الجسد"
    },
    {
     "it": "Il giorno di Natale",
     "en": "Christmas Day",
     "es": "El día de Navidad",
     "fr": "Le jour de Noël",
-    "de": "Am Weihnachtstag"
+    "de": "Am Weihnachtstag",
+    "ar": "يوم عيد الميلاد"
    },
    {
     "it": "Il lunedì di Pasqua",
     "en": "Easter Monday",
     "es": "El lunes de Pascua",
     "fr": "Le lundi de Pâques",
-    "de": "Am Ostermontag"
+    "de": "Am Ostermontag",
+    "ar": "يوم اثنين الفصح"
    }
   ],
   "answer": 0

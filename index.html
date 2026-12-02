@@ -81,6 +81,15 @@ header h1 small{font-weight:400;color:var(--ink-mute);font-size:.9rem;margin-lef
 .btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
 .btn:disabled{opacity:.4;cursor:default}
 .nav{display:flex;justify-content:space-between;gap:.5rem;margin-top:.6rem}
+/* address, key facts, what to look for, links */
+.addr{font-family:var(--sans);font-size:.78rem;color:var(--ink-mute);margin:-.2rem 0 .5rem}
+.addr::before{content:"";display:inline-block;width:.5em;height:.5em;border-radius:50%;background:var(--accent-h);margin-right:.45em;vertical-align:.08em}
+h3.sub{font-family:var(--sans);font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-mute);margin:.9rem 0 .3rem;font-weight:600}
+.factlist{margin:0 0 .6rem;padding-left:1.1rem}
+.factlist li{font-family:var(--sans);font-size:.84rem;color:var(--ink-soft);margin:.2rem 0;line-height:1.4}
+.tipbox{font-family:var(--sans);font-size:.84rem;line-height:1.45;color:var(--ink-soft);background:var(--bg);border-left:3px solid var(--accent-h);padding:.5rem .7rem;margin:.6rem 0}
+.tipbox b{color:var(--accent-h);margin-right:.25rem}
+.more{font-family:var(--sans);font-size:.76rem;color:var(--ink-mute);margin:.6rem 0 .2rem;line-height:1.5}
 /* guided tour */
 .guide{display:flex;gap:14px;align-items:center}
 .compass{flex:none;width:104px;height:104px;border-radius:50%;border:2px solid var(--accent);background:var(--bg);display:flex;align-items:center;justify-content:center;position:relative}
@@ -146,9 +155,9 @@ const LANG_NAMES = {it:"Italiano",en:"English",es:"Español",fr:"Français",de:"
 const UI = {
  it:{title:"Campobasso a piedi",sub:"Tour del centro storico",intro:"Inizio",
   lede:"Un giro di 14 tappe dalla città ottocentesca al Castello Monforte e ritorno. Premi «Inizia il tour»: una freccia ti guida da una tappa all'altra. Quando arrivi confermi, e si apre la scheda del luogo.",
-  startTour:"Inizia il tour",browse:"Sfoglia le tappe",guideChip:"Bussola",headTo:"Vai verso la tappa {n}",remain:"{d} · circa {m} min",imHere:"Ci sono ✓",manual:"Conferma a mano",exitGuide:"Esci dal tour",nextGo:"Prossima tappa →",thenNext:"Poi: {name}",tourDone:"Hai completato il tour. Complimenti!",nearToast:"Ci sei quasi: conferma quando arrivi",hereNow:"Ci sei",compassOn:"Bussola attiva: tieni il telefono piatto davanti a te.",compassGps:"Direzione stimata dal tuo movimento: cammina qualche passo.",compassOff:"Bussola non disponibile: la freccia è orientata come la mappa, con il nord in alto.",guideNoGps:"Senza posizione la freccia non funziona: segui la linea rossa e conferma a mano.",waitFix:"Cerco la tua posizione…",
+  startTour:"Inizia il tour",browse:"Sfoglia le tappe",guideChip:"Bussola",headTo:"Vai verso la tappa {n}",remain:"{d} · circa {m} min",imHere:"Ci sono ✓",manual:"Conferma a mano",exitGuide:"Esci dal tour",nextGo:"Prossima tappa →",thenNext:"Poi: {name}",tourDone:"Hai completato il tour. Complimenti!",nearToast:"Ci sei quasi: conferma quando arrivi",hereNow:"Ci sei",factsT:"In breve",tipT:"Da notare",moreT:"Per saperne di più",cropped:"ritaglio",compassOn:"Bussola attiva: tieni il telefono piatto davanti a te.",compassGps:"Direzione stimata dal tuo movimento: cammina qualche passo.",compassOff:"Bussola non disponibile: la freccia è orientata come la mappa, con il nord in alto.",guideNoGps:"Senza posizione la freccia non funziona: segui la linea rossa e conferma a mano.",waitFix:"Cerco la tua posizione…",
   
-  facts:["14 tappe","1,8 km","circa 2 ore con le soste","salite e scalinate"],
+  facts:["14 tappe","1,7 km","circa 2 ore con le soste","salite e scalinate"],
   gps:"La mia posizione",gpsOn:"Posizione attiva",gpsWait:"Cerco il GPS…",
   gpsDenied:"Permesso di posizione negato. Consentilo nelle impostazioni del browser per questo sito e riprova.",
   gpsUnavail:"Posizione non disponibile. Prova all'aperto e controlla che la localizzazione sia attiva.",
@@ -157,15 +166,15 @@ const UI = {
   follow:"Seguimi",stopOf:"Tappa {n} di {t}",away:"a {d} da te",arrived:"Sei arrivato: {name}",
   prev:"← Indietro",next:"Avanti →",end:"Fine del tour",poster:"Locandina (PDF)",info:"Info e crediti",
   privacy:"La posizione resta sul tuo telefono: non viene salvata né inviata. Si aggiorna solo con la pagina aperta; lo schermo resta acceso finché la posizione è attiva.",
-  aboutT:"Il tour",about:"Testi scritti per questo tour a partire da Wikipedia e dal Catalogo generale dei beni culturali. Segnalazioni e correzioni sono benvenute.",
+  aboutT:"Il tour",about:"Testi scritti per questo tour a partire da Wikipedia, dal Catalogo generale dei beni culturali e dalle fonti indicate nelle schede. Segnalazioni e correzioni sono benvenute.",
   photosT:"Foto",photosNo:"Le tappe senza foto mostrano un riquadro con il numero.",mapT:"Mappa e percorso",
   mapText:"Dati © contributori OpenStreetMap · stile OpenFreeMap · percorso pedonale calcolato con OSRM.",
   byT:"Progetto",reset:"Azzera tappe visitate",close:"Chiudi",resetDone:"Tappe visitate azzerate",visited:"visitata",noPhoto:"foto in arrivo"},
  en:{title:"Campobasso on foot",sub:"Old town walking tour",intro:"Start",
   lede:"A 14-stop walk from the 19th-century town up to Monforte Castle and back. Tap 'Start the tour': an arrow guides you from one stop to the next. When you arrive you confirm, and the card for that place opens.",
-  startTour:"Start the tour",browse:"Browse the stops",guideChip:"Compass",headTo:"Head to stop {n}",remain:"{d} · about {m} min",imHere:"I'm here ✓",manual:"Confirm manually",exitGuide:"Exit the tour",nextGo:"Next stop →",thenNext:"Next: {name}",tourDone:"You have completed the tour. Well done!",nearToast:"Almost there: confirm when you arrive",hereNow:"You are here",compassOn:"Compass on: hold your phone flat in front of you.",compassGps:"Direction estimated from your movement: walk a few steps.",compassOff:"Compass not available: the arrow is oriented like the map, north up.",guideNoGps:"Without your location the arrow cannot work: follow the red line and confirm manually.",waitFix:"Looking for your location…",
+  startTour:"Start the tour",browse:"Browse the stops",guideChip:"Compass",headTo:"Head to stop {n}",remain:"{d} · about {m} min",imHere:"I'm here ✓",manual:"Confirm manually",exitGuide:"Exit the tour",nextGo:"Next stop →",thenNext:"Next: {name}",tourDone:"You have completed the tour. Well done!",nearToast:"Almost there: confirm when you arrive",hereNow:"You are here",factsT:"Key facts",tipT:"Look for",moreT:"Learn more",cropped:"cropped",compassOn:"Compass on: hold your phone flat in front of you.",compassGps:"Direction estimated from your movement: walk a few steps.",compassOff:"Compass not available: the arrow is oriented like the map, north up.",guideNoGps:"Without your location the arrow cannot work: follow the red line and confirm manually.",waitFix:"Looking for your location…",
   
-  facts:["14 stops","1.8 km","about 2 hours with visits","slopes and stairs"],
+  facts:["14 stops","1.7 km","about 2 hours with visits","slopes and stairs"],
   gps:"Show my location",gpsOn:"Location on",gpsWait:"Looking for GPS…",
   gpsDenied:"Location permission denied. Allow it for this site in your browser settings and try again.",
   gpsUnavail:"Location unavailable. Try outdoors and check that location services are on.",
@@ -174,15 +183,15 @@ const UI = {
   follow:"Follow me",stopOf:"Stop {n} of {t}",away:"{d} from you",arrived:"You have arrived: {name}",
   prev:"← Back",next:"Next →",end:"End of the tour",poster:"Poster (PDF)",info:"Info & credits",
   privacy:"Your location stays on your phone: it is neither stored nor sent. It only updates while the page is open; the screen stays on while location is active.",
-  aboutT:"The tour",about:"Texts written for this tour based on Wikipedia and the Italian General Catalogue of Cultural Heritage. Corrections are welcome.",
+  aboutT:"The tour",about:"Texts written for this tour based on Wikipedia, the Italian General Catalogue of Cultural Heritage and the sources linked in each card. Corrections are welcome.",
   photosT:"Photos",photosNo:"Stops without a photo show a numbered box.",mapT:"Map and route",
   mapText:"Data © OpenStreetMap contributors · OpenFreeMap style · walking route computed with OSRM.",
   byT:"Project",reset:"Reset visited stops",close:"Close",resetDone:"Visited stops reset",visited:"visited",noPhoto:"photo coming soon"},
  es:{title:"Campobasso a pie",sub:"Ruta por el casco antiguo",intro:"Inicio",
   lede:"Un paseo de 14 paradas desde la ciudad del siglo XIX hasta el Castillo Monforte y vuelta. Pulsa «Empezar la ruta»: una flecha te guía de una parada a la siguiente. Al llegar confirmas y se abre la ficha del lugar.",
-  startTour:"Empezar la ruta",browse:"Ver las paradas",guideChip:"Brújula",headTo:"Ve hacia la parada {n}",remain:"{d} · unos {m} min",imHere:"Ya estoy ✓",manual:"Confirmar a mano",exitGuide:"Salir de la ruta",nextGo:"Siguiente parada →",thenNext:"Después: {name}",tourDone:"Has completado la ruta. ¡Enhorabuena!",nearToast:"Ya casi estás: confirma al llegar",hereNow:"Ya estás aquí",compassOn:"Brújula activa: mantén el teléfono plano delante de ti.",compassGps:"Dirección estimada por tu movimiento: camina unos pasos.",compassOff:"Brújula no disponible: la flecha está orientada como el mapa, con el norte arriba.",guideNoGps:"Sin ubicación la flecha no funciona: sigue la línea roja y confirma a mano.",waitFix:"Buscando tu ubicación…",
+  startTour:"Empezar la ruta",browse:"Ver las paradas",guideChip:"Brújula",headTo:"Ve hacia la parada {n}",remain:"{d} · unos {m} min",imHere:"Ya estoy ✓",manual:"Confirmar a mano",exitGuide:"Salir de la ruta",nextGo:"Siguiente parada →",thenNext:"Después: {name}",tourDone:"Has completado la ruta. ¡Enhorabuena!",nearToast:"Ya casi estás: confirma al llegar",hereNow:"Ya estás aquí",factsT:"En breve",tipT:"Fíjate",moreT:"Más información",cropped:"recorte",compassOn:"Brújula activa: mantén el teléfono plano delante de ti.",compassGps:"Dirección estimada por tu movimiento: camina unos pasos.",compassOff:"Brújula no disponible: la flecha está orientada como el mapa, con el norte arriba.",guideNoGps:"Sin ubicación la flecha no funciona: sigue la línea roja y confirma a mano.",waitFix:"Buscando tu ubicación…",
   
-  facts:["14 paradas","1,8 km","unas 2 horas con visitas","cuestas y escaleras"],
+  facts:["14 paradas","1,7 km","unas 2 horas con visitas","cuestas y escaleras"],
   gps:"Mi ubicación",gpsOn:"Ubicación activa",gpsWait:"Buscando GPS…",
   gpsDenied:"Permiso de ubicación denegado. Permítelo para este sitio en los ajustes del navegador y vuelve a intentarlo.",
   gpsUnavail:"Ubicación no disponible. Prueba al aire libre y comprueba que la localización esté activada.",
@@ -191,15 +200,15 @@ const UI = {
   follow:"Seguirme",stopOf:"Parada {n} de {t}",away:"a {d} de ti",arrived:"Has llegado: {name}",
   prev:"← Atrás",next:"Siguiente →",end:"Fin del recorrido",poster:"Cartel (PDF)",info:"Info y créditos",
   privacy:"Tu ubicación se queda en tu teléfono: no se guarda ni se envía. Solo se actualiza con la página abierta; la pantalla sigue encendida mientras la ubicación está activa.",
-  aboutT:"El recorrido",about:"Textos escritos para esta ruta a partir de Wikipedia y del Catálogo general del patrimonio cultural italiano. Se agradecen las correcciones.",
+  aboutT:"El recorrido",about:"Textos escritos para esta ruta a partir de Wikipedia, del Catálogo general del patrimonio cultural italiano y de las fuentes enlazadas en cada ficha. Se agradecen las correcciones.",
   photosT:"Fotos",photosNo:"Las paradas sin foto muestran un recuadro con el número.",mapT:"Mapa y ruta",
   mapText:"Datos © colaboradores de OpenStreetMap · estilo OpenFreeMap · ruta a pie calculada con OSRM.",
   byT:"Proyecto",reset:"Borrar paradas visitadas",close:"Cerrar",resetDone:"Paradas visitadas borradas",visited:"visitada",noPhoto:"foto próximamente"},
  fr:{title:"Campobasso à pied",sub:"Visite de la vieille ville",intro:"Début",
   lede:"Une balade en 14 étapes, de la ville du XIXe siècle jusqu'au château Monforte et retour. Touchez « Commencer la visite » : une flèche vous guide d'une étape à l'autre. À l'arrivée, vous confirmez et la fiche du lieu s'ouvre.",
-  startTour:"Commencer la visite",browse:"Parcourir les étapes",guideChip:"Boussole",headTo:"Direction l'étape {n}",remain:"{d} · environ {m} min",imHere:"J'y suis ✓",manual:"Confirmer à la main",exitGuide:"Quitter la visite",nextGo:"Étape suivante →",thenNext:"Ensuite : {name}",tourDone:"Vous avez terminé la visite. Bravo !",nearToast:"Vous y êtes presque : confirmez à l'arrivée",hereNow:"Vous y êtes",compassOn:"Boussole active : tenez le téléphone à plat devant vous.",compassGps:"Direction estimée d'après votre déplacement : faites quelques pas.",compassOff:"Boussole indisponible : la flèche est orientée comme la carte, nord en haut.",guideNoGps:"Sans position, la flèche ne fonctionne pas : suivez la ligne rouge et confirmez à la main.",waitFix:"Recherche de votre position…",
+  startTour:"Commencer la visite",browse:"Parcourir les étapes",guideChip:"Boussole",headTo:"Direction l'étape {n}",remain:"{d} · environ {m} min",imHere:"J'y suis ✓",manual:"Confirmer à la main",exitGuide:"Quitter la visite",nextGo:"Étape suivante →",thenNext:"Ensuite : {name}",tourDone:"Vous avez terminé la visite. Bravo !",nearToast:"Vous y êtes presque : confirmez à l'arrivée",hereNow:"Vous y êtes",factsT:"En bref",tipT:"À remarquer",moreT:"En savoir plus",cropped:"recadrée",compassOn:"Boussole active : tenez le téléphone à plat devant vous.",compassGps:"Direction estimée d'après votre déplacement : faites quelques pas.",compassOff:"Boussole indisponible : la flèche est orientée comme la carte, nord en haut.",guideNoGps:"Sans position, la flèche ne fonctionne pas : suivez la ligne rouge et confirmez à la main.",waitFix:"Recherche de votre position…",
   
-  facts:["14 étapes","1,8 km","environ 2 heures avec les visites","montées et escaliers"],
+  facts:["14 étapes","1,7 km","environ 2 heures avec les visites","montées et escaliers"],
   gps:"Ma position",gpsOn:"Position active",gpsWait:"Recherche du GPS…",
   gpsDenied:"Autorisation de localisation refusée. Autorisez-la pour ce site dans les réglages du navigateur et réessayez.",
   gpsUnavail:"Position indisponible. Essayez en plein air et vérifiez que la localisation est activée.",
@@ -208,15 +217,15 @@ const UI = {
   follow:"Me suivre",stopOf:"Étape {n} sur {t}",away:"à {d} de vous",arrived:"Vous êtes arrivé : {name}",
   prev:"← Retour",next:"Suivant →",end:"Fin de la visite",poster:"Affiche (PDF)",info:"Infos et crédits",
   privacy:"Votre position reste sur votre téléphone : elle n'est ni enregistrée ni envoyée. Elle ne se met à jour que page ouverte ; l'écran reste allumé tant que la position est active.",
-  aboutT:"La visite",about:"Textes rédigés pour cette visite à partir de Wikipédia et du Catalogue général du patrimoine culturel italien. Les corrections sont les bienvenues.",
+  aboutT:"La visite",about:"Textes rédigés pour cette visite à partir de Wikipédia, du Catalogue général du patrimoine culturel italien et des sources indiquées dans chaque fiche. Les corrections sont les bienvenues.",
   photosT:"Photos",photosNo:"Les étapes sans photo affichent un cadre numéroté.",mapT:"Carte et parcours",
   mapText:"Données © contributeurs OpenStreetMap · style OpenFreeMap · itinéraire piéton calculé avec OSRM.",
   byT:"Projet",reset:"Effacer les étapes visitées",close:"Fermer",resetDone:"Étapes visitées effacées",visited:"visitée",noPhoto:"photo à venir"},
  de:{title:"Campobasso zu Fuß",sub:"Rundgang durch die Altstadt",intro:"Start",
   lede:"Ein Rundgang mit 14 Stationen von der Stadt des 19. Jahrhunderts hinauf zur Burg Monforte und zurück. Tippe auf „Tour starten“: Ein Pfeil führt dich von Station zu Station. Bei der Ankunft bestätigst du, und die Karte zum Ort öffnet sich.",
-  startTour:"Tour starten",browse:"Stationen ansehen",guideChip:"Kompass",headTo:"Auf zu Station {n}",remain:"{d} · etwa {m} Min.",imHere:"Ich bin da ✓",manual:"Von Hand bestätigen",exitGuide:"Tour beenden",nextGo:"Nächste Station →",thenNext:"Danach: {name}",tourDone:"Du hast die Tour geschafft. Glückwunsch!",nearToast:"Fast da: bestätige bei der Ankunft",hereNow:"Du bist da",compassOn:"Kompass aktiv: Halte das Handy flach vor dich.",compassGps:"Richtung aus deiner Bewegung geschätzt: Geh ein paar Schritte.",compassOff:"Kompass nicht verfügbar: Der Pfeil ist wie die Karte ausgerichtet, Norden oben.",guideNoGps:"Ohne Standort funktioniert der Pfeil nicht: Folge der roten Linie und bestätige von Hand.",waitFix:"Suche deinen Standort…",
+  startTour:"Tour starten",browse:"Stationen ansehen",guideChip:"Kompass",headTo:"Auf zu Station {n}",remain:"{d} · etwa {m} Min.",imHere:"Ich bin da ✓",manual:"Von Hand bestätigen",exitGuide:"Tour beenden",nextGo:"Nächste Station →",thenNext:"Danach: {name}",tourDone:"Du hast die Tour geschafft. Glückwunsch!",nearToast:"Fast da: bestätige bei der Ankunft",hereNow:"Du bist da",factsT:"Kurz gefasst",tipT:"Achte auf",moreT:"Mehr erfahren",cropped:"Ausschnitt",compassOn:"Kompass aktiv: Halte das Handy flach vor dich.",compassGps:"Richtung aus deiner Bewegung geschätzt: Geh ein paar Schritte.",compassOff:"Kompass nicht verfügbar: Der Pfeil ist wie die Karte ausgerichtet, Norden oben.",guideNoGps:"Ohne Standort funktioniert der Pfeil nicht: Folge der roten Linie und bestätige von Hand.",waitFix:"Suche deinen Standort…",
   
-  facts:["14 Stationen","1,8 km","etwa 2 Stunden mit Besichtigungen","Steigungen und Treppen"],
+  facts:["14 Stationen","1,7 km","etwa 2 Stunden mit Besichtigungen","Steigungen und Treppen"],
   gps:"Mein Standort",gpsOn:"Standort aktiv",gpsWait:"Suche GPS…",
   gpsDenied:"Standortzugriff verweigert. Erlaube ihn für diese Seite in den Browsereinstellungen und versuche es erneut.",
   gpsUnavail:"Standort nicht verfügbar. Versuche es im Freien und prüfe, ob die Ortungsdienste aktiv sind.",
@@ -225,7 +234,7 @@ const UI = {
   follow:"Mir folgen",stopOf:"Station {n} von {t}",away:"{d} von dir",arrived:"Du bist angekommen: {name}",
   prev:"← Zurück",next:"Weiter →",end:"Ende der Tour",poster:"Plakat (PDF)",info:"Info & Bildnachweise",
   privacy:"Dein Standort bleibt auf deinem Handy: Er wird weder gespeichert noch gesendet. Er wird nur bei geöffneter Seite aktualisiert; der Bildschirm bleibt an, solange der Standort aktiv ist.",
-  aboutT:"Die Tour",about:"Texte für diese Tour auf Grundlage von Wikipedia und des italienischen Generalkatalogs der Kulturgüter. Korrekturen sind willkommen.",
+  aboutT:"Die Tour",about:"Texte für diese Tour auf Grundlage von Wikipedia, des italienischen Generalkatalogs der Kulturgüter und der in den Karten verlinkten Quellen. Korrekturen sind willkommen.",
   photosT:"Fotos",photosNo:"Stationen ohne Foto zeigen ein nummeriertes Feld.",mapT:"Karte und Route",
   mapText:"Daten © OpenStreetMap-Mitwirkende · Stil OpenFreeMap · Fußweg berechnet mit OSRM.",
   byT:"Projekt",reset:"Besuchte Stationen zurücksetzen",close:"Schließen",resetDone:"Besuchte Stationen zurückgesetzt",visited:"besucht",noPhoto:"Foto folgt"}
@@ -349,7 +358,7 @@ function photoHtml(s, i){
   const cap = s.caption ? esc(s.caption[state.lang]) + " · " : "";
   const lic = c.license_url ? `<a href="${esc(c.license_url)}" target="_blank" rel="noopener">${esc(c.license||"")}</a>` : esc(c.license||"");
   return `<figure class="fig"><img src="img/${s.img}.jpg" alt="${esc(s.name[state.lang])}" loading="lazy">
-    <figcaption>${cap}${esc(t("photosT"))}: <a href="${esc(c.source||"#")}" target="_blank" rel="noopener">${esc(c.author||"Wikimedia Commons")}</a>, ${lic}</figcaption></figure>`;
+    <figcaption>${cap}${esc(t("photosT"))}: <a href="${esc(c.source||"#")}" target="_blank" rel="noopener">${esc(c.author||"Wikimedia Commons")}</a>, ${lic}${c.note === "cropped" ? ` (${esc(t("cropped"))})` : ""}</figcaption></figure>`;
 }
 function renderIntro(){
   $("#card").innerHTML = `
@@ -372,12 +381,22 @@ function renderStop(i){
   $("#card").innerHTML = `${photoHtml(s,i)}
     <div class="k"><span>${esc(t("stopOf",{n:i+1,t:n}))}</span>${dist}${vis}</div>
     <h2>${esc(s.name[state.lang])}</h2>
+    ${s.address ? `<div class="addr">${esc(s.address)}</div>` : ""}
     <p>${esc(s.text[state.lang])}</p>
+    ${stopExtraHtml(s)}
     ${stopNavHtml(i)}`;
   if ($("#prevbtn")) $("#prevbtn").onclick = () => select(i-1);
   if ($("#nextbtn")) $("#nextbtn").onclick = () => select(i+1);
   if ($("#g-next")) $("#g-next").onclick = goNext;
   if ($("#g-exit")) $("#g-exit").onclick = exitGuide;
+}
+/* Key facts, what to look for on site and further reading, when the stop has them. */
+function stopExtraHtml(s){
+  const L = state.lang, parts = [];
+  if (s.facts && s.facts[L]) parts.push(`<h3 class="sub">${esc(t("factsT"))}</h3><ul class="factlist">${s.facts[L].map(f => `<li>${esc(f)}</li>`).join("")}</ul>`);
+  if (s.tip && s.tip[L]) parts.push(`<div class="tipbox"><b>${esc(t("tipT"))}:</b> ${esc(s.tip[L])}</div>`);
+  if (s.links && s.links.length) parts.push(`<div class="more">${esc(t("moreT"))}: ${s.links.map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join(" · ")}</div>`);
+  return parts.join("");
 }
 /* Buttons under a stop card: guided (confirm -> next stop) or free browsing. */
 function stopNavHtml(i){
@@ -410,7 +429,7 @@ function renderAll(){ renderHeader(); renderChips(); renderCard(); renderMarkers
 function renderInfo(){
   const photos = state.stops.filter(s => s.img).map(s => {
     const c = state.credits[s.img] || {};
-    return `<li>${esc(s.name[state.lang])}: <a href="${esc(c.source)}" target="_blank" rel="noopener">${esc(c.author)}</a>, ${esc(c.license)}</li>`;
+    return `<li>${esc(s.name[state.lang])}: <a href="${esc(c.source)}" target="_blank" rel="noopener">${esc(c.author)}</a>, ${esc(c.license)}${c.note === "cropped" ? ` (${esc(t("cropped"))})` : ""}</li>`;
   }).join("");
   const hero = state.credits.hero;
   $("#infobody").innerHTML = `<h2>${esc(t("info"))}</h2>

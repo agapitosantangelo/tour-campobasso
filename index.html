@@ -518,7 +518,7 @@ function renderInfo(){
   $("#infobody").innerHTML = `<h2>${esc(t("info"))}</h2>
     <h3>${esc(t("aboutT"))}</h3><p>${esc(t("about"))}</p>${autoNoteHtml()}<p class="note">${esc(t("privacy"))}</p>
     <h3>${esc(t("photosT"))}</h3><ul>${photos}${hero ? `<li>Poster: <a href="${esc(hero.source)}" target="_blank" rel="noopener">${esc(hero.author)}</a>, ${esc(hero.license)}</li>` : ""}</ul>
-    <p class="note">${esc(t("photosNo"))}</p>
+    ${state.stops.some(s => !s.img) ? `<p class="note">${esc(t("photosNo"))}</p>` : ""}
     <h3>${esc(t("mapT"))}</h3><p class="note">${esc(t("mapText"))}</p>
     <h3>${esc(t("byT"))}</h3><p class="note"><a href="https://agapitosantangelo.github.io/" target="_blank" rel="noopener">Agapito E. Santangelo</a> · <a href="locandina-${state.lang}.pdf" target="_blank" rel="noopener">${esc(t("poster"))}</a></p>`;
   $("#resetbtn").textContent = t("reset");

@@ -230,37 +230,37 @@
  {
   "stop": "museo",
   "q": {
-   "it": "Quale animale compare nello stemma dei Mazzarotta, sulla facciata del Museo Sannitico?",
-   "en": "Which animal is on the Mazzarotta coat of arms, on the façade of the Samnite Museum?",
-   "es": "¿Qué animal aparece en el escudo de los Mazzarotta, en la fachada del Museo Samnita?",
-   "fr": "Quel animal figure sur les armoiries des Mazzarotta, sur la façade du Musée samnite ?",
-   "de": "Welches Tier zeigt das Wappen der Mazzarotta an der Fassade des Samnitischen Museums?",
-   "ar": "أي حيوان يظهر في شعار آل ماتساروتا على واجهة المتحف السامني؟"
+   "it": "In quale anno nacque il Museo Sannitico?",
+   "en": "In which year was the Samnite Museum founded?",
+   "es": "¿En qué año nació el Museo Samnita?",
+   "fr": "En quelle année le Musée samnite fut-il fondé ?",
+   "de": "In welchem Jahr wurde das Samnitische Museum gegründet?",
+   "ar": "في أي عام تأسّس المتحف السامني؟"
   },
   "options": [
    {
-    "it": "Un delfino",
-    "en": "A dolphin",
-    "es": "Un delfín",
-    "fr": "Un dauphin",
-    "de": "Einen Delfin",
-    "ar": "دلفين"
+    "it": "1881",
+    "en": "1881",
+    "es": "1881",
+    "fr": "1881",
+    "de": "1881",
+    "ar": "1881"
    },
    {
-    "it": "Un leone",
-    "en": "A lion",
-    "es": "Un león",
-    "fr": "Un lion",
-    "de": "Einen Löwen",
-    "ar": "أسد"
+    "it": "1995",
+    "en": "1995",
+    "es": "1995",
+    "fr": "1995",
+    "de": "1995",
+    "ar": "1995"
    },
    {
-    "it": "Un'aquila",
-    "en": "An eagle",
-    "es": "Un águila",
-    "fr": "Un aigle",
-    "de": "Einen Adler",
-    "ar": "نسر"
+    "it": "1456",
+    "en": "1456",
+    "es": "1456",
+    "fr": "1456",
+    "de": "1456",
+    "ar": "1456"
    }
   ],
   "answer": 0
@@ -506,8 +506,8 @@
   "options": [
    {
     "it": "La domenica del Corpus Domini",
-    "en": "Corpus Domini Sunday",
-    "es": "El domingo del Corpus Domini",
+    "en": "Corpus Christi Sunday",
+    "es": "El domingo de Corpus Christi",
     "fr": "Le dimanche de la Fête-Dieu",
     "de": "Am Fronleichnamssonntag",
     "ar": "يوم أحد عيد الجسد"

@@ -5,7 +5,7 @@ Live page: https://agapitosantangelo.github.io/tour-campobasso/
 
 - `index.html` — map (MapLibre + OpenFreeMap) with the route, stop cards and live GPS position
   (the position never leaves the device). "Start the tour" turns on a compass arrow that follows the
-  walking route to the next stop; the walker confirms each arrival. Languages: en (default), it, es, fr, de, ar (`?lang=`); Arabic is a machine
+  walking route to the next stop; the walker confirms each arrival. Each arrival sets off a short confetti burst (bigger at the last stop; none with reduced motion). Languages: en (default), it, es, fr, de, ar (`?lang=`); Arabic is a machine
   translation, flagged as such on the page, and is laid out right to left.
   A final quiz (10 of the 14 questions in `data/quiz.json`, 8 correct to win, one named attempt per device,
   name and score stay on the phone) unlocks when all stops are

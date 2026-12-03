@@ -65,6 +65,7 @@ html[lang="ar"] .qr a.url u{direction:ltr;text-align:right}
 .tips p{font-family:var(--sans);font-size:8.6pt;line-height:1.4;color:var(--ink-soft);margin:0}
 .foot{flex:none;padding:3mm 14mm 6mm;font-family:var(--sans);font-size:6.6pt;line-height:1.4;color:var(--ink-mute);border-top:1px solid var(--rule);margin:0 14mm;padding-left:0;padding-right:0}
 .foot b{color:var(--ink-soft)}
+.foot a{color:inherit}
 </style>
 </head>
 <body>
@@ -141,7 +142,7 @@ fetch("data/stops.json").then(r => r.json()).then(stops => {
       </div>
     </div>
     <div class="grid">${cards}<div class="tips"><h3>${esc(L.tipsT)}</h3><p>${esc(L.tips)}</p></div></div>
-    <div class="foot">${esc(L.foot)}</div>`;
+    <div class="foot">${esc(L.foot)} <span dir="ltr">Info: <a href="mailto:emanuele.santangelo@unimol.it">emanuele.santangelo@unimol.it</a></span></div>`;
   const imgs = [...document.images].map(im => im.complete ? Promise.resolve() : new Promise(r => { im.onload = im.onerror = r; }));
   return Promise.all([document.fonts.ready, ...imgs]);
 }).then(() => document.body.classList.add("ready"));

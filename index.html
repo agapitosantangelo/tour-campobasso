@@ -89,6 +89,9 @@ h3.sub{font-family:var(--sans);font-size:.68rem;letter-spacing:.08em;text-transf
 .factlist li{font-family:var(--sans);font-size:.84rem;color:var(--ink-soft);margin:.2rem 0;line-height:1.4}
 .tipbox{font-family:var(--sans);font-size:.84rem;line-height:1.45;color:var(--ink-soft);background:var(--bg);border-inline-start:3px solid var(--accent-h);padding:.5rem .7rem;margin:.6rem 0}
 .tipbox b{color:var(--accent-h);margin-inline-end:.25rem}
+.tipbox.hours{border-inline-start-color:var(--rule)}
+.tipbox.hours b{color:var(--ink-soft)}
+.tipbox .chk{display:block;font-size:.74rem;color:var(--ink-mute);margin-top:.25rem}
 .more{font-family:var(--sans);font-size:.76rem;color:var(--ink-mute);margin:.6rem 0 .2rem;line-height:1.5}
 /* Arabic: its own fonts, no letter-spacing (it would break the joined letters), a little more line height */
 html[lang="ar"]{--serif:"Noto Naskh Arabic","Geeza Pro","Segoe UI",serif;--sans:"Noto Sans Arabic","Geeza Pro","Segoe UI",sans-serif}
@@ -98,7 +101,7 @@ html[lang="ar"] #card h2{line-height:1.4}
 .orig{display:block;font-family:var(--sans);font-size:.82rem;font-weight:500;color:var(--ink-mute);text-align:right;margin-top:.1rem}
 .note.auto,#card p.note.auto{margin-top:.6rem;font-style:italic}
 /* final quiz */
-.chip.quiz{font-weight:500;letter-spacing:.04em}
+.chip.quiz,.chip.credits{font-weight:500;letter-spacing:.04em}
 .chip.locked{opacity:.55}
 #card h2.qq{font-size:1.22rem;line-height:1.25}
 .opts{display:flex;flex-direction:column;gap:.5rem;margin:.7rem 0}
@@ -202,7 +205,7 @@ const UI = {
   aboutT:"Il tour",about:"Testi scritti per questo tour a partire da Wikipedia, dal Catalogo generale dei beni culturali e dalle fonti indicate nelle schede. Segnalazioni e correzioni sono benvenute.",
   photosT:"Foto",photosNo:"Le tappe senza foto mostrano un riquadro con il numero.",mapT:"Mappa e percorso",
   mapText:"Dati © contributori OpenStreetMap · stile OpenFreeMap · percorso pedonale calcolato sui dati OpenStreetMap.",
-  byT:"Progetto",reset:"Azzera tappe visitate",close:"Chiudi",resetDone:"Tappe visitate azzerate",visited:"visitata",noPhoto:"foto in arrivo"},
+  hoursT:"Orari e ingresso",hoursNote:"Verificati a {d}: possono cambiare.",creditsChip:"Crediti",creditsT:"Crediti e ringraziamenti",thanks:"Grazie a {names} per il supporto e la collaborazione nella realizzazione del tour.",contactT:"Informazioni",contact:"Per informazioni, segnalazioni e correzioni scrivi a",byT:"Progetto",reset:"Azzera tappe visitate",close:"Chiudi",resetDone:"Tappe visitate azzerate",visited:"visitata",noPhoto:"foto in arrivo"},
  en:{title:"Campobasso on foot",sub:"Old town walking tour",intro:"Start",
   lede:"A 14-stop walk from the 19th-century town up to Monforte Castle and back. Tap 'Start the tour': an arrow guides you from one stop to the next. When you arrive you confirm, and the card for that place opens.",
   startTour:"Start the tour",browse:"Browse the stops",guideChip:"Compass",headTo:"Head to stop {n}",remain:"{d} · about {m} min",imHere:"I'm here ✓",manual:"Confirm manually",exitGuide:"Exit the tour",nextGo:"Next stop →",thenNext:"Next: {name}",tourDone:"You have completed the tour. Well done!",nearToast:"Almost there: confirm when you arrive",hereNow:"You are here",factsT:"Key facts",tipT:"Look for",moreT:"Learn more",cropped:"cropped",
@@ -221,7 +224,7 @@ const UI = {
   aboutT:"The tour",about:"Texts written for this tour based on Wikipedia, the Italian General Catalogue of Cultural Heritage and the sources linked in each card. Corrections are welcome.",
   photosT:"Photos",photosNo:"Stops without a photo show a numbered box.",mapT:"Map and route",
   mapText:"Data © OpenStreetMap contributors · OpenFreeMap style · walking route computed on OpenStreetMap data.",
-  byT:"Project",reset:"Reset visited stops",close:"Close",resetDone:"Visited stops reset",visited:"visited",noPhoto:"photo coming soon"},
+  hoursT:"Opening hours",hoursNote:"Checked in {d}: they may change.",creditsChip:"Credits",creditsT:"Credits and thanks",thanks:"Thanks to {names} for their support and collaboration in creating this tour.",contactT:"Information",contact:"For information, feedback and corrections write to",byT:"Project",reset:"Reset visited stops",close:"Close",resetDone:"Visited stops reset",visited:"visited",noPhoto:"photo coming soon"},
  es:{title:"Campobasso a pie",sub:"Ruta por el casco antiguo",intro:"Inicio",
   lede:"Un paseo de 14 paradas desde la ciudad del siglo XIX hasta el Castillo Monforte y vuelta. Pulsa «Empezar la ruta»: una flecha te guía de una parada a la siguiente. Al llegar confirmas y se abre la ficha del lugar.",
   startTour:"Empezar la ruta",browse:"Ver las paradas",guideChip:"Brújula",headTo:"Ve hacia la parada {n}",remain:"{d} · unos {m} min",imHere:"Ya estoy ✓",manual:"Confirmar a mano",exitGuide:"Salir de la ruta",nextGo:"Siguiente parada →",thenNext:"Después: {name}",tourDone:"Has completado la ruta. ¡Enhorabuena!",nearToast:"Ya casi estás: confirma al llegar",hereNow:"Ya estás aquí",factsT:"En breve",tipT:"Fíjate",moreT:"Más información",cropped:"recorte",
@@ -240,7 +243,7 @@ const UI = {
   aboutT:"El recorrido",about:"Textos escritos para esta ruta a partir de Wikipedia, del Catálogo general del patrimonio cultural italiano y de las fuentes enlazadas en cada ficha. Se agradecen las correcciones.",
   photosT:"Fotos",photosNo:"Las paradas sin foto muestran un recuadro con el número.",mapT:"Mapa y ruta",
   mapText:"Datos © colaboradores de OpenStreetMap · estilo OpenFreeMap · ruta a pie calculada con datos de OpenStreetMap.",
-  byT:"Proyecto",reset:"Borrar paradas visitadas",close:"Cerrar",resetDone:"Paradas visitadas borradas",visited:"visitada",noPhoto:"foto próximamente"},
+  hoursT:"Horarios y entrada",hoursNote:"Comprobados en {d}: pueden cambiar.",creditsChip:"Créditos",creditsT:"Créditos y agradecimientos",thanks:"Gracias a {names} por su apoyo y colaboración en la realización de esta ruta.",contactT:"Información",contact:"Para información, avisos y correcciones escribe a",byT:"Proyecto",reset:"Borrar paradas visitadas",close:"Cerrar",resetDone:"Paradas visitadas borradas",visited:"visitada",noPhoto:"foto próximamente"},
  fr:{title:"Campobasso à pied",sub:"Visite de la vieille ville",intro:"Début",
   lede:"Une balade en 14 étapes, de la ville du XIXe siècle jusqu'au château Monforte et retour. Touchez « Commencer la visite » : une flèche vous guide d'une étape à l'autre. À l'arrivée, vous confirmez et la fiche du lieu s'ouvre.",
   startTour:"Commencer la visite",browse:"Parcourir les étapes",guideChip:"Boussole",headTo:"Direction l'étape {n}",remain:"{d} · environ {m} min",imHere:"J'y suis ✓",manual:"Confirmer à la main",exitGuide:"Quitter la visite",nextGo:"Étape suivante →",thenNext:"Ensuite : {name}",tourDone:"Vous avez terminé la visite. Bravo !",nearToast:"Vous y êtes presque : confirmez à l'arrivée",hereNow:"Vous y êtes",factsT:"En bref",tipT:"À remarquer",moreT:"En savoir plus",cropped:"recadrée",
@@ -259,7 +262,7 @@ const UI = {
   aboutT:"La visite",about:"Textes rédigés pour cette visite à partir de Wikipédia, du Catalogue général du patrimoine culturel italien et des sources indiquées dans chaque fiche. Les corrections sont les bienvenues.",
   photosT:"Photos",photosNo:"Les étapes sans photo affichent un cadre numéroté.",mapT:"Carte et parcours",
   mapText:"Données © contributeurs OpenStreetMap · style OpenFreeMap · itinéraire piéton calculé à partir des données OpenStreetMap.",
-  byT:"Projet",reset:"Effacer les étapes visitées",close:"Fermer",resetDone:"Étapes visitées effacées",visited:"visitée",noPhoto:"photo à venir"},
+  hoursT:"Horaires et tarifs",hoursNote:"Vérifiés en {d} : ils peuvent changer.",creditsChip:"Crédits",creditsT:"Crédits et remerciements",thanks:"Merci à {names} pour leur soutien et leur collaboration à la réalisation de cette visite.",contactT:"Informations",contact:"Pour toute information, remarque ou correction, écrivez à",byT:"Projet",reset:"Effacer les étapes visitées",close:"Fermer",resetDone:"Étapes visitées effacées",visited:"visitée",noPhoto:"photo à venir"},
  de:{title:"Campobasso zu Fuß",sub:"Rundgang durch die Altstadt",intro:"Start",
   lede:"Ein Rundgang mit 14 Stationen von der Stadt des 19. Jahrhunderts hinauf zur Burg Monforte und zurück. Tippe auf „Tour starten“: Ein Pfeil führt dich von Station zu Station. Bei der Ankunft bestätigst du, und die Karte zum Ort öffnet sich.",
   startTour:"Tour starten",browse:"Stationen ansehen",guideChip:"Kompass",headTo:"Auf zu Station {n}",remain:"{d} · etwa {m} Min.",imHere:"Ich bin da ✓",manual:"Von Hand bestätigen",exitGuide:"Tour beenden",nextGo:"Nächste Station →",thenNext:"Danach: {name}",tourDone:"Du hast die Tour geschafft. Glückwunsch!",nearToast:"Fast da: bestätige bei der Ankunft",hereNow:"Du bist da",factsT:"Kurz gefasst",tipT:"Achte auf",moreT:"Mehr erfahren",cropped:"Ausschnitt",
@@ -278,8 +281,8 @@ const UI = {
   aboutT:"Die Tour",about:"Texte für diese Tour auf Grundlage von Wikipedia, des italienischen Generalkatalogs der Kulturgüter und der in den Karten verlinkten Quellen. Korrekturen sind willkommen.",
   photosT:"Fotos",photosNo:"Stationen ohne Foto zeigen ein nummeriertes Feld.",mapT:"Karte und Route",
   mapText:"Daten © OpenStreetMap-Mitwirkende · Stil OpenFreeMap · Fußweg auf Grundlage von OpenStreetMap-Daten berechnet.",
-  byT:"Projekt",reset:"Besuchte Stationen zurücksetzen",close:"Schließen",resetDone:"Besuchte Stationen zurückgesetzt",visited:"besucht",noPhoto:"Foto folgt"},
- /*AR*/ ar:{"title": "كامبوباسو سيرًا على الأقدام", "sub": "جولة في البلدة القديمة", "intro": "البداية", "lede": "جولة من 14 محطة من مدينة القرن التاسع عشر صعودًا إلى قلعة مونفورتي ثم العودة. اضغط على «ابدأ الجولة»: سهم يرشدك من محطة إلى أخرى. عند وصولك تؤكّد ذلك فتُفتح بطاقة المكان.", "startTour": "ابدأ الجولة", "browse": "تصفّح المحطات", "guideChip": "البوصلة", "headTo": "اتّجه إلى المحطة {n}", "remain": "{d} · نحو {m} دقيقة", "imHere": "وصلت ✓", "manual": "تأكيد يدوي", "exitGuide": "الخروج من الجولة", "nextGo": "المحطة التالية ←", "thenNext": "التالي: {name}", "tourDone": "لقد أكملت الجولة. أحسنت!", "nearToast": "أوشكت على الوصول: أكّد عند وصولك", "hereNow": "أنت هنا", "factsT": "باختصار", "tipT": "لاحظ", "moreT": "للمزيد", "cropped": "مقتطعة", "quizChip": "الاختبار", "quizT": "الاختبار النهائي", "quizIntro": "في نهاية الجولة اختبار من {n} أسئلة عمّا قرأته في البطاقات: مع {p} إجابات صحيحة على الأقل تفوز بجائزة.", "quizLocked": "يُفتح الاختبار عند إكمال جميع المحطات: أكملت {n} من {t}.", "quizStart": "ابدأ الاختبار", "quizQ": "السؤال {n} من {t}", "quizRight": "صحيح!", "quizWrong": "خطأ. الإجابة الصحيحة هي: {a}", "quizNext": "التالي ←", "quizSee": "عرض النتيجة", "quizWon": "لقد فزت!", "quizWonText": "اعرض هذه الشاشة على المنظّمين لاستلام جائزتك.", "quizLost": "كان الفوز بالجائزة يتطلب {p} إجابات صحيحة على الأقل. يمكن إجراء الاختبار مرة واحدة فقط.", "quizScore": "{s} إجابات صحيحة من {t}", "quizStops": "المحطات المكتملة: {n} من {t}", "quizPassedAt": "اكتمل في {d}", "quizNow": "الآن: {d}", "quizGo": "إلى الاختبار النهائي ←", "supplied": "صورة مقدَّمة من المنظّمين", "compassOn": "البوصلة تعمل: أمسك الهاتف أفقيًّا أمامك.", "compassGps": "الاتجاه مُقدَّر من حركتك: امشِ بضع خطوات.", "compassOff": "البوصلة غير متاحة: السهم موجَّه مثل الخريطة، والشمال في الأعلى.", "guideNoGps": "بدون موقعك لا يعمل السهم: اتبع الخط الأحمر وأكّد يدويًّا.", "waitFix": "جارٍ البحث عن موقعك…", "facts": ["14 محطة", "1.7 كم", "نحو ساعتين مع الزيارات", "صعود وأدراج"], "gps": "موقعي", "gpsOn": "الموقع مفعَّل", "gpsWait": "جارٍ البحث عن الموقع…", "gpsDenied": "تم رفض إذن الموقع. اسمح به لهذا الموقع من إعدادات المتصفح ثم حاول مجددًا.", "gpsUnavail": "الموقع غير متاح. جرّب في الهواء الطلق وتأكّد من تفعيل خدمات الموقع.", "gpsNo": "هذا المتصفح لا يدعم تحديد الموقع.", "acc": "الدقة ±{a} م", "far": "أنت على بُعد {d} من المسار: عندما تصل إلى المركز سترى نقطتك تتحرك.", "follow": "تتبّعني", "stopOf": "المحطة {n} من {t}", "away": "على بُعد {d} منك", "arrived": "لقد وصلت: {name}", "prev": "→ السابق", "next": "التالي ←", "end": "نهاية الجولة", "poster": "الملصق (PDF)", "info": "معلومات وحقوق", "privacy": "موقعك يبقى على هاتفك: لا يُحفظ ولا يُرسل. يُحدَّث فقط والصفحة مفتوحة؛ وتبقى الشاشة مضاءة ما دام الموقع مفعَّلًا.", "aboutT": "الجولة", "about": "نصوص كُتبت لهذه الجولة اعتمادًا على ويكيبيديا والفهرس العام للتراث الثقافي الإيطالي والمصادر المذكورة في البطاقات. نرحّب بالتصحيحات.", "photosT": "الصور", "photosNo": "المحطات التي بلا صورة تعرض مربعًا مرقّمًا.", "mapT": "الخريطة والمسار", "mapText": "البيانات © مساهمو OpenStreetMap · نمط OpenFreeMap · مسار المشي محسوب من بيانات OpenStreetMap.", "byT": "المشروع", "reset": "إعادة ضبط المحطات المزارة", "close": "إغلاق", "resetDone": "أُعيد ضبط المحطات المزارة", "visited": "تمت الزيارة", "noPhoto": "الصورة قريبًا", "autoNote": "ترجمة آلية لم يراجعها متحدّث أصلي بالعربية، وقد تحتوي على أخطاء.", "quizName": "اسمك", "quizNameHint": "اكتب اسمك لتبدأ: سيظهر بجانب نتيجتك. يبقى على هاتفك.", "quizOnce": "تنبيه: لديك محاولة واحدة فقط.", "quizPlayer": "الاسم: {name}", "quizDone": "اكتمل الاختبار", "quizNameHintSend": "اكتب اسمك لتبدأ. عند الانتهاء يُرسل اسمك ونتيجتك إلى المنظّمين (عبر نماذج Google) لمنح الجائزة.", "quizSent": "أُرسلت النتيجة إلى المنظّمين.", "quizSending": "لم تُرسل النتيجة بعد: ستُرسل عند توفّر الاتصال."} /*END-AR*/
+  hoursT:"Öffnungszeiten und Eintritt",hoursNote:"Stand: {d}. Änderungen möglich.",creditsChip:"Dank",creditsT:"Mitwirkende und Dank",thanks:"Dank an {names} für die Unterstützung und Zusammenarbeit bei dieser Tour.",contactT:"Kontakt",contact:"Für Informationen, Hinweise und Korrekturen schreibe an",byT:"Projekt",reset:"Besuchte Stationen zurücksetzen",close:"Schließen",resetDone:"Besuchte Stationen zurückgesetzt",visited:"besucht",noPhoto:"Foto folgt"},
+ /*AR*/ ar:{"title": "كامبوباسو سيرًا على الأقدام", "sub": "جولة في البلدة القديمة", "intro": "البداية", "lede": "جولة من 14 محطة من مدينة القرن التاسع عشر صعودًا إلى قلعة مونفورتي ثم العودة. اضغط على «ابدأ الجولة»: سهم يرشدك من محطة إلى أخرى. عند وصولك تؤكّد ذلك فتُفتح بطاقة المكان.", "startTour": "ابدأ الجولة", "browse": "تصفّح المحطات", "guideChip": "البوصلة", "headTo": "اتّجه إلى المحطة {n}", "remain": "{d} · نحو {m} دقيقة", "imHere": "وصلت ✓", "manual": "تأكيد يدوي", "exitGuide": "الخروج من الجولة", "nextGo": "المحطة التالية ←", "thenNext": "التالي: {name}", "tourDone": "لقد أكملت الجولة. أحسنت!", "nearToast": "أوشكت على الوصول: أكّد عند وصولك", "hereNow": "أنت هنا", "factsT": "باختصار", "tipT": "لاحظ", "moreT": "للمزيد", "cropped": "مقتطعة", "quizChip": "الاختبار", "quizT": "الاختبار النهائي", "quizIntro": "في نهاية الجولة اختبار من {n} أسئلة عمّا قرأته في البطاقات: مع {p} إجابات صحيحة على الأقل تفوز بجائزة.", "quizLocked": "يُفتح الاختبار عند إكمال جميع المحطات: أكملت {n} من {t}.", "quizStart": "ابدأ الاختبار", "quizQ": "السؤال {n} من {t}", "quizRight": "صحيح!", "quizWrong": "خطأ. الإجابة الصحيحة هي: {a}", "quizNext": "التالي ←", "quizSee": "عرض النتيجة", "quizWon": "لقد فزت!", "quizWonText": "اعرض هذه الشاشة على المنظّمين لاستلام جائزتك.", "quizLost": "كان الفوز بالجائزة يتطلب {p} إجابات صحيحة على الأقل. يمكن إجراء الاختبار مرة واحدة فقط.", "quizScore": "{s} إجابات صحيحة من {t}", "quizStops": "المحطات المكتملة: {n} من {t}", "quizPassedAt": "اكتمل في {d}", "quizNow": "الآن: {d}", "quizGo": "إلى الاختبار النهائي ←", "supplied": "صورة مقدَّمة من المنظّمين", "compassOn": "البوصلة تعمل: أمسك الهاتف أفقيًّا أمامك.", "compassGps": "الاتجاه مُقدَّر من حركتك: امشِ بضع خطوات.", "compassOff": "البوصلة غير متاحة: السهم موجَّه مثل الخريطة، والشمال في الأعلى.", "guideNoGps": "بدون موقعك لا يعمل السهم: اتبع الخط الأحمر وأكّد يدويًّا.", "waitFix": "جارٍ البحث عن موقعك…", "facts": ["14 محطة", "1.7 كم", "نحو ساعتين مع الزيارات", "صعود وأدراج"], "gps": "موقعي", "gpsOn": "الموقع مفعَّل", "gpsWait": "جارٍ البحث عن الموقع…", "gpsDenied": "تم رفض إذن الموقع. اسمح به لهذا الموقع من إعدادات المتصفح ثم حاول مجددًا.", "gpsUnavail": "الموقع غير متاح. جرّب في الهواء الطلق وتأكّد من تفعيل خدمات الموقع.", "gpsNo": "هذا المتصفح لا يدعم تحديد الموقع.", "acc": "الدقة ±{a} م", "far": "أنت على بُعد {d} من المسار: عندما تصل إلى المركز سترى نقطتك تتحرك.", "follow": "تتبّعني", "stopOf": "المحطة {n} من {t}", "away": "على بُعد {d} منك", "arrived": "لقد وصلت: {name}", "prev": "→ السابق", "next": "التالي ←", "end": "نهاية الجولة", "poster": "الملصق (PDF)", "info": "معلومات وحقوق", "privacy": "موقعك يبقى على هاتفك: لا يُحفظ ولا يُرسل. يُحدَّث فقط والصفحة مفتوحة؛ وتبقى الشاشة مضاءة ما دام الموقع مفعَّلًا.", "aboutT": "الجولة", "about": "نصوص كُتبت لهذه الجولة اعتمادًا على ويكيبيديا والفهرس العام للتراث الثقافي الإيطالي والمصادر المذكورة في البطاقات. نرحّب بالتصحيحات.", "photosT": "الصور", "photosNo": "المحطات التي بلا صورة تعرض مربعًا مرقّمًا.", "mapT": "الخريطة والمسار", "mapText": "البيانات © مساهمو OpenStreetMap · نمط OpenFreeMap · مسار المشي محسوب من بيانات OpenStreetMap.", "byT": "المشروع", "reset": "إعادة ضبط المحطات المزارة", "close": "إغلاق", "resetDone": "أُعيد ضبط المحطات المزارة", "visited": "تمت الزيارة", "noPhoto": "الصورة قريبًا", "autoNote": "ترجمة آلية لم يراجعها متحدّث أصلي بالعربية، وقد تحتوي على أخطاء.", "quizName": "اسمك", "quizNameHint": "اكتب اسمك لتبدأ: سيظهر بجانب نتيجتك. يبقى على هاتفك.", "quizOnce": "تنبيه: لديك محاولة واحدة فقط.", "quizPlayer": "الاسم: {name}", "quizDone": "اكتمل الاختبار", "quizNameHintSend": "اكتب اسمك لتبدأ. عند الانتهاء يُرسل اسمك ونتيجتك إلى المنظّمين (عبر نماذج Google) لمنح الجائزة.", "quizSent": "أُرسلت النتيجة إلى المنظّمين.", "quizSending": "لم تُرسل النتيجة بعد: ستُرسل عند توفّر الاتصال.", "hoursT": "المواعيد والدخول", "hoursNote": "تم التحقق في {d}: قد تتغيّر.", "creditsChip": "شكر", "creditsT": "شكر وتقدير", "thanks": "الشكر لكلٍّ من {names} على دعمهم وتعاونهم في إعداد هذه الجولة.", "contactT": "للاستفسار", "contact": "للمعلومات والملاحظات والتصحيحات راسل"} /*END-AR*/
 };
 const ARRIVE_M = 35;          // radius that counts as "arrived" at a stop
 const FAR_M = 800;            // beyond this distance from every stop, show the "far" hint
@@ -294,6 +297,9 @@ const QUIZ_SIZE = 10;         // questions per attempt, drawn from one per stop
 const QUIZ_PASS = 8;          // correct answers needed to win
 const QUIZ_KEY = "tourcb-quiz";
 const QUIZ_NAME_MAX = 40;
+/* The closing Credits card: people thanked and the address for questions and corrections. */
+const THANKS = ["Giuliano Resce", "Nicola Caravaggio", "Giulia Marucci", "Angelica Moscatiello"];
+const CONTACT_MAIL = "emanuele.santangelo@unimol.it";
 /* Where finished quizzes are reported: a Google Form whose answers land in the organisers' sheet.
    `action` is the form's .../formResponse address, `fields` the entry.<number> name of each question.
    Leave `action` empty to keep every result on the phone only. */
@@ -406,7 +412,8 @@ function renderChips(){
   const chips = [`<button type="button" class="chip intro ${state.cur<0?"on":""}" data-i="-1">${esc(t(state.guide ? "guideChip" : "intro"))}</button>`]
     .concat(state.stops.map((s,i) => `<button type="button" class="chip ${i===state.cur?"on":""} ${state.visited.has(s.id)?"visited":""}" data-i="${i}" title="${esc(s.name[state.lang])}">${i+1}${state.visited.has(s.id)?" ✓":""}</button>`));
   const n = state.stops.length;
-  chips.push(`<button type="button" class="chip quiz ${state.cur>=n?"on":""} ${quizUnlocked()?"":"locked"}" data-i="${n}">${esc(t("quizChip"))}</button>`);
+  chips.push(`<button type="button" class="chip quiz ${state.cur===n?"on":""} ${quizUnlocked()?"":"locked"}" data-i="${n}">${esc(t("quizChip"))}</button>`);
+  chips.push(`<button type="button" class="chip credits ${state.cur>n?"on":""}" data-i="${n+1}">${esc(t("creditsChip"))}</button>`);
   $("#chips").innerHTML = chips.join("");
   const on = $("#chips .on"); if (on) on.scrollIntoView({block:"nearest", inline:"center", behavior:"smooth"});
 }
@@ -468,10 +475,16 @@ function renderStop(i){
   if ($("#g-quiz")) $("#g-quiz").onclick = () => { state.guide = null; stopCompass(); showLeg(); select(state.stops.length); };
 }
 /* Key facts, what to look for on site and further reading, when the stop has them. */
+/* "2026-12" -> "December 2026" in the page language: when the opening hours were last checked. */
+function fmtMonth(ym){
+  const [y, m] = ym.split("-").map(Number);
+  return new Date(y, m-1, 1).toLocaleDateString(numLocale(), {month:"long", year:"numeric"});
+}
 function stopExtraHtml(s){
   const L = state.lang, parts = [];
   if (s.facts && s.facts[L]) parts.push(`<h3 class="sub">${esc(t("factsT"))}</h3><ul class="factlist">${s.facts[L].map(f => `<li>${esc(f)}</li>`).join("")}</ul>`);
   if (s.tip && s.tip[L]) parts.push(`<div class="tipbox"><b>${esc(t("tipT"))}:</b> ${esc(s.tip[L])}</div>`);
+  if (s.hours && s.hours[L]) parts.push(`<div class="tipbox hours"><b>${esc(t("hoursT"))}:</b> ${esc(s.hours[L])}${s.hoursChecked ? `<span class="chk">${esc(t("hoursNote",{d:fmtMonth(s.hoursChecked)}))}</span>` : ""}</div>`);
   if (s.links && s.links.length) parts.push(`<div class="more">${esc(t("moreT"))}: ${s.links.map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join(" · ")}</div>`);
   return parts.join("");
 }
@@ -489,10 +502,30 @@ function stopNavHtml(i){
       ${i<n-1 ? `<button class="btn primary" type="button" id="nextbtn">${esc(t("next"))}</button>` : `<span class="btn" aria-disabled="true">${esc(t("end"))}</span>`}
     </div>`;
 }
+/* ---------- closing card: thanks and contact ---------- */
+function namesList(names){
+  try { return new Intl.ListFormat(state.lang, {style:"long", type:"conjunction"}).format(names); } catch(e) { return names.join(", "); }
+}
+function thanksHtml(){
+  return `<p>${esc(t("thanks",{names:namesList(THANKS)}))}</p>`;
+}
+function contactHtml(){
+  return `<p>${esc(t("contact"))} <a href="mailto:${CONTACT_MAIL}" dir="ltr">${CONTACT_MAIL}</a></p>`;
+}
+function renderCredits(){
+  $("#card").innerHTML = `<div class="k"><span>${esc(t("end"))}</span></div><h2>${esc(t("creditsT"))}</h2>
+    ${thanksHtml()}
+    <h3 class="sub">${esc(t("contactT"))}</h3>${contactHtml()}
+    <h3 class="sub">${esc(t("byT"))}</h3>
+    <p><a href="https://agapitosantangelo.github.io/" target="_blank" rel="noopener">Agapito E. Santangelo</a></p>
+    <button class="btn" type="button" id="c-info">${esc(t("info"))}</button>`;
+  $("#c-info").onclick = () => $("#info").showModal();
+}
 function renderCard(){
   $("#card").scrollTop = 0;
   clearInterval(quizClock);
-  if (state.cur >= state.stops.length) renderQuiz();
+  if (state.cur > state.stops.length) renderCredits();
+  else if (state.cur === state.stops.length) renderQuiz();
   else if (state.cur >= 0) renderStop(state.cur);
   else if (state.guide) renderGuide();
   else renderIntro();
@@ -520,6 +553,7 @@ function renderInfo(){
     <h3>${esc(t("photosT"))}</h3><ul>${photos}${hero ? `<li>Poster: <a href="${esc(hero.source)}" target="_blank" rel="noopener">${esc(hero.author)}</a>, ${esc(hero.license)}</li>` : ""}</ul>
     ${state.stops.some(s => !s.img) ? `<p class="note">${esc(t("photosNo"))}</p>` : ""}
     <h3>${esc(t("mapT"))}</h3><p class="note">${esc(t("mapText"))}</p>
+    <h3>${esc(t("creditsT"))}</h3><div class="note">${thanksHtml()}${contactHtml()}</div>
     <h3>${esc(t("byT"))}</h3><p class="note"><a href="https://agapitosantangelo.github.io/" target="_blank" rel="noopener">Agapito E. Santangelo</a> · <a href="locandina-${state.lang}.pdf" target="_blank" rel="noopener">${esc(t("poster"))}</a></p>`;
   $("#resetbtn").textContent = t("reset");
   $("#closebtn").textContent = t("close");
@@ -872,7 +906,7 @@ function sendQuizResult(){
   fetch(QUIZ_FORM.action, {method:"POST", mode:"no-cors", body})
     .then(() => { log.sent = true; saveQuizLog(); })
     .catch(err => console.warn("quiz result not sent yet", err))
-    .finally(() => { sendQuizResult.busy = false; if (state.cur >= state.stops.length) renderCard(); });
+    .finally(() => { sendQuizResult.busy = false; if (state.cur === state.stops.length) renderCard(); });
 }
 window.addEventListener("online", sendQuizResult);
 function fmtDateTime(d){ return d.toLocaleString(numLocale(), {dateStyle:"medium", timeStyle:"medium"}); }
@@ -893,7 +927,9 @@ function renderQuiz(){
         <div>${esc(t("quizPassedAt",{d:fmtDateTime(new Date(res.at))}))}</div>
         <div class="clock" id="q-clock"></div>
       </div>
-      ${quizFormOn() ? `<p class="note">${esc(t(log.sent ? "quizSent" : "quizSending"))}</p>` : ""}`;
+      ${quizFormOn() ? `<p class="note">${esc(t(log.sent ? "quizSent" : "quizSending"))}</p>` : ""}
+      <button class="btn quiet" type="button" id="q-credits">${esc(t("creditsT"))}</button>`;
+    $("#q-credits").onclick = () => select(state.stops.length+1);
     const tick = () => { const el = document.getElementById("q-clock"); if (el) el.textContent = t("quizNow",{d:fmtDateTime(new Date())}); };
     tick(); quizClock = setInterval(tick, 1000);      // a running clock: a forwarded screenshot shows a stale time
     return;

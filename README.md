@@ -11,8 +11,10 @@ Live page: https://agapitosantangelo.github.io/tour-campobasso/
   name and score stay on the phone) unlocks when all stops are
   completed and ends with a prize screen to show to the organisers; `?quiz` opens it for a preview,
   `?quiz=reset` also clears the attempt stored on that device.
+  The last chip, Credits, thanks the people who helped and gives the contact address (`THANKS` and `CONTACT_MAIL` in `index.html`).
 - `locandina.html?lang=xx` — printable A3 poster; `locandina-xx.pdf` are the printed versions.
-- `data/stops.json` — stop coordinates, address, texts, key facts, what to look for and links, in six languages; `data/route.geojson` — walking route
+- `data/stops.json` — stop coordinates, address, texts, key facts, what to look for, opening hours (`hours`, with the month
+  they were last checked in `hoursChecked`: update both together) and links, in six languages; `data/route.geojson` — walking route
   (shortest path on OpenStreetMap ways); `data/credits.json` — photo authors and licences.
 
 Photos: Wikimedia Commons (CC BY-SA / CC BY / public domain), see `data/credits.json`, except five images
